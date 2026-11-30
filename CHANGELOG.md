@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.4 — 2026-11-30
+
+- Streaming comes back after hibernation even when the audio devices take more than a minute to return: the app keeps trying every 5 seconds instead of stopping with "The audio device has been disconnected or the audio hardware has been reconfigured".
+- *Stop* works while the app waits to try connecting again, so the retries can be called off.
+
 ## 0.3.3 — 2026-11-23
 
 - Streaming comes back by itself after the computer wakes from sleep. Devices are often still resetting at that moment ("The audio device has been disconnected or the audio hardware has been reconfigured"); the app now retries for about a minute instead of stopping.
