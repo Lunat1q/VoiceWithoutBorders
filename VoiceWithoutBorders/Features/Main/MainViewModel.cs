@@ -148,11 +148,14 @@ public sealed partial class MainViewModel : ObservableObject
         }
     }
 
-    [RelayCommand(CanExecute = nameof(IsRunning))]
+    /// <summary>Also while waiting to retry, so a restart that keeps failing can be called off.</summary>
+    public bool CanStop => IsRunning || Retrying;
+
+    [RelayCommand(CanExecute = nameof(CanStop))]
     private void Stop()
     {
         _streaming.Stop();
-        IsRunning = false;
+        IsRunning = Retrying = false;
         Status = "Stopped";
         ResetLink();
         ForgetAnnouncements();

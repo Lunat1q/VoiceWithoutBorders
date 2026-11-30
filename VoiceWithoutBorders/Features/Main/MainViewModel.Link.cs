@@ -129,10 +129,9 @@ public sealed partial class MainViewModel
         _samplesWithoutPeer = 0;
     }
 
-    // Devices are often still resetting right after resume ("audio device has been disconnected"), so a failed
-    // reopen retries rather than leaving streaming down.
-    // ponytail: retries on the auto-connect schedule (about a minute), then stops with the reason in Status.
-    // A device plugged back in later needs Start by hand; watch device arrivals (MMNotificationClient) if that annoys.
+    // Devices are often still resetting after sleep or hibernation ("audio device has been disconnected"), on a laptop
+    // for more than a minute, so a failed reopen keeps retrying every few seconds until it works or Stop is pressed.
+    // ponytail: polls; watch device arrivals (MMNotificationClient) if the few seconds of extra wait annoy.
     private async Task RestartAsync()
     {
         _restarting = true;
@@ -140,7 +139,7 @@ public sealed partial class MainViewModel
         {
             _streaming.Stop();
             IsRunning = false;
-            await ConnectWithRetriesAsync(RestartRetryDelays);
+            await ConnectWithRetriesAsync(RestartRetryDelays, int.MaxValue);
         }
         finally
         {

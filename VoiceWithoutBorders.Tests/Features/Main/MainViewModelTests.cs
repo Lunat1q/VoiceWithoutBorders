@@ -498,24 +498,42 @@ public partial class MainViewModelTests
     }
 
     [Fact]
-    public async Task Reconnect_RestartKeepsFailing_StopsWithReasonAfterRetries()
+    public async Task OnSystemResumed_DeviceBackAfterMoreThanAMinute_StillRestarts()
     {
-        var stats = PeerHeard(0.2);
-        _streaming.Setup(s => s.Stats).Returns(() => stats);
+        // Regression: after hibernation a laptop's devices stayed invalid longer than the auto-connect retries.
+        _streaming.Setup(s => s.Stats).Returns(PeerHeard(0.2));
         var vm = Create();
         vm.RestartRetryDelays = [TimeSpan.Zero];
         await vm.StartCommand.ExecuteAsync(null);
         vm.UpdateLinkStatus();
+        var failures = MainViewModel.AutoConnectAttempts * 2;
         _streaming.Setup(s => s.StartAsync(It.IsAny<AppSettings>(), It.IsAny<CancellationToken>()))
-            .ThrowsAsync(new InvalidOperationException("Headset is gone"));
+            .Returns(() => failures-- > 0
+                ? Task.FromException<IPEndPoint>(new InvalidOperationException("The audio device has been disconnected"))
+                : Task.FromResult(new IPEndPoint(IPAddress.Loopback, 15300)));
 
         vm.OnSystemResumed();
         vm.UpdateLinkStatus();
 
-        vm.IsRunning.Should().BeFalse();
-        vm.Status.Should().Contain("Headset is gone");
-        _streaming.Verify(s => s.StartAsync(It.IsAny<AppSettings>(), It.IsAny<CancellationToken>()),
-            Times.Exactly(1 + MainViewModel.AutoConnectAttempts));
+        vm.IsRunning.Should().BeTrue();
+        vm.Status.Should().StartWith("Streaming with");
+    }
+
+    [Fact]
+    public async Task Stop_WhileWaitingToRetry_CancelsTheRetries()
+    {
+        _streaming.Setup(s => s.StartAsync(It.IsAny<AppSettings>(), It.IsAny<CancellationToken>()))
+            .ThrowsAsync(new InvalidOperationException("Headset is gone"));
+        var vm = Create();
+
+        var retries = vm.ConnectWithRetriesAsync([TimeSpan.FromMilliseconds(50)], int.MaxValue);
+        vm.StopCommand.CanExecute(null).Should().BeTrue();
+        vm.StopCommand.Execute(null);
+        await retries;
+
+        _streaming.Verify(s => s.StartAsync(It.IsAny<AppSettings>(), It.IsAny<CancellationToken>()), Times.Once);
+        vm.Status.Should().Be("Stopped");
+        vm.StopCommand.CanExecute(null).Should().BeFalse();
     }
 
     [Fact]

@@ -31,18 +31,26 @@ public sealed partial class MainViewModel
             await ConnectWithRetriesAsync(retryDelays);
     }
 
-    /// <summary>After sign-in, or reopened by an update that interrupted streaming.</summary>
-    public async Task ConnectWithRetriesAsync(IReadOnlyList<TimeSpan> retryDelays)
+    /// <summary>Waiting to try connecting again; Stop cancels the wait.</summary>
+    [ObservableProperty]
+    [NotifyCanExecuteChangedFor(nameof(StopCommand))]
+    private bool _retrying;
+
+    /// <summary>After sign-in, reopened by an update that interrupted streaming, or restarting after sleep.</summary>
+    public async Task ConnectWithRetriesAsync(IReadOnlyList<TimeSpan> retryDelays, int attempts = AutoConnectAttempts)
     {
         for (var attempt = 1; ; attempt++)
         {
             await StartAsync();
-            if (IsRunning || attempt == AutoConnectAttempts || ToSettings().Validate().Count > 0)
+            if (IsRunning || attempt >= attempts || ToSettings().Validate().Count > 0)
                 return;
             var retryDelay = RetryDelay(retryDelays, attempt);
             Status += $"{Environment.NewLine}Trying again in {retryDelay.TotalSeconds:0} s…";
+            Retrying = true;
             await Task.Delay(retryDelay);
-            if (IsRunning) // started by hand meanwhile
+            var stopped = !Retrying;
+            Retrying = false;
+            if (stopped || IsRunning) // Stop pressed, or started by hand meanwhile
                 return;
         }
     }
