@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.0 — 2026-12-07
+
+- *GitHub* link on the *Stream* tab, next to *Check for updates*: releases, source and issues are one click away.
+- Ready for the Microsoft Store: a Store copy updates through the Store and starts with Windows through Windows' own startup list (*Settings > Apps > Startup*). Copies installed from GitHub keep updating from GitHub as before.
+- Needs Windows 10 version 2004 (May 2020) or later.
+
 ## 0.3.4 — 2026-11-30
 
 - Streaming comes back after hibernation even when the audio devices take more than a minute to return: the app keeps trying every 5 seconds instead of stopping with "The audio device has been disconnected or the audio hardware has been reconfigured".

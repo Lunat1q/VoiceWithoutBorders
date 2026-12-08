@@ -1,6 +1,6 @@
 # Install guide
 
-Do these steps on **both** computers. You need 64-bit Windows 10 or 11 and the two PCs on the same network. You don't need .NET or admin rights.
+Do these steps on **both** computers. You need 64-bit Windows 11 (or Windows 10 version 2004 or later) and the two PCs on the same network. You don't need .NET or admin rights.
 
 ## 1. Download
 
