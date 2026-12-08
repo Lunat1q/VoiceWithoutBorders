@@ -1,10 +1,11 @@
 # Changelog
 
-## Unreleased
+## 0.5.0 — 2026-12-07
 
 - The app speaks the six UN languages: English, Arabic (right to left), Chinese (Simplified), French, Russian and Spanish. It follows the Windows display language; pick another under *General > Language* (applies at the next start).
 - The *Notifications* tab is now *General*: language and tray notifications.
 - The installer and the Store package come in the same six languages, and so does the README.
+- *Stop* no longer gets cut off when a long *Check for updates* result appears on the *Stream* tab.
 
 ## 0.4.0 — 2026-12-07
 
