@@ -1,0 +1,50 @@
+{
+"en": { "diagram": ["Desk PC", "Laptop", "Microphone", "System sound", "Encrypted · LAN only"],
+ "slides": [
+  ["One headset, two PCs", "Share your microphone and system sound with another PC on your network.", []],
+  ["Their mic, in your calls", "The other PC's microphone shows up here as a real microphone, ready for Teams, Discord or Zoom.", ["Works with free virtual cables such as VB-CABLE", "Send a mic, the sound a device plays, or both", "Play each stream on any output device"]],
+  ["Private by design", "Audio goes straight to the one PC you choose, and nowhere else.", ["AES-256-GCM on every packet", "A key only your two PCs share", "No accounts, servers or cloud"]],
+  ["Low latency, live", "Audio travels in 5 ms packets. See the delay as it happens and tune it to your network.", ["Adjustable jitter buffer", "Volume for each incoming stream", "Noise gate for your microphone"]],
+  ["Control it without looking", "Global hotkeys, push to talk and a small overlay that stays on top of your games.", ["Mute the mic or sound from any app", "Push to talk", "The overlay shows what is flowing"]],
+  ["Speaks your language", "English, Arabic, Chinese, French, Russian and Spanish. Follows Windows, or pick one.", ["Starts with Windows", "Notifications the way you like", "Updates through the Microsoft Store"]]]},
+"ar": { "diagram": ["كمبيوتر المكتب", "الكمبيوتر المحمول", "الميكروفون", "صوت النظام", "مشفّر · الشبكة المحلية فقط"],
+ "slides": [
+  ["سماعة واحدة، جهازا كمبيوتر", "شارك الميكروفون وصوت النظام مع كمبيوتر آخر على شبكتك.", []],
+  ["ميكروفونه في مكالماتك", "يظهر ميكروفون الكمبيوتر الآخر هنا كميكروفون حقيقي، جاهزًا لـ Teams أو Discord أو Zoom.", ["يعمل مع الكابلات الافتراضية المجانية مثل VB-CABLE", "أرسل الميكروفون أو صوت جهاز إخراج أو كليهما", "شغّل كل تدفق على أي جهاز إخراج"]],
+  ["الخصوصية في التصميم", "يذهب الصوت مباشرة إلى الكمبيوتر الذي تختاره، ولا مكان غيره.", ["تشفير AES-256-GCM لكل حزمة", "مفتاح لا يعرفه إلا جهازاك", "بلا حسابات أو خوادم أو سحابة"]],
+  ["زمن انتقال منخفض، مباشر", "ينتقل الصوت في حزم مدتها 5 مللي ثانية. شاهد التأخير لحظة بلحظة واضبطه لشبكتك.", ["مخزن ارتعاش قابل للضبط", "مستوى صوت لكل تدفق وارد", "بوابة ضوضاء للميكروفون"]],
+  ["تحكّم دون أن تنظر", "اختصارات عامة، واضغط للتحدث، ونافذة عائمة صغيرة تبقى فوق ألعابك.", ["اكتم الميكروفون أو الصوت من أي تطبيق", "اضغط للتحدث", "نافذة عائمة تعرض ما يتدفق"]],
+  ["يتحدث لغتك", "الإنجليزية والعربية والصينية والفرنسية والروسية والإسبانية. يتبع لغة Windows، أو اختر لغة.", ["يبدأ مع Windows", "إشعارات كما تريد", "تحديثات عبر Microsoft Store"]]]},
+"zh-Hans": { "diagram": ["台式电脑", "笔记本电脑", "麦克风", "系统声音", "加密 · 仅限局域网"],
+ "slides": [
+  ["一副耳机，两台电脑", "与网络中的另一台电脑共享麦克风和系统声音。", []],
+  ["对方的麦克风，用在你的通话里", "另一台电脑的麦克风在这里显示为真实麦克风，可直接用于 Teams、Discord 或 Zoom。", ["支持 VB-CABLE 等免费虚拟音频线", "发送麦克风、设备播放的声音，或两者都发", "每个音频流可在任意输出设备上播放"]],
+  ["隐私从设计开始", "音频直接发送到你选择的那台电脑，不经过任何其他地方。", ["每个数据包都使用 AES-256-GCM", "只有你的两台电脑知道的密钥", "无需账户、服务器或云"]],
+  ["低延迟，实时可见", "音频以 5 毫秒数据包传输。实时查看延迟，并根据网络进行调整。", ["可调抖动缓冲", "每个传入音频流单独调音量", "麦克风噪声门"]],
+  ["无需切换窗口即可控制", "全局快捷键、按键通话，以及始终显示在游戏上方的小悬浮窗。", ["在任何应用中静音麦克风或声音", "按键通话", "悬浮窗显示传输状态"]],
+  ["说你的语言", "英语、阿拉伯语、中文、法语、俄语和西班牙语。跟随 Windows，或自行选择。", ["随 Windows 启动", "按你的方式通知", "通过 Microsoft Store 更新"]]]},
+"fr": { "diagram": ["PC de bureau", "Portable", "Micro", "Son système", "Chiffré · réseau local uniquement"],
+ "slides": [
+  ["Un casque, deux PC", "Partagez votre micro et le son système avec un autre PC de votre réseau.", []],
+  ["Son micro, dans vos appels", "Le micro de l'autre PC apparaît ici comme un vrai micro, prêt pour Teams, Discord ou Zoom.", ["Fonctionne avec des câbles virtuels gratuits comme VB-CABLE", "Envoyez un micro, le son d'une sortie, ou les deux", "Écoutez chaque flux sur la sortie de votre choix"]],
+  ["Privé par conception", "Le son va directement au PC que vous choisissez, et nulle part ailleurs.", ["AES-256-GCM sur chaque paquet", "Une clé que seuls vos deux PC partagent", "Ni compte, ni serveur, ni cloud"]],
+  ["Faible latence, en direct", "Le son voyage en paquets de 5 ms. Voyez le délai en direct et réglez-le selon votre réseau.", ["Tampon de gigue réglable", "Volume pour chaque flux entrant", "Porte de bruit pour votre micro"]],
+  ["Tout contrôler sans regarder", "Raccourcis globaux, appuyer pour parler et une petite incrustation qui reste au-dessus de vos jeux.", ["Coupez le micro ou le son depuis n'importe quelle appli", "Appuyer pour parler", "L'incrustation montre ce qui passe"]],
+  ["Il parle votre langue", "Anglais, arabe, chinois, français, russe et espagnol. Suit Windows, ou choisissez-en une.", ["Démarre avec Windows", "Notifications à votre goût", "Mises à jour via le Microsoft Store"]]]},
+"ru": { "diagram": ["Настольный ПК", "Ноутбук", "Микрофон", "Системный звук", "Шифрование · только локальная сеть"],
+ "slides": [
+  ["Одна гарнитура, два ПК", "Передавайте микрофон и системный звук на другой ПК в вашей сети.", []],
+  ["Его микрофон — в ваших звонках", "Микрофон другого ПК появляется здесь как настоящий микрофон — для Teams, Discord или Zoom.", ["Работает с бесплатными виртуальными кабелями, например VB-CABLE", "Отправляйте микрофон, звук устройства или и то и другое", "Каждый поток — на любое устройство вывода"]],
+  ["Приватность по умолчанию", "Звук идёт напрямую на выбранный вами ПК и больше никуда.", ["AES-256-GCM для каждого пакета", "Ключ знают только ваши два ПК", "Без аккаунтов, серверов и облака"]],
+  ["Низкая задержка в реальном времени", "Звук передаётся пакетами по 5 мс. Следите за задержкой и настройте её под свою сеть.", ["Настраиваемый буфер джиттера", "Громкость для каждого входящего потока", "Шумовой гейт для микрофона"]],
+  ["Управление не глядя", "Глобальные горячие клавиши, режим рации и маленький оверлей поверх игр.", ["Выключайте микрофон или звук из любого приложения", "Режим рации", "Оверлей показывает, что передаётся"]],
+  ["Говорит на вашем языке", "Английский, арабский, китайский, французский, русский и испанский. Как в Windows или на ваш выбор.", ["Запуск вместе с Windows", "Уведомления по вашему выбору", "Обновления через Microsoft Store"]]]},
+"es": { "diagram": ["PC de escritorio", "Portátil", "Micrófono", "Sonido del sistema", "Cifrado · solo red local"],
+ "slides": [
+  ["Unos auriculares, dos PC", "Comparte tu micrófono y el sonido del sistema con otro PC de tu red.", []],
+  ["Su micrófono, en tus llamadas", "El micrófono del otro PC aparece aquí como un micrófono real, listo para Teams, Discord o Zoom.", ["Funciona con cables virtuales gratuitos como VB-CABLE", "Envía un micrófono, el sonido de una salida o ambos", "Reproduce cada flujo en cualquier salida"]],
+  ["Privado por diseño", "El audio va directo al PC que eliges y a ningún otro sitio.", ["AES-256-GCM en cada paquete", "Una clave que solo comparten tus dos PC", "Sin cuentas, servidores ni nube"]],
+  ["Baja latencia, en directo", "El audio viaja en paquetes de 5 ms. Ve el retardo en directo y ajústalo a tu red.", ["Búfer de fluctuación ajustable", "Volumen para cada flujo entrante", "Puerta de ruido para tu micrófono"]],
+  ["Contrólalo sin mirar", "Atajos globales, pulsar para hablar y una pequeña superposición que se queda sobre tus juegos.", ["Silencia el micrófono o el sonido desde cualquier app", "Pulsar para hablar", "La superposición muestra lo que circula"]],
+  ["Habla tu idioma", "Inglés, árabe, chino, francés, ruso y español. Sigue a Windows, o elige uno.", ["Se inicia con Windows", "Notificaciones a tu gusto", "Actualizaciones desde Microsoft Store"]]]}
+}

@@ -1,6 +1,6 @@
 # Microsoft Store listing text
 
-Paste-ready text for Partner Center → *Store listings*, one listing per language, each with one screenshot (`publish/store-screenshots/stream-tab.png`). The app package already declares these languages (`packaging/AppxManifest.xml`) and carries a one-line description for each (`packaging/Strings/<lang>/Resources.resw`).
+Paste-ready text for Partner Center → *Store listings*, one listing per language, each with the six slides from `publish/store-screenshots/<lang>/` in order (`pwsh tools/screenshots/render.ps1` makes them). The app package already declares these languages (`packaging/AppxManifest.xml`) and carries a one-line description for each (`packaging/Strings/<lang>/Resources.resw`).
 
 The product name stays **Voice Without Borders** in every language.
 

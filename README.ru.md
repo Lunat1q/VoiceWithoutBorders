@@ -12,7 +12,7 @@
 
 **[Установка](docs/install.md)** · **[Вопросы и решение проблем](docs/faq.md)** · **[Конфиденциальность](docs/privacy.md)** (на английском)
 
-<img src="docs/screenshots/stream-tab.png" width="420" alt="Вкладка «Трансляция»: подключено, отправка, 6 мс туда и обратно"> <img src="docs/screenshots/overlay.png" alt="Оверлей с потоками микрофона и звука">
+<img src="docs/screenshots/stream-tab.png" width="420" alt="Вкладка «Трансляция»: подключено, отправка, 3 мс туда и обратно"> <img src="docs/screenshots/overlay.png" alt="Оверлей с потоками микрофона и звука">
 
 ## Типичная схема: одна гарнитура, два компьютера
 

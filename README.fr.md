@@ -12,7 +12,7 @@ L'application parle les six langues de l'ONU : anglais, arabe, chinois (simplifi
 
 **[Guide d'installation](docs/install.md)** · **[FAQ et dépannage](docs/faq.md)** · **[Confidentialité](docs/privacy.md)** (en anglais)
 
-<img src="docs/screenshots/stream-tab.png" width="420" alt="Onglet Diffusion : connecté, envoi, aller-retour de 6 ms"> <img src="docs/screenshots/overlay.png" alt="Overlay montrant les flux micro et son">
+<img src="docs/screenshots/stream-tab.png" width="420" alt="Onglet Diffusion : connecté, envoi, aller-retour de 3 ms"> <img src="docs/screenshots/overlay.png" alt="Overlay montrant les flux micro et son">
 
 ## Configuration type : un casque, deux ordinateurs
 

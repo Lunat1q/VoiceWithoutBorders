@@ -39,7 +39,7 @@ Open Voice Without Borders on both computers.
 2. Copy the **shared key** from the first computer and type it on the second. Both must match exactly.
 3. **Devices** tab: pick what to send and where to play what arrives. See the [one-headset example](../README.md#typical-setup-one-headset-two-computers).
 
-![Devices tab on the computer with the headset: its mic is sent, the other computer's sound plays on the headset](screenshots/devices-tab.png)
+![Devices tab on the laptop: its sound is sent, and the other computer's mic becomes CABLE Output for Teams or Discord](screenshots/devices-tab.png)
 
 4. Press **Start** on both.
 

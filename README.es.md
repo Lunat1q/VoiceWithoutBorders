@@ -12,7 +12,7 @@ La aplicación habla los seis idiomas de la ONU: inglés, árabe, chino (simplif
 
 **[Guía de instalación](docs/install.md)** · **[Preguntas frecuentes](docs/faq.md)** · **[Privacidad](docs/privacy.md)** (en inglés)
 
-<img src="docs/screenshots/stream-tab.png" width="420" alt="Pestaña Transmisión: conectado, enviando, 6 ms de ida y vuelta"> <img src="docs/screenshots/overlay.png" alt="Superposición con los flujos de micrófono y sonido">
+<img src="docs/screenshots/stream-tab.png" width="420" alt="Pestaña Transmisión: conectado, enviando, 3 ms de ida y vuelta"> <img src="docs/screenshots/overlay.png" alt="Superposición con los flujos de micrófono y sonido">
 
 ## Configuración típica: unos auriculares, dos equipos
 

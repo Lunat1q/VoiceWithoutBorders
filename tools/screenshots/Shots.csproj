@@ -1,0 +1,19 @@
+<!-- Store and docs screenshots: renders the real tabs with fake services, so it opens no audio device or socket.
+     Run from the repo root: pwsh tools\screenshots\render.ps1 -->
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <NoWarn>$(NoWarn);WPF0001</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\VoiceWithoutBorders\VoiceWithoutBorders.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="text.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\VoiceWithoutBorders\Assets\app.png" Link="app.png" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

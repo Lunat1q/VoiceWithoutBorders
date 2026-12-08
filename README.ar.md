@@ -14,7 +14,7 @@
 
 **[دليل التثبيت](docs/install.md)** · **[الأسئلة الشائعة وحل المشكلات](docs/faq.md)** · **[الخصوصية](docs/privacy.md)** (بالإنجليزية)
 
-<img src="docs/screenshots/stream-tab.png" width="420" alt="علامة التبويب البث: متصل، يرسل، 6 مللي ثانية ذهابًا وإيابًا"> <img src="docs/screenshots/overlay.png" alt="النافذة العائمة تعرض تدفقي الميكروفون والصوت">
+<img src="docs/screenshots/stream-tab.png" width="420" alt="علامة التبويب البث: متصل، يرسل، 3 مللي ثانية ذهابًا وإيابًا"> <img src="docs/screenshots/overlay.png" alt="النافذة العائمة تعرض تدفقي الميكروفون والصوت">
 
 ## الإعداد المعتاد: سماعة رأس واحدة وجهازا كمبيوتر
 

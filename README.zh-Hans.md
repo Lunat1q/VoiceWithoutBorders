@@ -12,7 +12,7 @@
 
 **[安装指南](docs/install.md)** · **[常见问题与故障排除](docs/faq.md)** · **[隐私](docs/privacy.md)**（英文）
 
-<img src="docs/screenshots/stream-tab.png" width="420" alt="传输选项卡：已连接、正在发送、往返 6 毫秒"> <img src="docs/screenshots/overlay.png" alt="显示麦克风和声音流的悬浮窗">
+<img src="docs/screenshots/stream-tab.png" width="420" alt="传输选项卡：已连接、正在发送、往返 3 毫秒"> <img src="docs/screenshots/overlay.png" alt="显示麦克风和声音流的悬浮窗">
 
 ## 典型用法：一副耳机，两台电脑
 

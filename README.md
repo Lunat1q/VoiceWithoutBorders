@@ -12,7 +12,7 @@ The app speaks the six UN languages: English, Arabic, Chinese (Simplified), Fren
 
 **[Install guide](docs/install.md)** · **[FAQ and troubleshooting](docs/faq.md)** · **[Privacy](docs/privacy.md)**
 
-<img src="docs/screenshots/stream-tab.png" width="420" alt="Stream tab: connected, sending, 6 ms round trip"> <img src="docs/screenshots/overlay.png" alt="Overlay pill showing the microphone and sound streams">
+<img src="docs/screenshots/stream-tab.png" width="420" alt="Stream tab: connected, sending, 3 ms round trip"> <img src="docs/screenshots/overlay.png" alt="Overlay pill showing the microphone and sound streams">
 
 ## Typical setup: one headset, two computers
 
