@@ -1,6 +1,6 @@
 # Microsoft Store listing text
 
-Paste-ready text for Partner Center → *Store listings*, one listing per language. The app package already declares these languages (`packaging/AppxManifest.xml`) and carries a one-line description for each (`packaging/Strings/<lang>/Resources.resw`).
+Paste-ready text for Partner Center → *Store listings*, one listing per language, each with one screenshot (`publish/store-screenshots/stream-tab.png`). The app package already declares these languages (`packaging/AppxManifest.xml`) and carries a one-line description for each (`packaging/Strings/<lang>/Resources.resw`).
 
 The product name stays **Voice Without Borders** in every language.
 
@@ -24,6 +24,17 @@ Voice Without Borders shares a microphone and system sound between two Windows P
 
 Free and open source (GPL-3.0).
 
+**Product features**
+
+- Share a microphone and system sound between two PCs on your network
+- Use the other PC's microphone in Teams, Discord or Zoom
+- Encrypted, LAN only: no accounts, servers or cloud
+- Global hotkeys, push to talk and an always-on-top overlay
+
+**What's new in this version**
+
+Now in six languages: English, Arabic, Chinese (Simplified), French, Russian and Spanish. The app follows the Windows display language; pick another under General > Language. Stop no longer gets cut off when a long update-check result appears.
+
 ## العربية (ar)
 
 **الوصف المختصر**
@@ -43,6 +54,17 @@ Free and open source (GPL-3.0).
 • متوفر بالإنجليزية والعربية والصينية (المبسطة) والفرنسية والروسية والإسبانية.
 
 مجاني ومفتوح المصدر (GPL-3.0).
+
+**ميزات المنتج**
+
+- شارك الميكروفون وصوت النظام بين جهازي كمبيوتر على شبكتك
+- استخدم ميكروفون الكمبيوتر الآخر في Teams أو Discord أو Zoom
+- مشفّر وعلى الشبكة المحلية فقط: بلا حسابات أو خوادم أو سحابة
+- اختصارات عامة، واضغط للتحدث، ونافذة عائمة تبقى في المقدمة
+
+**الجديد في هذا الإصدار**
+
+أصبح التطبيق متوفرًا بست لغات: الإنجليزية والعربية والصينية (المبسطة) والفرنسية والروسية والإسبانية. يتبع لغة عرض Windows، ويمكنك اختيار لغة أخرى من عام > اللغة.
 
 ## 中文（简体）(zh-hans)
 
@@ -64,6 +86,17 @@ Voice Without Borders 在同一网络中的两台 Windows 电脑之间共享麦�
 
 免费开源（GPL-3.0）。
 
+**产品功能**
+
+- 在网络中的两台电脑之间共享麦克风和系统声音
+- 在 Teams、Discord 或 Zoom 中使用另一台电脑的麦克风
+- 加密传输，仅限局域网：无需账户、服务器或云
+- 全局快捷键、按键通话和始终置顶的悬浮窗
+
+**此版本的新增功能**
+
+现已支持六种语言：英语、阿拉伯语、中文（简体）、法语、俄语和西班牙语。应用跟随 Windows 显示语言，也可在“常规 > 语言”中选择其他语言。
+
 ## Français (fr)
 
 **Description courte**
@@ -83,6 +116,17 @@ Voice Without Borders partage un micro et le son système entre deux PC Windows 
 • Disponible en anglais, arabe, chinois (simplifié), français, russe et espagnol.
 
 Gratuit et open source (GPL-3.0).
+
+**Fonctionnalités**
+
+- Partagez un micro et le son système entre deux PC de votre réseau
+- Utilisez le micro de l'autre PC dans Teams, Discord ou Zoom
+- Chiffré, réseau local uniquement : ni compte, ni serveur, ni cloud
+- Raccourcis globaux, appuyer pour parler et incrustation toujours visible
+
+**Nouveautés de cette version**
+
+Désormais disponible en six langues : anglais, arabe, chinois (simplifié), français, russe et espagnol. L'application suit la langue d'affichage de Windows ; choisissez-en une autre dans Général > Langue.
 
 ## Русский (ru)
 
@@ -104,6 +148,17 @@ Voice Without Borders передаёт микрофон и системный з
 
 Бесплатно и с открытым исходным кодом (GPL-3.0).
 
+**Возможности**
+
+- Передача микрофона и системного звука между двумя ПК в вашей сети
+- Микрофон другого ПК в Teams, Discord или Zoom
+- Шифрование, только локальная сеть: без аккаунтов, серверов и облака
+- Глобальные горячие клавиши, режим рации и оверлей поверх всех окон
+
+**Что нового в этой версии**
+
+Теперь на шести языках: английском, арабском, китайском (упрощённом), французском, русском и испанском. Приложение следует языку интерфейса Windows; другой язык можно выбрать в разделе «Общие > Язык».
+
 ## Español (es)
 
 **Descripción breve**
@@ -123,3 +178,14 @@ Voice Without Borders comparte un micrófono y el sonido del sistema entre dos P
 • Disponible en inglés, árabe, chino (simplificado), francés, ruso y español.
 
 Gratis y de código abierto (GPL-3.0).
+
+**Características**
+
+- Comparte un micrófono y el sonido del sistema entre dos PC de tu red
+- Usa el micrófono del otro PC en Teams, Discord o Zoom
+- Cifrado y solo en red local: sin cuentas, servidores ni nube
+- Atajos globales, pulsar para hablar y una superposición siempre visible
+
+**Novedades de esta versión**
+
+Ya disponible en seis idiomas: inglés, árabe, chino (simplificado), francés, ruso y español. La aplicación sigue el idioma de Windows; elige otro en General > Idioma.
