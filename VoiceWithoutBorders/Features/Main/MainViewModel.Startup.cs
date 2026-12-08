@@ -13,7 +13,7 @@ public sealed partial class MainViewModel
     public static readonly IReadOnlyList<TimeSpan> AutoConnectRetryDelays =
         [TimeSpan.FromSeconds(1), TimeSpan.FromSeconds(2), TimeSpan.FromSeconds(5)];
 
-    /// <summary>Lives in Task Scheduler, not in the settings file, so it never disagrees with what Windows does.</summary>
+    /// <summary>Lives in Windows (Task Scheduler, or the Store package's startup task), not in the settings file, so it never disagrees with what Windows does.</summary>
     [ObservableProperty] private bool _startWithWindows;
 
     [ObservableProperty] private bool _autoConnect;
@@ -21,7 +21,7 @@ public sealed partial class MainViewModel
     partial void OnStartWithWindowsChanged(bool value)
     {
         if (!_loading)
-            ApplyStartWithWindows(value);
+            _ = ApplyStartWithWindowsAsync(value);
     }
 
     /// <summary>Called once when Windows launched the app at sign-in.</summary>
@@ -59,26 +59,26 @@ public sealed partial class MainViewModel
     public static TimeSpan RetryDelay(IReadOnlyList<TimeSpan> retryDelays, int attempt) =>
         retryDelays[Math.Min(attempt, retryDelays.Count) - 1];
 
-    private void LoadStartup(AppSettings settings)
+    private void LoadStartup(AppSettings settings) => AutoConnect = settings.AutoConnect;
+
+    /// <summary>After loading, so turning the box on also re-registers: the exe may have moved since then.</summary>
+    private async Task ReadStartWithWindowsAsync()
     {
-        AutoConnect = settings.AutoConnect;
         try
         {
-            StartWithWindows = _startup.IsEnabled;
+            StartWithWindows = await _startup.IsEnabledAsync();
         }
         catch (Exception ex)
         {
             Status = $"Could not read the Windows startup setting: {ex.Message}";
         }
-        if (StartWithWindows)
-            ApplyStartWithWindows(true); // the exe may have moved since it was registered
     }
 
-    private void ApplyStartWithWindows(bool enabled)
+    private async Task ApplyStartWithWindowsAsync(bool enabled)
     {
         try
         {
-            _startup.SetEnabled(enabled);
+            await _startup.SetEnabledAsync(enabled);
         }
         catch (Exception ex)
         {

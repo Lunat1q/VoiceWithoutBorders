@@ -43,7 +43,8 @@ VoiceWithoutBorders/
     │                             #   WireFormat (48k/16/2, 5 ms chunks, chunking, gain + resampling helpers)
     ├── Interop/                  # NativeMethods (user32), IGlobalHotkeys/GlobalHotkeys (RegisterHotKey on the main window;
     │                             #   held shortcuts poll GetAsyncKeyState until released, no keyboard hook),
-    │                             #   IStartupRegistration/ScheduledTaskStartupRegistration (per-user logon task; migrates the old HKCU Run entry)
+    │                             #   IStartupRegistration/ScheduledTaskStartupRegistration (per-user logon task; migrates the old HKCU Run entry),
+    │                             #   PackagedStartupRegistration (Store build: the manifest's StartupTask), PackageIdentity (running from MSIX?)
     ├── Network/                  # IPeerTransport/UdpPeerTransport (dual-stack socket, receive loop, stats),
     │                             #   PacketCodec (framing, AES-GCM, key derivation, replay window), PacketType,
     │                             #   HeartbeatPayload + RoundTripClock (NTP-style round trip, no clock sync),
@@ -57,9 +58,14 @@ VoiceWithoutBorders/
 `installer/VoiceWithoutBorders.iss`: Inno Setup, per user (`%LOCALAPPDATA%\Programs`), wraps the single-file exe and
 LICENSE, removes the startup task (and any old Run entry) on uninstall, reopens the app after a silent install.
 
+`packaging/`: Microsoft Store build. `AppxManifest.xml` (identity from Partner Center, full trust, microphone, StartupTask
+off until ticked), `Images/` (logos from `tools/make_icon.py`), `build-msix.ps1` (publish → makepri → makeappx, unsigned:
+the Store signs). The same exe detects the package at runtime (`PackageIdentity`): no GitHub update check or button, and
+Start with Windows goes through the StartupTask. Installer and zip copies keep updating from GitHub.
+
 ## Tests (`VoiceWithoutBorders.Tests/`)
 
-Mirrors the app tree: `Features/{Hotkeys,Main,Overlay,Settings,Streaming,Updates}`, `Infrastructure/{Audio,Network,Updates}`, `Extensions/`.
+Mirrors the app tree: `Features/{Hotkeys,Main,Overlay,Settings,Streaming,Updates}`, `Infrastructure/{Audio,Network,Updates}`, `Extensions/`, `Packaging/` (manifest vs app).
 Windows, tray icon and hotkeys are thin Win32/WPF glue and are not unit-tested; their logic lives in view models.
 
 ## Data flow

@@ -21,16 +21,17 @@ public sealed class ScheduledTaskStartupRegistration : IStartupRegistration
     // Versions up to 0.2.3 started from here; moved to the task the next time the app opens.
     private const string LegacyRunKey = @"Software\Microsoft\Windows\CurrentVersion\Run";
 
-    public bool IsEnabled => TaskExists() || LegacyRunEntryExists();
+    // schtasks.exe takes a moment; off the UI thread.
+    public Task<bool> IsEnabledAsync() => Task.Run(() => TaskExists() || LegacyRunEntryExists());
 
-    public void SetEnabled(bool enabled)
+    public Task SetEnabledAsync(bool enabled) => Task.Run(() =>
     {
         RemoveLegacyRunEntry();
         if (enabled)
             CreateTask();
         else if (TaskExists())
             Schtasks($"/Delete /TN \"{TaskName}\" /F");
-    }
+    });
 
     /// <summary>
     /// Task Scheduler defaults would hurt a long-running audio app: below-normal CPU and I/O priority (7), a kill

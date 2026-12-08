@@ -1,6 +1,7 @@
 """Renders the app icon: a microphone with sound waves going both ways.
 
-Usage: python tools/make_icon.py   (writes VoiceWithoutBorders/Assets/app.ico and app.png)
+Usage: python tools/make_icon.py   (writes VoiceWithoutBorders/Assets/app.ico and app.png, and the Store logos in
+packaging/Images)
 Needs Pillow.
 """
 from pathlib import Path
@@ -8,7 +9,9 @@ from pathlib import Path
 from PIL import Image, ImageDraw
 
 S = 1024  # draw large, downsample for clean anti-aliasing
-OUT = Path(__file__).resolve().parent.parent / "VoiceWithoutBorders" / "Assets"
+ROOT = Path(__file__).resolve().parent.parent
+OUT = ROOT / "VoiceWithoutBorders" / "Assets"
+STORE = ROOT / "packaging" / "Images"
 TOP_LEFT, BOTTOM_RIGHT = (57, 73, 171), (0, 172, 193)  # indigo -> teal
 WHITE = (255, 255, 255, 255)
 
@@ -47,6 +50,29 @@ def main() -> None:
     icon = image.resize((256, 256), Image.Resampling.LANCZOS)
     icon.save(OUT / "app.png")
     icon.save(OUT / "app.ico", sizes=[(16, 16), (24, 24), (32, 32), (48, 48), (64, 64), (128, 128), (256, 256)])
+    store_logos(image)
+
+
+def store_logos(image: Image.Image) -> None:
+    """MSIX logos; makepri picks the scale or target size Windows asks for."""
+    STORE.mkdir(parents=True, exist_ok=True)
+
+    def save(name: str, width: int, height: int | None = None) -> None:
+        height = height or width
+        canvas = Image.new("RGBA", (width, height))
+        side = min(width, height)
+        canvas.alpha_composite(image.resize((side, side), Image.Resampling.LANCZOS), ((width - side) // 2, (height - side) // 2))
+        canvas.save(STORE / name)
+
+    for scale in (100, 200):
+        f = scale // 100
+        save(f"StoreLogo.scale-{scale}.png", 50 * f)
+        save(f"Square150x150Logo.scale-{scale}.png", 150 * f)
+        save(f"Square44x44Logo.scale-{scale}.png", 44 * f)
+        save(f"Wide310x150Logo.scale-{scale}.png", 310 * f, 150 * f)
+    for size in (16, 24, 32, 48, 256):  # taskbar and Start list; unplated = no tile colour behind it
+        save(f"Square44x44Logo.targetsize-{size}.png", size)
+        save(f"Square44x44Logo.targetsize-{size}_altform-unplated.png", size)
 
 
 if __name__ == "__main__":

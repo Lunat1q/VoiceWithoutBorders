@@ -41,7 +41,8 @@ public partial class App : Application
         var services = _host.Services;
         var window = services.GetRequiredService<MainWindow>();
         MainWindow = window;
-        var startedWithWindows = e.Args.Contains(ScheduledTaskStartupRegistration.LaunchArgument);
+        var startedWithWindows = e.Args.Contains(ScheduledTaskStartupRegistration.LaunchArgument)
+            || (PackageIdentity.IsPackaged && PackagedStartupRegistration.LaunchedAtSignIn());
         if (!startedWithWindows)
             window.Show(); // at sign-in it stays in the tray
 

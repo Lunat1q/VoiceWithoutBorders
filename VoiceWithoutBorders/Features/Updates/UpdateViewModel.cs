@@ -8,9 +8,14 @@ namespace VoiceWithoutBorders.Features.Updates;
 /// <summary>
 /// Offers a newer release and installs it only when the user says so. The check and its failures are silent.
 /// Installing closes the app for a few seconds; when it was streaming, it streams again once reopened.
+/// The Store build never checks: the Store updates it, and its policy forbids updating any other way.
 /// </summary>
-public sealed partial class UpdateViewModel(IUpdateChecker checker, IUpdateInstaller installer, IStreamingService streaming) : ObservableObject
+public sealed partial class UpdateViewModel(IUpdateChecker checker, IUpdateInstaller installer, IStreamingService streaming, bool selfUpdates = true)
+    : ObservableObject
 {
+    /// <summary>False in the Store build; hides <c>Check for updates</c>.</summary>
+    public bool SelfUpdates { get; } = selfUpdates;
+
     [ObservableProperty]
     [NotifyPropertyChangedFor(nameof(IsOffered), nameof(Headline))]
     private UpdateInfo? _available;
@@ -41,6 +46,8 @@ public sealed partial class UpdateViewModel(IUpdateChecker checker, IUpdateInsta
 
     public async Task CheckInBackgroundAsync()
     {
+        if (!SelfUpdates)
+            return;
         try
         {
             Available = await checker.CheckAsync();

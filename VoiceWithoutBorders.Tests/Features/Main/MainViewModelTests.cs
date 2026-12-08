@@ -539,12 +539,31 @@ public partial class MainViewModelTests
     [Fact]
     public void StartWithWindows_ReadFromWindowsAndRefreshedWithTheCurrentExe()
     {
-        _startup.Setup(s => s.IsEnabled).Returns(true);
+        _startup.Setup(s => s.IsEnabledAsync()).ReturnsAsync(true);
 
         var vm = Create();
 
         vm.StartWithWindows.Should().BeTrue();
-        _startup.Verify(s => s.SetEnabled(true), Times.Once);
+        _startup.Verify(s => s.SetEnabledAsync(true), Times.Once);
+    }
+
+    [Fact]
+    public void StartWithWindows_Off_NotRegistered()
+    {
+        var vm = Create();
+
+        vm.StartWithWindows.Should().BeFalse();
+        _startup.Verify(s => s.SetEnabledAsync(It.IsAny<bool>()), Times.Never);
+    }
+
+    [Fact]
+    public void StartWithWindows_ReadFails_ShowsStatus()
+    {
+        _startup.Setup(s => s.IsEnabledAsync()).ThrowsAsync(new InvalidOperationException("no task service"));
+
+        var vm = Create();
+
+        vm.Status.Should().Contain("no task service");
     }
 
     [Fact]
@@ -555,20 +574,20 @@ public partial class MainViewModelTests
         vm.StartWithWindows = true;
         vm.StartWithWindows = false;
 
-        _startup.Verify(s => s.SetEnabled(true), Times.Once);
-        _startup.Verify(s => s.SetEnabled(false), Times.Once);
+        _startup.Verify(s => s.SetEnabledAsync(true), Times.Once);
+        _startup.Verify(s => s.SetEnabledAsync(false), Times.Once);
         _store.Verify(s => s.Save(It.IsAny<AppSettings>()), Times.Never);
     }
 
     [Fact]
     public void StartWithWindows_RegistryFails_ShowsStatus()
     {
-        _startup.Setup(s => s.SetEnabled(true)).Throws(new UnauthorizedAccessException("denied"));
+        _startup.Setup(s => s.SetEnabledAsync(true)).ThrowsAsync(new InvalidOperationException("Windows has it turned off"));
         var vm = Create();
 
         vm.StartWithWindows = true;
 
-        vm.Status.Should().Contain("denied");
+        vm.Status.Should().Contain("Windows has it turned off");
     }
 
     [Fact]

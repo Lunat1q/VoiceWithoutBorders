@@ -82,6 +82,7 @@ public sealed partial class MainViewModel : ObservableObject
         LoadNotifications(settings);
         LoadDevices(settings);
         _loading = false;
+        _ = ReadStartWithWindowsAsync();
         UpdateDiscovery();
     }
 

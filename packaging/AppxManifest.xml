@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Microsoft Store (MSIX) package. Built by packaging/build-msix.ps1, which fills in Version from the csproj.
+  Identity Name, Publisher and PublisherDisplayName must match Partner Center: your app > Product identity.
+-->
+<Package
+  xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10"
+  xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10"
+  xmlns:desktop="http://schemas.microsoft.com/appx/manifest/desktop/windows10"
+  xmlns:rescap="http://schemas.microsoft.com/appx/manifest/foundation/windows10/restrictedcapabilities"
+  IgnorableNamespaces="uap desktop rescap">
+
+  <Identity Name="REPLACE.VoiceWithoutBorders" Publisher="CN=00000000-0000-0000-0000-000000000000"
+            Version="0.0.0.0" ProcessorArchitecture="x64" />
+
+  <Properties>
+    <DisplayName>Voice Without Borders</DisplayName>
+    <PublisherDisplayName>REPLACE</PublisherDisplayName>
+    <Logo>Images\StoreLogo.png</Logo>
+  </Properties>
+
+  <Dependencies>
+    <TargetDeviceFamily Name="Windows.Desktop" MinVersion="10.0.19041.0" MaxVersionTested="10.0.26100.0" />
+  </Dependencies>
+
+  <Resources>
+    <Resource Language="en-us" />
+  </Resources>
+
+  <Applications>
+    <Application Id="App" Executable="VoiceWithoutBorders.exe" EntryPoint="Windows.FullTrustApplication">
+      <uap:VisualElements DisplayName="Voice Without Borders"
+                          Description="Share your microphone and system sound with another PC on your network."
+                          BackgroundColor="transparent"
+                          Square150x150Logo="Images\Square150x150Logo.png" Square44x44Logo="Images\Square44x44Logo.png">
+        <uap:DefaultTile Wide310x150Logo="Images\Wide310x150Logo.png" />
+      </uap:VisualElements>
+      <Extensions>
+        <!-- Off until "Start with Windows" is ticked (PackagedStartupRegistration; same TaskId). -->
+        <desktop:Extension Category="windows.startupTask">
+          <desktop:StartupTask TaskId="VoiceWithoutBorders" Enabled="false" DisplayName="Voice Without Borders" />
+        </desktop:Extension>
+      </Extensions>
+    </Application>
+  </Applications>
+
+  <Capabilities>
+    <rescap:Capability Name="runFullTrust" />
+    <DeviceCapability Name="microphone" />
+  </Capabilities>
+</Package>

@@ -17,7 +17,8 @@ namespace VoiceWithoutBorders.Extensions;
 public static class ServiceCollectionExtensions
 {
     public static IServiceCollection AddVoiceWithoutBorders(this IServiceCollection services) =>
-        services.AddSettings().AddAudio().AddNetworking().AddStreaming().AddUpdates().AddUi();
+        services.AddSettings().AddAudio().AddNetworking().AddStreaming()
+            .AddUpdates(PackageIdentity.IsPackaged).AddUi(PackageIdentity.IsPackaged);
 
     public static IServiceCollection AddSettings(this IServiceCollection services) =>
         services.AddSingleton<ISettingsStore>(provider =>
@@ -36,20 +37,22 @@ public static class ServiceCollectionExtensions
     public static IServiceCollection AddStreaming(this IServiceCollection services) =>
         services.AddSingleton<IStreamingService, StreamingService>();
 
-    /// <summary>GitHub Releases is the feed, the Inno Setup installer the payload.</summary>
-    public static IServiceCollection AddUpdates(this IServiceCollection services) =>
+    /// <summary>GitHub Releases is the feed, the Inno Setup installer the payload. Off in the Store build.</summary>
+    public static IServiceCollection AddUpdates(this IServiceCollection services, bool packaged = false) =>
         services
             .AddSingleton<IUpdateChecker, GitHubUpdateChecker>()
             .AddSingleton<IUpdateInstaller, InnoSetupUpdateInstaller>()
-            .AddSingleton<UpdateViewModel>();
+            .AddSingleton(provider => new UpdateViewModel(provider.GetRequiredService<IUpdateChecker>(),
+                provider.GetRequiredService<IUpdateInstaller>(), provider.GetRequiredService<IStreamingService>(), selfUpdates: !packaged));
 
-    public static IServiceCollection AddUi(this IServiceCollection services) =>
+    /// <param name="packaged">Store (MSIX) build: starts with Windows through its package's startup task.</param>
+    public static IServiceCollection AddUi(this IServiceCollection services, bool packaged = false) =>
         services
             .AddSingleton<MainViewModel>()
             .AddSingleton<MainWindow>()
             .AddSingleton<OverlayWindow>()
             .AddSingleton<TrayIcon>()
             .AddSingleton<IGlobalHotkeys, GlobalHotkeys>()
-            .AddSingleton<IStartupRegistration, ScheduledTaskStartupRegistration>()
+            .AddSingleton<IStartupRegistration>(_ => packaged ? new PackagedStartupRegistration() : new ScheduledTaskStartupRegistration())
             .AddSingleton<HotkeyController>();
 }

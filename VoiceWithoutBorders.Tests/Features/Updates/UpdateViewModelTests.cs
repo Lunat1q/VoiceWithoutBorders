@@ -36,6 +36,19 @@ public class UpdateViewModelTests
     }
 
     [Fact]
+    public async Task Check_StoreBuild_NeverAsksGitHub()
+    {
+        _checker.Setup(c => c.CheckAsync(It.IsAny<CancellationToken>())).ReturnsAsync(Update);
+        var vm = new UpdateViewModel(_checker.Object, _installer.Object, _streaming.Object, selfUpdates: false);
+
+        await vm.CheckInBackgroundAsync();
+
+        vm.SelfUpdates.Should().BeFalse();
+        vm.IsOffered.Should().BeFalse();
+        _checker.Verify(c => c.CheckAsync(It.IsAny<CancellationToken>()), Times.Never);
+    }
+
+    [Fact]
     public async Task Check_Current_NothingOffered()
     {
         var vm = Create();

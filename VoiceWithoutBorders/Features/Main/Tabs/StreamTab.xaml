@@ -115,10 +115,16 @@
                     </StackPanel>
                     <DockPanel Margin="0,12,0,0">
                         <!-- Same row as Start/Stop so the tab stays its height; the result sits beside the button. -->
+                        <!-- The Store build updates through the Store only, so it has no update button; the link stays. -->
                         <StackPanel DockPanel.Dock="Right" Orientation="Horizontal">
                             <TextBlock Style="{StaticResource Hint}" Margin="0,0,8,0" VerticalAlignment="Center"
                                        Text="{Binding Update.CheckResult}" />
-                            <Button Content="_Check for updates" Command="{Binding Update.CheckNowCommand}" />
+                            <TextBlock Margin="0,0,12,0" VerticalAlignment="Center">
+                                <Hyperlink NavigateUri="https://github.com/Lunat1q/VoiceWithoutBorders" RequestNavigate="OpenLink"
+                                           ToolTip="github.com/Lunat1q/VoiceWithoutBorders: releases, source, issues">GitHub</Hyperlink>
+                            </TextBlock>
+                            <Button Content="_Check for updates" Command="{Binding Update.CheckNowCommand}"
+                                    Visibility="{Binding Update.SelfUpdates, Converter={StaticResource VisibleWhenTrue}}" />
                         </StackPanel>
                         <StackPanel Orientation="Horizontal">
                             <!-- AccessText: the accent template does not turn "_t" into an access key by itself. -->
