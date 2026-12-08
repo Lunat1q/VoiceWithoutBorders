@@ -48,6 +48,7 @@ VB-CABLE 未随附（其许可证不允许再分发）；请通过上面的链�
 
 1. 在两台电脑上从 [Releases](https://github.com/Lunat1q/VoiceWithoutBorders/releases/latest) 下载 `VoiceWithoutBorders-Setup-<version>.exe` 并运行。它只为你的账户安装（无需管理员权限，安装到 `%LOCALAPPDATA%\Programs`），并在应用内提示新版本：**立即更新**会关闭应用、安装并重新打开（如果之前在传输，会继续传输）。无需安装 .NET（64 位 Windows 11，或 Windows 10 2004 及更高版本）。应用没有代码签名，首次运行时 SmartScreen 可能会警告：**更多信息 → 仍要运行**。
    不想安装？`VoiceWithoutBorders-<version>-win-x64.zip` 中是同一个独立 exe。它也会收到更新提示，更新时安装常规版本。
+   或者从 [Microsoft Store](https://apps.microsoft.com/detail/9N2SNBSMG43V) 安装：由应用商店签名，不会出现 SmartScreen 警告，并由应用商店负责更新。
 2. 在两台电脑上启动 Voice Without Borders。
 3. 在每台电脑上输入**另一台**电脑的名称或 IP 地址，以及相同的 **UDP 端口**（默认 `15300`）。第一台电脑会生成随机的**共享密钥**：在另一台电脑上输入相同的密钥（或点击**新建**生成新的）。当两台电脑都打开应用且端口和密钥相同时，计算机名旁边的**查找**会在网络中寻找另一台电脑并填入其 IP 地址。
 4. 选择设备，然后在两台电脑上点击**开始**。

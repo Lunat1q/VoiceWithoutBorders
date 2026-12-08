@@ -48,6 +48,7 @@ The same applies to a computer with no sound card at all (a server, a VM): it ha
 
 1. Download `VoiceWithoutBorders-Setup-<version>.exe` from [Releases](https://github.com/Lunat1q/VoiceWithoutBorders/releases/latest) on both PCs and run it. It installs for your account only (no admin rights, into `%LOCALAPPDATA%\Programs`) and offers new releases inside the app: **Update now** closes it, installs, and reopens it (streaming again if it was). No .NET install needed (64-bit Windows 11, or Windows 10 version 2004 or later). It is not code-signed, so SmartScreen may warn the first time: **More info → Run anyway**.
    Prefer no install? `VoiceWithoutBorders-<version>-win-x64.zip` holds the same single exe. It gets the update offer too, which installs the regular version.
+   Or install it from the [Microsoft Store](https://apps.microsoft.com/detail/9N2SNBSMG43V): signed by the Store, so no SmartScreen warning, and the Store keeps it updated.
 2. Start Voice Without Borders on both PCs.
 3. On each PC enter the **other** computer's name or IP address and the same **UDP port** (default `15300`). The first PC generates a random **shared key**: type that same key on the other PC (or press **New** for a fresh one). With the app open on both and the same port and key, **Find** next to the computer name looks for the other PC on your network and fills in its IP address.
 4. Choose the devices, then press **Start** on both.
