@@ -2,6 +2,7 @@ using System.IO;
 using System.Xml.Linq;
 using FluentAssertions;
 using VoiceWithoutBorders.Infrastructure.Interop;
+using VoiceWithoutBorders.Localization;
 
 namespace VoiceWithoutBorders.Tests.Packaging;
 
@@ -25,6 +26,22 @@ public class AppxManifestTests
     public void Version_IsThePlaceholderTheBuildScriptReplaces()
     {
         Manifest.Root!.Element(Foundation + "Identity")!.Attribute("Version")!.Value.Should().Be("0.0.0.0");
+    }
+
+    /// <summary>The Store lists the package's languages: the app's, English (the default) first.</summary>
+    [Fact]
+    public void Languages_AreTheAppsLanguages_EachWithADescription()
+    {
+        var languages = Manifest.Descendants(Foundation + "Resource").Select(r => r.Attribute("Language")!.Value).ToList();
+        var expected = UiLanguage.Supported.Select(o => o.Code == "en" ? "en-us" : o.Code.ToLowerInvariant());
+
+        languages.Should().Equal(expected);
+        foreach (var language in languages)
+        {
+            var resw = XDocument.Load(Path.Combine(AppContext.BaseDirectory, "Strings", language, "Resources.resw"));
+            resw.Descendants("data").Single(d => d.Attribute("name")!.Value == "Description").Element("value")!.Value
+                .Should().NotBeNullOrWhiteSpace(language);
+        }
     }
 
     [Fact]

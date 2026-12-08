@@ -1,6 +1,7 @@
 using System.Net;
 using System.Net.Sockets;
 using Microsoft.Extensions.Logging;
+using VoiceWithoutBorders.Localization;
 using VoiceWithoutBorders.Models;
 
 namespace VoiceWithoutBorders.Infrastructure.Network;
@@ -85,7 +86,7 @@ public sealed class UdpPeerTransport(ILogger<UdpPeerTransport> logger) : IPeerTr
     }
 
     private static InvalidOperationException NotFound(string peerHost) =>
-        new($"Can't find '{peerHost}' on the network. Enter its IP address instead (run ipconfig on that computer).");
+        new(string.Format(Strings.Error_HostNotFound, peerHost));
 
     /// <summary>Dual-stack: one port takes both IPv4 and IPv6, so either peer address works.</summary>
     private static UdpClient CreateSocket(int port)

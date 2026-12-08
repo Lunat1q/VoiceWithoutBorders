@@ -2,6 +2,7 @@ using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
 using VoiceWithoutBorders.Features.Streaming;
 using VoiceWithoutBorders.Infrastructure.Updates;
+using VoiceWithoutBorders.Localization;
 
 namespace VoiceWithoutBorders.Features.Updates;
 
@@ -41,7 +42,7 @@ public sealed partial class UpdateViewModel(IUpdateChecker checker, IUpdateInsta
     public bool IsOffered => Available is not null && !IsDismissed && !IsInstalling;
 
     public string Headline => Available is { } update
-        ? $"Voice Without Borders {update.Version} is available ({update.SizeText})."
+        ? string.Format(Strings.Update_Headline, update.Version, update.SizeText)
         : "";
 
     public async Task CheckInBackgroundAsync()
@@ -66,7 +67,7 @@ public sealed partial class UpdateViewModel(IUpdateChecker checker, IUpdateInsta
         await CheckInBackgroundAsync();
         IsDismissed = false;
         // ponytail: the checker returns null for "up to date" and "GitHub unreachable" alike, hence the wording.
-        CheckResult = Available is null ? $"No newer version than {AppVersion.Number} found." : null;
+        CheckResult = Available is null ? string.Format(Strings.Update_NoNewer, AppVersion.Number) : null;
     }
 
     [RelayCommand]
@@ -83,7 +84,7 @@ public sealed partial class UpdateViewModel(IUpdateChecker checker, IUpdateInsta
         }
         catch (Exception ex)
         {
-            Error = ex is InvalidOperationException ? ex.Message : $"The update could not be downloaded: {ex.Message}";
+            Error = ex is InvalidOperationException ? ex.Message : string.Format(Strings.Update_DownloadFailed, ex.Message);
             IsInstalling = false;
         }
     }

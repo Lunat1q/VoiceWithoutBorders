@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Tab_Stream" xml:space="preserve"><value>Stream</value></data>
+  <data name="Tab_Connection" xml:space="preserve"><value>Connection</value></data>
+  <data name="Tab_Devices" xml:space="preserve"><value>Devices</value></data>
+  <data name="Tab_Audio" xml:space="preserve"><value>Audio</value></data>
+  <data name="Tab_Hotkeys" xml:space="preserve"><value>Hotkeys</value></data>
+  <data name="Tab_Overlay" xml:space="preserve"><value>Overlay</value></data>
+  <data name="Tab_General" xml:space="preserve"><value>General</value></data>
+  <data name="Stream_UpdateNow" xml:space="preserve"><value>_Update now</value></data>
+  <data name="Stream_NotNow" xml:space="preserve"><value>_Not now</value></data>
+  <data name="Stream_UpdateHint" xml:space="preserve"><value>It closes, installs and reopens in a few seconds; streaming picks up again.</value></data>
+  <data name="Stream_Downloading" xml:space="preserve"><value>Downloading the update…</value></data>
+  <data name="Stream_StatusHeader" xml:space="preserve"><value>Status</value></data>
+  <data name="Stream_Sending" xml:space="preserve"><value>Sending</value></data>
+  <data name="Stream_Receiving" xml:space="preserve"><value>Receiving</value></data>
+  <data name="Stream_LatencyTooltip" xml:space="preserve"><value>Estimate: capture on the other computer + half the network round trip + jitter buffer + this sound card.</value></data>
+  <data name="Stream_AudioSkipping" xml:space="preserve"><value>Audio is being skipped to catch up with an uneven network. Raise Max latency on the Connection tab, or use a cable instead of Wi-Fi.</value></data>
+  <data name="Stream_Start" xml:space="preserve"><value>S_tart</value></data>
+  <data name="Stream_Stop" xml:space="preserve"><value>Sto_p</value></data>
+  <data name="Stream_GitHubTooltip" xml:space="preserve"><value>github.com/Lunat1q/VoiceWithoutBorders: releases, source, issues</value></data>
+  <data name="Stream_CheckForUpdates" xml:space="preserve"><value>_Check for updates</value></data>
+  <data name="Stream_LiveControlsHeader" xml:space="preserve"><value>Live controls</value></data>
+  <data name="Stream_MicOn" xml:space="preserve"><value>_Microphone on</value></data>
+  <data name="Stream_SoundOn" xml:space="preserve"><value>_Sound on</value></data>
+  <data name="Stream_ShowOverlay" xml:space="preserve"><value>Show _overlay while streaming</value></data>
+  <data name="Stream_LiveHint" xml:space="preserve"><value>A stream that is off is neither sent nor played here. Minimize to hide the window in the tray.</value></data>
+  <data name="Connection_StopToChange" xml:space="preserve"><value>Stop streaming to change the connection.</value></data>
+  <data name="Connection_OtherComputerHeader" xml:space="preserve"><value>Other computer</value></data>
+  <data name="Connection_PeerHost" xml:space="preserve"><value>_Computer name or IP</value></data>
+  <data name="Connection_Find" xml:space="preserve"><value>_Find</value></data>
+  <data name="Connection_FindTooltip" xml:space="preserve"><value>Look for the app on the other computers of this network (same port and key)</value></data>
+  <data name="Connection_Port" xml:space="preserve"><value>_UDP port</value></data>
+  <data name="Connection_SharedKey" xml:space="preserve"><value>Shared _key</value></data>
+  <data name="Connection_NewKey" xml:space="preserve"><value>_New</value></data>
+  <data name="Connection_NewKeyTooltip" xml:space="preserve"><value>Generate a new random key</value></data>
+  <data name="Connection_KeyHint" xml:space="preserve"><value>Use the same port and key (16+ characters) on both computers: type this key on the other one, then press Find on either.</value></data>
+  <data name="Connection_MaxLatency" xml:space="preserve"><value>Max _latency (ms)</value></data>
+  <data name="Connection_LatencyHint" xml:space="preserve"><value>Lower feels snappier; raise it if you hear crackles on Wi-Fi.</value></data>
+  <data name="Connection_StartupHeader" xml:space="preserve"><value>Startup</value></data>
+  <data name="Connection_StartWithWindows" xml:space="preserve"><value>Start with _Windows (in the tray)</value></data>
+  <data name="Connection_AutoConnect" xml:space="preserve"><value>Then c_onnect by itself with these settings</value></data>
+  <data name="Devices_StopToChange" xml:space="preserve"><value>Stop streaming to change devices.</value></data>
+  <data name="Devices_NoOutputBefore" xml:space="preserve"><value>This computer has no playback devices, so it cannot play anything it receives. Install a virtual cable such as </value></data>
+  <data name="Devices_ThenRefresh" xml:space="preserve"><value>, then press Refresh devices.</value></data>
+  <data name="Devices_SendHeader" xml:space="preserve"><value>Send to the other computer</value></data>
+  <data name="Devices_MyMic" xml:space="preserve"><value>My _microphone</value></data>
+  <data name="Devices_SoundPlayingOn" xml:space="preserve"><value>_Sound playing on</value></data>
+  <data name="Devices_PlayHeader" xml:space="preserve"><value>Play what the other computer sends</value></data>
+  <data name="Devices_ItsMicBecomes" xml:space="preserve"><value>Its microphone _becomes</value></data>
+  <data name="Devices_ItsMicHint" xml:space="preserve"><value>Apps here (Teams, Discord…) pick this microphone to hear the other computer's mic.</value></data>
+  <data name="Devices_NoVirtualMicBefore" xml:space="preserve"><value>No virtual microphone on this computer. Windows only lets a driver create microphones: install the free </value></data>
+  <data name="Devices_PlayItsSoundOn" xml:space="preserve"><value>Play its s_ound on</value></data>
+  <data name="Devices_Refresh" xml:space="preserve"><value>_Refresh devices</value></data>
+  <data name="Device_Off" xml:space="preserve"><value>Off</value></data>
+  <data name="Audio_PeerVolumeHeader" xml:space="preserve"><value>Volume of what the other computer sends</value></data>
+  <data name="Audio_ItsMic" xml:space="preserve"><value>Its _microphone</value></data>
+  <data name="Audio_ItsSound" xml:space="preserve"><value>Its _sound</value></data>
+  <data name="Audio_VolumeHint" xml:space="preserve"><value>Only changes what plays on this computer. Above 100 % boosts a quiet microphone; the loudest parts may distort.</value></data>
+  <data name="Audio_MyMicHeader" xml:space="preserve"><value>My microphone</value></data>
+  <data name="Audio_NoiseGate" xml:space="preserve"><value>_Noise gate</value></data>
+  <data name="Audio_Threshold" xml:space="preserve"><value>_Threshold</value></data>
+  <data name="Audio_GateHint" xml:space="preserve"><value>Sends silence while your mic stays below the threshold (keyboard, fan, room noise). Raise it until background noise no longer moves the overlay's mic bars, but your voice still does.</value></data>
+  <data name="Hotkeys_Mic" xml:space="preserve"><value>M_icrophone on/off</value></data>
+  <data name="Hotkeys_Sound" xml:space="preserve"><value>Soun_d on/off</value></data>
+  <data name="Hotkeys_StartStop" xml:space="preserve"><value>St_art/stop streaming</value></data>
+  <data name="Hotkeys_PushToTalk" xml:space="preserve"><value>Push to _talk</value></data>
+  <data name="Hotkeys_PttHint" xml:space="preserve"><value>Set, your microphone is sent only while you hold it; the overlay shows it muted otherwise. Empty, it is always sent.</value></data>
+  <data name="Hotkeys_HowTo" xml:space="preserve"><value>Click a box, then press the new combination (with Ctrl, Alt or Win, or a function key). Esc cancels, Backspace removes it.</value></data>
+  <data name="Hotkeys_NameMic" xml:space="preserve"><value>Microphone on/off</value></data>
+  <data name="Hotkeys_NameSound" xml:space="preserve"><value>Sound on/off</value></data>
+  <data name="Hotkeys_NameStartStop" xml:space="preserve"><value>Start/stop streaming</value></data>
+  <data name="Hotkeys_NamePushToTalk" xml:space="preserve"><value>Push to talk</value></data>
+  <data name="Hotkeys_AllWork" xml:space="preserve"><value>Shortcuts work from any app.</value></data>
+  <data name="Hotkeys_Duplicate" xml:space="preserve"><value>{0} is set for both "{1}" and "{2}"; only "{1}" works.</value></data>
+  <data name="Hotkeys_Taken" xml:space="preserve"><value>{0} ("{1}") is already used by another app. Pick another combination.</value></data>
+  <data name="Hotkeys_Recording" xml:space="preserve"><value>Press a combination… (Esc cancels)</value></data>
+  <data name="Hotkeys_None" xml:space="preserve"><value>None</value></data>
+  <data name="Overlay_ShowWhileStreaming" xml:space="preserve"><value>Show overlay _while streaming</value></data>
+  <data name="Overlay_ResetPosition" xml:space="preserve"><value>R_eset position</value></data>
+  <data name="Overlay_Unlock" xml:space="preserve"><value>_Unlock to move it</value></data>
+  <data name="Overlay_UnlockHint" xml:space="preserve"><value>While unlocked the overlay stays visible so you can drag it anywhere and preview the settings below. Lock it again to make it click-through; the spot is remembered.</value></data>
+  <data name="Overlay_LookHeader" xml:space="preserve"><value>Look</value></data>
+  <data name="Overlay_Vertical" xml:space="preserve"><value>Stack the indicators in a _column</value></data>
+  <data name="Overlay_Size" xml:space="preserve"><value>_Size</value></data>
+  <data name="Overlay_Background" xml:space="preserve"><value>_Background</value></data>
+  <data name="Overlay_OpacityHint" xml:space="preserve"><value>0 % leaves only the icons and bars, for a pill that hides less of a game.</value></data>
+  <data name="Overlay_HideWhenQuiet" xml:space="preserve"><value>_Hide when quiet</value></data>
+  <data name="Overlay_HideHint" xml:space="preserve"><value>Fades out after 5 seconds without sound and comes back on sound, a mute change or a lost connection.</value></data>
+  <data name="Overlay_NoConnection" xml:space="preserve"><value>No connection</value></data>
+  <data name="Overlay_KeyMismatch" xml:space="preserve"><value>Key mismatch</value></data>
+  <data name="Overlay_WindowTitle" xml:space="preserve"><value>Voice Without Borders overlay</value></data>
+  <data name="General_LanguageHeader" xml:space="preserve"><value>Language</value></data>
+  <data name="General_Language" xml:space="preserve"><value>_Interface language</value></data>
+  <data name="General_FollowWindows" xml:space="preserve"><value>Same as Windows</value></data>
+  <data name="General_LanguageHint" xml:space="preserve"><value>Applies the next time the app starts.</value></data>
+  <data name="General_TrayHeader" xml:space="preserve"><value>Tray notifications</value></data>
+  <data name="General_ShowNotifications" xml:space="preserve"><value>_Show notifications</value></data>
+  <data name="General_NotificationsHint" xml:space="preserve"><value>Pop-ups from the tray icon when the link to the other computer changes. They never show while this window is in front, since the status is right here.</value></data>
+  <data name="General_NotifyConnected" xml:space="preserve"><value>_Connected, or connected again</value></data>
+  <data name="General_NotifyLost" xml:space="preserve"><value>_Lost the connection</value></data>
+  <data name="General_NotifyKeyMismatch" xml:space="preserve"><value>Other computer uses a different shared _key</value></data>
+  <data name="Status_Stopped" xml:space="preserve"><value>Stopped</value></data>
+  <data name="Status_SaveFailed" xml:space="preserve"><value>Could not save settings: {0}</value></data>
+  <data name="Status_Connecting" xml:space="preserve"><value>Connecting to {0}…</value></data>
+  <data name="Status_Streaming" xml:space="preserve"><value>Streaming with {0} on UDP port {1}.</value></data>
+  <data name="Status_StartFailed" xml:space="preserve"><value>Could not start: {0}</value></data>
+  <data name="Status_RetryIn" xml:space="preserve"><value>Trying again in {0:0} s…</value></data>
+  <data name="Status_StartupReadFailed" xml:space="preserve"><value>Could not read the Windows startup setting: {0}</value></data>
+  <data name="Status_StartupChangeFailed" xml:space="preserve"><value>Could not change the Windows startup setting: {0}</value></data>
+  <data name="Find_KeyFirst" xml:space="preserve"><value>Enter the shared key first (at least {0} characters), the same as on the other computer.</value></data>
+  <data name="Find_Looking" xml:space="preserve"><value>Looking for other computers…</value></data>
+  <data name="Find_NoAnswer" xml:space="preserve"><value>No computer answered. Open the app there with UDP port {0} and this key, and allow it through Windows Firewall.</value></data>
+  <data name="Find_FoundOne" xml:space="preserve"><value>Found {0}; its address is filled in above.</value></data>
+  <data name="Find_FoundSeveral" xml:space="preserve"><value>Found several computers: pick one.</value></data>
+  <data name="Find_Failed" xml:space="preserve"><value>Could not search: {0}</value></data>
+  <data name="Link_Connected" xml:space="preserve"><value>Connected: the other computer is answering.</value></data>
+  <data name="Link_KeyMismatch" xml:space="preserve"><value>{0} answers, but with a different shared key (or app version).</value></data>
+  <data name="Link_Waiting" xml:space="preserve"><value>Waiting for {0} to answer. Start the app there with the same port and key, and allow it through Windows Firewall.</value></data>
+  <data name="Notice_Connected" xml:space="preserve"><value>Connected to {0}.</value></data>
+  <data name="Notice_ConnectedAgain" xml:space="preserve"><value>Connected to {0} again.</value></data>
+  <data name="Notice_KeyMismatch" xml:space="preserve"><value>{0} answers with a different shared key.</value></data>
+  <data name="Notice_Lost" xml:space="preserve"><value>Lost the connection to {0}. Waiting for it to answer again…</value></data>
+  <data name="Latency_Measuring" xml:space="preserve"><value>Measuring latency…</value></data>
+  <data name="Latency_RoundTrip" xml:space="preserve"><value>Network round trip {0}</value></data>
+  <data name="Latency_TheirMic" xml:space="preserve"><value>their mic → here ≈ {0}</value></data>
+  <data name="Latency_TheirSound" xml:space="preserve"><value>their sound → here ≈ {0}</value></data>
+  <data name="Unit_Ms" xml:space="preserve"><value>{0:0} ms</value></data>
+  <data name="Unit_MB" xml:space="preserve"><value>{0:N0} MB</value></data>
+  <data name="Validate_PeerHost" xml:space="preserve"><value>Enter the other computer's name or IP address.</value></data>
+  <data name="Validate_Port" xml:space="preserve"><value>Port must be between 1 and 65535.</value></data>
+  <data name="Validate_SharedKey" xml:space="preserve"><value>Shared key must be at least {0} characters.</value></data>
+  <data name="Validate_MaxLatency" xml:space="preserve"><value>Max latency must be between {0} and {1} ms.</value></data>
+  <data name="Validate_NoDevice" xml:space="preserve"><value>Pick at least one device to send or receive.</value></data>
+  <data name="Tray_Open" xml:space="preserve"><value>Open Voice Without Borders</value></data>
+  <data name="Tray_Start" xml:space="preserve"><value>Start</value></data>
+  <data name="Tray_Stop" xml:space="preserve"><value>Stop</value></data>
+  <data name="Tray_MicOn" xml:space="preserve"><value>Microphone on</value></data>
+  <data name="Tray_SoundOn" xml:space="preserve"><value>Sound on</value></data>
+  <data name="Tray_ShowOverlay" xml:space="preserve"><value>Show overlay while streaming</value></data>
+  <data name="Tray_UnlockOverlay" xml:space="preserve"><value>Unlock overlay to move it</value></data>
+  <data name="Tray_Exit" xml:space="preserve"><value>Exit</value></data>
+  <data name="Tray_TooltipStopped" xml:space="preserve"><value>Voice Without Borders: stopped</value></data>
+  <data name="Tray_Tooltip" xml:space="preserve"><value>Voice Without Borders: {0}, mic {1}, sound {2}</value></data>
+  <data name="Tray_LinkConnected" xml:space="preserve"><value>connected</value></data>
+  <data name="Tray_LinkKeyMismatch" xml:space="preserve"><value>key mismatch</value></data>
+  <data name="Tray_LinkWaiting" xml:space="preserve"><value>waiting</value></data>
+  <data name="Tray_On" xml:space="preserve"><value>on</value></data>
+  <data name="Tray_Off" xml:space="preserve"><value>off</value></data>
+  <data name="Update_Headline" xml:space="preserve"><value>Voice Without Borders {0} is available ({1}).</value></data>
+  <data name="Update_NoNewer" xml:space="preserve"><value>No newer version than {0} found.</value></data>
+  <data name="Update_DownloadFailed" xml:space="preserve"><value>The update could not be downloaded: {0}</value></data>
+  <data name="Update_NoChecksum" xml:space="preserve"><value>This release publishes no checksum, so the installer cannot be verified. Update skipped.</value></data>
+  <data name="Update_ChecksumMismatch" xml:space="preserve"><value>The downloaded installer does not match its published checksum and was discarded (expected {0}, got {1}).</value></data>
+  <data name="Update_Untrusted" xml:space="preserve"><value>Refusing to download an update from {0}.</value></data>
+  <data name="Update_EmptyChecksum" xml:space="preserve"><value>The published checksum is empty. Update skipped.</value></data>
+  <data name="Error_DeviceUnavailable" xml:space="preserve"><value>An audio device chosen on the Devices tab is not available (unplugged, disabled, or its driver restarted). Pick it again, or Refresh devices.</value></data>
+  <data name="Error_HostNotFound" xml:space="preserve"><value>Can't find '{0}' on the network. Enter its IP address instead (run ipconfig on that computer).</value></data>
+</root>

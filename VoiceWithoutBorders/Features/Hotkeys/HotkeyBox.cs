@@ -1,6 +1,7 @@
 using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Input;
+using VoiceWithoutBorders.Localization;
 
 namespace VoiceWithoutBorders.Features.Hotkeys;
 
@@ -11,8 +12,6 @@ namespace VoiceWithoutBorders.Features.Hotkeys;
 /// </summary>
 public sealed class HotkeyBox : TextBox
 {
-    private const string RecordingText = "Press a combination… (Esc cancels)";
-
     public static readonly DependencyProperty HotkeyProperty = DependencyProperty.Register(
         nameof(Hotkey), typeof(HotkeyBinding), typeof(HotkeyBox),
         new FrameworkPropertyMetadata(null, FrameworkPropertyMetadataOptions.BindsTwoWayByDefault, (d, _) => ((HotkeyBox)d).ShowHotkey()));
@@ -95,5 +94,5 @@ public sealed class HotkeyBox : TextBox
         CapturingChanged?.Invoke(recording);
     }
 
-    private void ShowHotkey() => Text = _recording ? RecordingText : Hotkey?.ToString() ?? "None";
+    private void ShowHotkey() => Text = _recording ? Strings.Hotkeys_Recording : Hotkey?.ToString() ?? Strings.Hotkeys_None;
 }

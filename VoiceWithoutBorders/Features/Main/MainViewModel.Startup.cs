@@ -1,5 +1,6 @@
 using CommunityToolkit.Mvvm.ComponentModel;
 using VoiceWithoutBorders.Features.Settings;
+using VoiceWithoutBorders.Localization;
 
 namespace VoiceWithoutBorders.Features.Main;
 
@@ -45,7 +46,7 @@ public sealed partial class MainViewModel
             if (IsRunning || attempt >= attempts || ToSettings().Validate().Count > 0)
                 return;
             var retryDelay = RetryDelay(retryDelays, attempt);
-            Status += $"{Environment.NewLine}Trying again in {retryDelay.TotalSeconds:0} s…";
+            Status += Environment.NewLine + string.Format(Strings.Status_RetryIn, retryDelay.TotalSeconds);
             Retrying = true;
             await Task.Delay(retryDelay);
             var stopped = !Retrying;
@@ -70,7 +71,7 @@ public sealed partial class MainViewModel
         }
         catch (Exception ex)
         {
-            Status = $"Could not read the Windows startup setting: {ex.Message}";
+            Status = string.Format(Strings.Status_StartupReadFailed, ex.Message);
         }
     }
 
@@ -82,7 +83,7 @@ public sealed partial class MainViewModel
         }
         catch (Exception ex)
         {
-            Status = $"Could not change the Windows startup setting: {ex.Message}";
+            Status = string.Format(Strings.Status_StartupChangeFailed, ex.Message);
         }
     }
 }

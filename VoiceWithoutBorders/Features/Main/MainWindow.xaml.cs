@@ -1,6 +1,7 @@
 using System.Windows;
 using System.Windows.Threading;
 using VoiceWithoutBorders.Infrastructure.Updates;
+using VoiceWithoutBorders.Localization;
 
 namespace VoiceWithoutBorders.Features.Main;
 
@@ -10,6 +11,9 @@ public partial class MainWindow : Window
     public MainWindow(MainViewModel viewModel)
     {
         InitializeComponent();
+        // Arabic mirrors the whole window. The overlay stays left to right: icons and level bars, no reading order.
+        if (UiLanguage.IsRightToLeft)
+            FlowDirection = FlowDirection.RightToLeft;
         DataContext = viewModel;
         Title += $" {AppVersion.Number}";
 

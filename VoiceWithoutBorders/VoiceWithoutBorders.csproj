@@ -13,7 +13,35 @@
     <Copyright>Copyright (C) 2026 Lunat1q. Licensed under GPL-3.0-or-later.</Copyright>
     <ApplicationIcon>Assets\app.ico</ApplicationIcon>
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <!-- English lives in the main assembly; the other UN languages are satellites (Localization/). -->
+    <NeutralLanguage>en</NeutralLanguage>
+    <!-- .NET's own translations (WPF, WinForms) only for those languages: smaller exe. -->
+    <SatelliteResourceLanguages>en;ar;zh-Hans;fr;ru;es</SatelliteResourceLanguages>
   </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Strings.Designer.cs is regenerated on every build; it lives in the source tree (committed) because WPF's
+         temporary markup assembly compiles only source files, so a class generated under obj would be missing there.
+         XAML reads strings with {loc:Text Key}. -->
+    <EmbeddedResource Update="Localization\Strings.resx">
+      <StronglyTypedFileName>Localization\Strings.Designer.cs</StronglyTypedFileName>
+      <StronglyTypedLanguage>CSharp</StronglyTypedLanguage>
+      <StronglyTypedNamespace>VoiceWithoutBorders.Localization</StronglyTypedNamespace>
+      <StronglyTypedClassName>Strings</StronglyTypedClassName>
+      <PublicClass>true</PublicClass>
+    </EmbeddedResource>
+  </ItemGroup>
+
+  <!-- Regenerated before WPF's first markup pass too, so a key added to the resx is usable from C# straight away. -->
+  <Target Name="GenerateStringsBeforeXaml" BeforeTargets="MarkupCompilePass1" DependsOnTargets="PrepareResourceNames;ResGen" />
+
+  <!-- The source glob and the resource generator both add it: compile it once. -->
+  <Target Name="CompileStringsOnce" BeforeTargets="CoreCompile">
+    <ItemGroup>
+      <Compile Remove="Localization\Strings.Designer.cs" />
+      <Compile Include="Localization\Strings.Designer.cs" />
+    </ItemGroup>
+  </Target>
 
   <ItemGroup>
     <!-- WinForms names (Application, MessageBox…) clash with WPF; TrayIcon imports them explicitly. -->

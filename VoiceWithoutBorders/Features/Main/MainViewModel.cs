@@ -9,13 +9,15 @@ using VoiceWithoutBorders.Features.Updates;
 using VoiceWithoutBorders.Infrastructure.Audio;
 using VoiceWithoutBorders.Infrastructure.Interop;
 using VoiceWithoutBorders.Infrastructure.Network;
+using VoiceWithoutBorders.Localization;
 using VoiceWithoutBorders.Models;
 
 namespace VoiceWithoutBorders.Features.Main;
 
 public sealed partial class MainViewModel : ObservableObject
 {
-    public static readonly AudioDevice Off = new("", "Off");
+    /// <summary>The "no device" entry of every list; equal to any other instance (a record), named in the UI language.</summary>
+    public static AudioDevice Off => new("", Strings.Device_Off);
 
     private readonly IStreamingService _streaming;
     private readonly ISettingsStore _store;
@@ -39,7 +41,7 @@ public sealed partial class MainViewModel : ObservableObject
     [NotifyCanExecuteChangedFor(nameof(StartCommand), nameof(StopCommand), nameof(RefreshDevicesCommand), nameof(NewSharedKeyCommand))]
     private bool _isRunning;
 
-    [ObservableProperty] private string _status = "Stopped";
+    [ObservableProperty] private string _status = Strings.Status_Stopped;
 
     private static readonly HashSet<string> PersistedProperties =
     [
@@ -49,7 +51,7 @@ public sealed partial class MainViewModel : ObservableObject
         nameof(PeerMicVolume), nameof(PeerSoundVolume), nameof(NoiseGateEnabled), nameof(NoiseGateDb),
         nameof(OverlayVertical), nameof(OverlayScale), nameof(OverlayOpacity), nameof(OverlayHideWhenQuiet),
         nameof(ToggleMicHotkey), nameof(ToggleSoundHotkey), nameof(StartStopHotkey), nameof(PushToTalkHotkey), nameof(AutoConnect),
-        nameof(NotificationsEnabled), nameof(NotifyConnected), nameof(NotifyLost), nameof(NotifyKeyMismatch),
+        nameof(NotificationsEnabled), nameof(NotifyConnected), nameof(NotifyLost), nameof(NotifyKeyMismatch), nameof(Language),
     ];
 
     // True while settings or device lists are being (re)loaded, so those writes are not saved back.
@@ -80,6 +82,7 @@ public sealed partial class MainViewModel : ObservableObject
         LoadAudio(settings);
         LoadStartup(settings);
         LoadNotifications(settings);
+        Language = settings.Language;
         LoadDevices(settings);
         _loading = false;
         _ = ReadStartWithWindowsAsync();
@@ -98,7 +101,7 @@ public sealed partial class MainViewModel : ObservableObject
         }
         catch (Exception ex)
         {
-            Status = $"Could not save settings: {ex.Message}";
+            Status = string.Format(Strings.Status_SaveFailed, ex.Message);
         }
     }
 
@@ -129,7 +132,7 @@ public sealed partial class MainViewModel : ObservableObject
             return;
         }
 
-        Status = $"Connecting to {settings.PeerHost}…";
+        Status = string.Format(Strings.Status_Connecting, settings.PeerHost);
         _discovery.StopListening(); // streaming binds the same port
         try
         {
@@ -139,12 +142,12 @@ public sealed partial class MainViewModel : ObservableObject
             IsRunning = true;
             var address = peer.Address.ToString();
             var target = settings.PeerHost == address ? address : $"{settings.PeerHost} ({address})";
-            Status = $"Streaming with {target} on UDP port {settings.Port}.";
+            Status = string.Format(Strings.Status_Streaming, target, settings.Port);
         }
         catch (Exception ex)
         {
             IsRunning = false; // a restart that fails leaves everything closed
-            Status = $"Could not start: {ex.Message}";
+            Status = string.Format(Strings.Status_StartFailed, ex.Message);
             UpdateDiscovery();
         }
     }
@@ -157,7 +160,7 @@ public sealed partial class MainViewModel : ObservableObject
     {
         _streaming.Stop();
         IsRunning = Retrying = false;
-        Status = "Stopped";
+        Status = Strings.Status_Stopped;
         ResetLink();
         ForgetAnnouncements();
     }
@@ -223,6 +226,7 @@ public sealed partial class MainViewModel : ObservableObject
         NotifyConnected = NotifyConnected,
         NotifyLost = NotifyLost,
         NotifyKeyMismatch = NotifyKeyMismatch,
+        Language = Language,
     };
 
     private static void Fill(ObservableCollection<AudioDevice> target, IEnumerable<AudioDevice> devices)

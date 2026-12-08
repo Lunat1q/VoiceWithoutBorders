@@ -13,7 +13,7 @@ if ($manifest.Contains('REPLACE')) { Write-Warning 'AppxManifest.xml still has p
 
 $out = "$root\publish"
 $layout = "$out\msix\layout"
-$pri = "$out\msix\pri"   # makepri indexes only the logos, not every dll in the layout
+$pri = "$out\msix\pri"   # makepri indexes only the logos and Strings, not every dll in the layout
 Remove-Item "$out\msix" -Recurse -Force -ErrorAction SilentlyContinue
 
 # Not single-file: in a package the files are installed as they are, nothing to extract.
@@ -23,6 +23,7 @@ Copy-Item "$root\LICENSE" $layout
 
 New-Item -ItemType Directory $pri | Out-Null
 Copy-Item "$PSScriptRoot\Images" "$pri\Images" -Recurse
+Copy-Item "$PSScriptRoot\Strings" "$pri\Strings" -Recurse   # the description in each language (ms-resource:Description)
 Set-Content "$pri\AppxManifest.xml" $manifest -Encoding utf8
 & "$sdk\makepri.exe" createconfig /cf "$out\msix\priconfig.xml" /dq en-US /pv 10.0.0 /o
 if ($LASTEXITCODE) { throw "makepri createconfig failed ($LASTEXITCODE)" }

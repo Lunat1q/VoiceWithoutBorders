@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Tab_Stream" xml:space="preserve"><value>传输</value></data>
+  <data name="Tab_Connection" xml:space="preserve"><value>连接</value></data>
+  <data name="Tab_Devices" xml:space="preserve"><value>设备</value></data>
+  <data name="Tab_Audio" xml:space="preserve"><value>音频</value></data>
+  <data name="Tab_Hotkeys" xml:space="preserve"><value>快捷键</value></data>
+  <data name="Tab_Overlay" xml:space="preserve"><value>悬浮窗</value></data>
+  <data name="Tab_General" xml:space="preserve"><value>常规</value></data>
+  <data name="Stream_UpdateNow" xml:space="preserve"><value>立即更新(_U)</value></data>
+  <data name="Stream_NotNow" xml:space="preserve"><value>以后再说(_N)</value></data>
+  <data name="Stream_UpdateHint" xml:space="preserve"><value>应用会关闭、安装并在几秒内重新打开；传输会自动恢复。</value></data>
+  <data name="Stream_Downloading" xml:space="preserve"><value>正在下载更新…</value></data>
+  <data name="Stream_StatusHeader" xml:space="preserve"><value>状态</value></data>
+  <data name="Stream_Sending" xml:space="preserve"><value>发送</value></data>
+  <data name="Stream_Receiving" xml:space="preserve"><value>接收</value></data>
+  <data name="Stream_LatencyTooltip" xml:space="preserve"><value>估算值：另一台电脑的采集 + 网络往返时间的一半 + 抖动缓冲 + 本机声卡。</value></data>
+  <data name="Stream_AudioSkipping" xml:space="preserve"><value>为跟上不稳定的网络，正在跳过部分音频。请在“连接”选项卡中调高“最大延迟”，或用网线代替 Wi-Fi。</value></data>
+  <data name="Stream_Start" xml:space="preserve"><value>开始(_T)</value></data>
+  <data name="Stream_Stop" xml:space="preserve"><value>停止(_P)</value></data>
+  <data name="Stream_GitHubTooltip" xml:space="preserve"><value>github.com/Lunat1q/VoiceWithoutBorders：版本发布、源代码、问题反馈</value></data>
+  <data name="Stream_CheckForUpdates" xml:space="preserve"><value>检查更新(_C)</value></data>
+  <data name="Stream_LiveControlsHeader" xml:space="preserve"><value>实时控制</value></data>
+  <data name="Stream_MicOn" xml:space="preserve"><value>麦克风开启(_M)</value></data>
+  <data name="Stream_SoundOn" xml:space="preserve"><value>声音开启(_S)</value></data>
+  <data name="Stream_ShowOverlay" xml:space="preserve"><value>传输时显示悬浮窗(_O)</value></data>
+  <data name="Stream_LiveHint" xml:space="preserve"><value>关闭的音频流既不会发送，也不会在本机播放。最小化即可将窗口隐藏到系统托盘。</value></data>
+  <data name="Connection_StopToChange" xml:space="preserve"><value>请先停止传输再更改连接设置。</value></data>
+  <data name="Connection_OtherComputerHeader" xml:space="preserve"><value>另一台电脑</value></data>
+  <data name="Connection_PeerHost" xml:space="preserve"><value>计算机名或 IP(_C)</value></data>
+  <data name="Connection_Find" xml:space="preserve"><value>查找(_F)</value></data>
+  <data name="Connection_FindTooltip" xml:space="preserve"><value>在本网络的其他电脑上查找本应用（端口和密钥需相同）</value></data>
+  <data name="Connection_Port" xml:space="preserve"><value>UDP 端口(_U)</value></data>
+  <data name="Connection_SharedKey" xml:space="preserve"><value>共享密钥(_K)</value></data>
+  <data name="Connection_NewKey" xml:space="preserve"><value>新建(_N)</value></data>
+  <data name="Connection_NewKeyTooltip" xml:space="preserve"><value>生成新的随机密钥</value></data>
+  <data name="Connection_KeyHint" xml:space="preserve"><value>两台电脑须使用相同的端口和密钥（至少 16 个字符）：在另一台电脑上输入此密钥，然后在任一台上点击“查找”。</value></data>
+  <data name="Connection_MaxLatency" xml:space="preserve"><value>最大延迟（毫秒）(_L)</value></data>
+  <data name="Connection_LatencyHint" xml:space="preserve"><value>数值越低响应越快；如果在 Wi-Fi 下听到爆音，请调高。</value></data>
+  <data name="Connection_StartupHeader" xml:space="preserve"><value>启动</value></data>
+  <data name="Connection_StartWithWindows" xml:space="preserve"><value>随 Windows 启动（在系统托盘中）(_W)</value></data>
+  <data name="Connection_AutoConnect" xml:space="preserve"><value>然后使用这些设置自动连接(_O)</value></data>
+  <data name="Devices_StopToChange" xml:space="preserve"><value>请先停止传输再更改设备。</value></data>
+  <data name="Devices_NoOutputBefore" xml:space="preserve"><value>这台电脑没有播放设备，因此无法播放收到的任何声音。请安装虚拟音频线，例如 </value></data>
+  <data name="Devices_ThenRefresh" xml:space="preserve"><value>，然后点击“刷新设备”。</value></data>
+  <data name="Devices_SendHeader" xml:space="preserve"><value>发送到另一台电脑</value></data>
+  <data name="Devices_MyMic" xml:space="preserve"><value>我的麦克风(_M)</value></data>
+  <data name="Devices_SoundPlayingOn" xml:space="preserve"><value>播放声音的设备(_S)</value></data>
+  <data name="Devices_PlayHeader" xml:space="preserve"><value>播放另一台电脑发送的内容</value></data>
+  <data name="Devices_ItsMicBecomes" xml:space="preserve"><value>其麦克风变为(_B)</value></data>
+  <data name="Devices_ItsMicHint" xml:space="preserve"><value>本机的应用（Teams、Discord…）选择这个麦克风，即可听到另一台电脑的麦克风。</value></data>
+  <data name="Devices_NoVirtualMicBefore" xml:space="preserve"><value>这台电脑上没有虚拟麦克风。Windows 只允许驱动程序创建麦克风：请安装免费的 </value></data>
+  <data name="Devices_PlayItsSoundOn" xml:space="preserve"><value>其声音播放到(_O)</value></data>
+  <data name="Devices_Refresh" xml:space="preserve"><value>刷新设备(_R)</value></data>
+  <data name="Device_Off" xml:space="preserve"><value>关闭</value></data>
+  <data name="Audio_PeerVolumeHeader" xml:space="preserve"><value>另一台电脑发送内容的音量</value></data>
+  <data name="Audio_ItsMic" xml:space="preserve"><value>其麦克风(_M)</value></data>
+  <data name="Audio_ItsSound" xml:space="preserve"><value>其声音(_S)</value></data>
+  <data name="Audio_VolumeHint" xml:space="preserve"><value>只影响本机播放的音量。高于 100% 可放大较轻的麦克风声音，但最响的部分可能失真。</value></data>
+  <data name="Audio_MyMicHeader" xml:space="preserve"><value>我的麦克风</value></data>
+  <data name="Audio_NoiseGate" xml:space="preserve"><value>噪声门(_N)</value></data>
+  <data name="Audio_Threshold" xml:space="preserve"><value>阈值(_T)</value></data>
+  <data name="Audio_GateHint" xml:space="preserve"><value>麦克风音量低于阈值时发送静音（键盘、风扇、环境噪声）。逐步调高，直到背景噪声不再让悬浮窗的麦克风音量条跳动，而你的说话声仍会。</value></data>
+  <data name="Hotkeys_Mic" xml:space="preserve"><value>麦克风开/关(_I)</value></data>
+  <data name="Hotkeys_Sound" xml:space="preserve"><value>声音开/关(_D)</value></data>
+  <data name="Hotkeys_StartStop" xml:space="preserve"><value>开始/停止传输(_A)</value></data>
+  <data name="Hotkeys_PushToTalk" xml:space="preserve"><value>按键通话(_T)</value></data>
+  <data name="Hotkeys_PttHint" xml:space="preserve"><value>设置后，只有按住该快捷键时才发送你的麦克风，其余时间悬浮窗显示为静音。留空则始终发送。</value></data>
+  <data name="Hotkeys_HowTo" xml:space="preserve"><value>点击一个框，然后按下新的组合键（需含 Ctrl、Alt 或 Win，或使用功能键）。Esc 取消，Backspace 删除。</value></data>
+  <data name="Hotkeys_NameMic" xml:space="preserve"><value>麦克风开/关</value></data>
+  <data name="Hotkeys_NameSound" xml:space="preserve"><value>声音开/关</value></data>
+  <data name="Hotkeys_NameStartStop" xml:space="preserve"><value>开始/停止传输</value></data>
+  <data name="Hotkeys_NamePushToTalk" xml:space="preserve"><value>按键通话</value></data>
+  <data name="Hotkeys_AllWork" xml:space="preserve"><value>快捷键在任何应用中都有效。</value></data>
+  <data name="Hotkeys_Duplicate" xml:space="preserve"><value>{0} 同时设给了“{1}”和“{2}”；只有“{1}”有效。</value></data>
+  <data name="Hotkeys_Taken" xml:space="preserve"><value>{0}（“{1}”）已被其他应用占用。请换一个组合键。</value></data>
+  <data name="Hotkeys_Recording" xml:space="preserve"><value>请按下组合键…（Esc 取消）</value></data>
+  <data name="Hotkeys_None" xml:space="preserve"><value>无</value></data>
+  <data name="Overlay_ShowWhileStreaming" xml:space="preserve"><value>传输时显示悬浮窗(_W)</value></data>
+  <data name="Overlay_ResetPosition" xml:space="preserve"><value>重置位置(_E)</value></data>
+  <data name="Overlay_Unlock" xml:space="preserve"><value>解锁以移动(_U)</value></data>
+  <data name="Overlay_UnlockHint" xml:space="preserve"><value>解锁时悬浮窗保持可见，可拖到任意位置并预览下方设置。重新锁定后鼠标点击会穿透它；位置会被记住。</value></data>
+  <data name="Overlay_LookHeader" xml:space="preserve"><value>外观</value></data>
+  <data name="Overlay_Vertical" xml:space="preserve"><value>将指示器竖向排列(_C)</value></data>
+  <data name="Overlay_Size" xml:space="preserve"><value>大小(_S)</value></data>
+  <data name="Overlay_Background" xml:space="preserve"><value>背景(_B)</value></data>
+  <data name="Overlay_OpacityHint" xml:space="preserve"><value>设为 0% 时只保留图标和音量条，遮挡更少的游戏画面。</value></data>
+  <data name="Overlay_HideWhenQuiet" xml:space="preserve"><value>安静时隐藏(_H)</value></data>
+  <data name="Overlay_HideHint" xml:space="preserve"><value>无声 5 秒后淡出，有声音、静音状态变化或连接断开时重新出现。</value></data>
+  <data name="Overlay_NoConnection" xml:space="preserve"><value>未连接</value></data>
+  <data name="Overlay_KeyMismatch" xml:space="preserve"><value>密钥不匹配</value></data>
+  <data name="Overlay_WindowTitle" xml:space="preserve"><value>Voice Without Borders 悬浮窗</value></data>
+  <data name="General_LanguageHeader" xml:space="preserve"><value>语言</value></data>
+  <data name="General_Language" xml:space="preserve"><value>界面语言(_I)</value></data>
+  <data name="General_FollowWindows" xml:space="preserve"><value>与 Windows 相同</value></data>
+  <data name="General_LanguageHint" xml:space="preserve"><value>下次启动应用时生效。</value></data>
+  <data name="General_TrayHeader" xml:space="preserve"><value>托盘通知</value></data>
+  <data name="General_ShowNotifications" xml:space="preserve"><value>显示通知(_S)</value></data>
+  <data name="General_NotificationsHint" xml:space="preserve"><value>与另一台电脑的连接发生变化时，从托盘图标弹出通知。本窗口在前台时不会弹出，因为状态就显示在这里。</value></data>
+  <data name="General_NotifyConnected" xml:space="preserve"><value>已连接或重新连接(_C)</value></data>
+  <data name="General_NotifyLost" xml:space="preserve"><value>连接丢失(_L)</value></data>
+  <data name="General_NotifyKeyMismatch" xml:space="preserve"><value>另一台电脑使用了不同的共享密钥(_K)</value></data>
+  <data name="Status_Stopped" xml:space="preserve"><value>已停止</value></data>
+  <data name="Status_SaveFailed" xml:space="preserve"><value>无法保存设置：{0}</value></data>
+  <data name="Status_Connecting" xml:space="preserve"><value>正在连接 {0}…</value></data>
+  <data name="Status_Streaming" xml:space="preserve"><value>正在与 {0} 传输，UDP 端口 {1}。</value></data>
+  <data name="Status_StartFailed" xml:space="preserve"><value>无法开始：{0}</value></data>
+  <data name="Status_RetryIn" xml:space="preserve"><value>{0:0} 秒后重试…</value></data>
+  <data name="Status_StartupReadFailed" xml:space="preserve"><value>无法读取 Windows 启动设置：{0}</value></data>
+  <data name="Status_StartupChangeFailed" xml:space="preserve"><value>无法更改 Windows 启动设置：{0}</value></data>
+  <data name="Find_KeyFirst" xml:space="preserve"><value>请先输入共享密钥（至少 {0} 个字符），与另一台电脑上的相同。</value></data>
+  <data name="Find_Looking" xml:space="preserve"><value>正在查找其他电脑…</value></data>
+  <data name="Find_NoAnswer" xml:space="preserve"><value>没有电脑应答。请在那台电脑上用 UDP 端口 {0} 和此密钥打开本应用，并在 Windows 防火墙中允许它。</value></data>
+  <data name="Find_FoundOne" xml:space="preserve"><value>找到 {0}；已在上方填入其地址。</value></data>
+  <data name="Find_FoundSeveral" xml:space="preserve"><value>找到多台电脑：请选择一台。</value></data>
+  <data name="Find_Failed" xml:space="preserve"><value>无法搜索：{0}</value></data>
+  <data name="Link_Connected" xml:space="preserve"><value>已连接：另一台电脑正在应答。</value></data>
+  <data name="Link_KeyMismatch" xml:space="preserve"><value>{0} 有应答，但共享密钥（或应用版本）不同。</value></data>
+  <data name="Link_Waiting" xml:space="preserve"><value>正在等待 {0} 应答。请在那台电脑上以相同的端口和密钥启动本应用，并在 Windows 防火墙中允许它。</value></data>
+  <data name="Notice_Connected" xml:space="preserve"><value>已连接到 {0}。</value></data>
+  <data name="Notice_ConnectedAgain" xml:space="preserve"><value>已重新连接到 {0}。</value></data>
+  <data name="Notice_KeyMismatch" xml:space="preserve"><value>{0} 使用了不同的共享密钥。</value></data>
+  <data name="Notice_Lost" xml:space="preserve"><value>与 {0} 的连接已断开。正在等待其重新应答…</value></data>
+  <data name="Latency_Measuring" xml:space="preserve"><value>正在测量延迟…</value></data>
+  <data name="Latency_RoundTrip" xml:space="preserve"><value>网络往返 {0}</value></data>
+  <data name="Latency_TheirMic" xml:space="preserve"><value>对方麦克风 → 本机 ≈ {0}</value></data>
+  <data name="Latency_TheirSound" xml:space="preserve"><value>对方声音 → 本机 ≈ {0}</value></data>
+  <data name="Unit_Ms" xml:space="preserve"><value>{0:0} 毫秒</value></data>
+  <data name="Unit_MB" xml:space="preserve"><value>{0:N0} MB</value></data>
+  <data name="Validate_PeerHost" xml:space="preserve"><value>请输入另一台电脑的名称或 IP 地址。</value></data>
+  <data name="Validate_Port" xml:space="preserve"><value>端口必须介于 1 到 65535 之间。</value></data>
+  <data name="Validate_SharedKey" xml:space="preserve"><value>共享密钥至少需要 {0} 个字符。</value></data>
+  <data name="Validate_MaxLatency" xml:space="preserve"><value>最大延迟必须介于 {0} 到 {1} 毫秒之间。</value></data>
+  <data name="Validate_NoDevice" xml:space="preserve"><value>请至少选择一个用于发送或接收的设备。</value></data>
+  <data name="Tray_Open" xml:space="preserve"><value>打开 Voice Without Borders</value></data>
+  <data name="Tray_Start" xml:space="preserve"><value>开始</value></data>
+  <data name="Tray_Stop" xml:space="preserve"><value>停止</value></data>
+  <data name="Tray_MicOn" xml:space="preserve"><value>麦克风开启</value></data>
+  <data name="Tray_SoundOn" xml:space="preserve"><value>声音开启</value></data>
+  <data name="Tray_ShowOverlay" xml:space="preserve"><value>传输时显示悬浮窗</value></data>
+  <data name="Tray_UnlockOverlay" xml:space="preserve"><value>解锁悬浮窗以移动</value></data>
+  <data name="Tray_Exit" xml:space="preserve"><value>退出</value></data>
+  <data name="Tray_TooltipStopped" xml:space="preserve"><value>Voice Without Borders：已停止</value></data>
+  <data name="Tray_Tooltip" xml:space="preserve"><value>Voice Without Borders：{0}，麦克风{1}，声音{2}</value></data>
+  <data name="Tray_LinkConnected" xml:space="preserve"><value>已连接</value></data>
+  <data name="Tray_LinkKeyMismatch" xml:space="preserve"><value>密钥不匹配</value></data>
+  <data name="Tray_LinkWaiting" xml:space="preserve"><value>等待中</value></data>
+  <data name="Tray_On" xml:space="preserve"><value>开</value></data>
+  <data name="Tray_Off" xml:space="preserve"><value>关</value></data>
+  <data name="Update_Headline" xml:space="preserve"><value>Voice Without Borders {0} 已发布（{1}）。</value></data>
+  <data name="Update_NoNewer" xml:space="preserve"><value>未找到比 {0} 更新的版本。</value></data>
+  <data name="Update_DownloadFailed" xml:space="preserve"><value>无法下载更新：{0}</value></data>
+  <data name="Update_NoChecksum" xml:space="preserve"><value>此版本未发布校验和，无法验证安装程序。已跳过更新。</value></data>
+  <data name="Update_ChecksumMismatch" xml:space="preserve"><value>下载的安装程序与发布的校验和不符，已丢弃（应为 {0}，实际为 {1}）。</value></data>
+  <data name="Update_Untrusted" xml:space="preserve"><value>拒绝从 {0} 下载更新。</value></data>
+  <data name="Update_EmptyChecksum" xml:space="preserve"><value>发布的校验和为空。已跳过更新。</value></data>
+  <data name="Error_DeviceUnavailable" xml:space="preserve"><value>在“设备”选项卡中选择的某个音频设备不可用（已拔出、已禁用或其驱动程序已重启）。请重新选择，或点击“刷新设备”。</value></data>
+  <data name="Error_HostNotFound" xml:space="preserve"><value>在网络上找不到“{0}”。请改为输入其 IP 地址（在那台电脑上运行 ipconfig 查看）。</value></data>
+</root>

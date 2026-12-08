@@ -5,6 +5,7 @@ using System.Windows.Forms;
 using VoiceWithoutBorders.Features.Main;
 using VoiceWithoutBorders.Features.Streaming;
 using VoiceWithoutBorders.Infrastructure.Interop;
+using VoiceWithoutBorders.Localization;
 
 namespace VoiceWithoutBorders.Features.Tray;
 
@@ -38,19 +39,19 @@ public sealed class TrayIcon : IDisposable
             _keyMismatch = WithDot(_stopped, Color.FromArgb(0xE5, 0x53, 0x4B));
         }
 
-        var menu = new ContextMenuStrip { ShowCheckMargin = true, ShowImageMargin = false };
-        var open = new ToolStripMenuItem("Open Voice Without Borders", null, (_, _) => window.Restore()) { Font = new Font(menu.Font, FontStyle.Bold) };
-        var startStop = new ToolStripMenuItem("Start", null, async (_, _) => await vm.ToggleStreamingCommand.ExecuteAsync(null));
-        var mic = new ToolStripMenuItem("Microphone on", null, (_, _) => vm.MicEnabled = !vm.MicEnabled);
-        var sound = new ToolStripMenuItem("Sound on", null, (_, _) => vm.SoundEnabled = !vm.SoundEnabled);
-        var overlay = new ToolStripMenuItem("Show overlay while streaming", null, (_, _) => vm.ShowOverlay = !vm.ShowOverlay);
-        var unlock = new ToolStripMenuItem("Unlock overlay to move it", null, (_, _) => vm.OverlayUnlocked = !vm.OverlayUnlocked);
-        var exit = new ToolStripMenuItem("Exit", null, (_, _) => System.Windows.Application.Current.Shutdown());
+        var menu = new ContextMenuStrip { ShowCheckMargin = true, ShowImageMargin = false, RightToLeft = UiLanguage.IsRightToLeft ? RightToLeft.Yes : RightToLeft.No };
+        var open = new ToolStripMenuItem(Strings.Tray_Open, null, (_, _) => window.Restore()) { Font = new Font(menu.Font, FontStyle.Bold) };
+        var startStop = new ToolStripMenuItem(Strings.Tray_Start, null, async (_, _) => await vm.ToggleStreamingCommand.ExecuteAsync(null));
+        var mic = new ToolStripMenuItem(Strings.Tray_MicOn, null, (_, _) => vm.MicEnabled = !vm.MicEnabled);
+        var sound = new ToolStripMenuItem(Strings.Tray_SoundOn, null, (_, _) => vm.SoundEnabled = !vm.SoundEnabled);
+        var overlay = new ToolStripMenuItem(Strings.Tray_ShowOverlay, null, (_, _) => vm.ShowOverlay = !vm.ShowOverlay);
+        var unlock = new ToolStripMenuItem(Strings.Tray_UnlockOverlay, null, (_, _) => vm.OverlayUnlocked = !vm.OverlayUnlocked);
+        var exit = new ToolStripMenuItem(Strings.Tray_Exit, null, (_, _) => System.Windows.Application.Current.Shutdown());
         menu.Items.AddRange([open, startStop, new ToolStripSeparator(), mic, sound, new ToolStripSeparator(), overlay, unlock, new ToolStripSeparator(), exit]);
 
         menu.Opening += (_, _) =>
         {
-            startStop.Text = vm.IsRunning ? "Stop" : "Start";
+            startStop.Text = vm.IsRunning ? Strings.Tray_Stop : Strings.Tray_Start;
             startStop.ShortcutKeyDisplayString = vm.StartStopHotkey?.ToString();
             mic.Checked = vm.MicEnabled;
             mic.ShortcutKeyDisplayString = vm.ToggleMicHotkey?.ToString();
@@ -105,17 +106,17 @@ public sealed class TrayIcon : IDisposable
     public static string Tooltip(bool running, PeerConnection connection, bool micEnabled, bool soundEnabled)
     {
         if (!running)
-            return "Voice Without Borders: stopped";
+            return Strings.Tray_TooltipStopped;
         var link = connection switch
         {
-            PeerConnection.Connected => "connected",
-            PeerConnection.KeyMismatch => "key mismatch",
-            _ => "waiting",
+            PeerConnection.Connected => Strings.Tray_LinkConnected,
+            PeerConnection.KeyMismatch => Strings.Tray_LinkKeyMismatch,
+            _ => Strings.Tray_LinkWaiting,
         };
-        return $"Voice Without Borders: {link}, mic {OnOff(micEnabled)}, sound {OnOff(soundEnabled)}";
+        return string.Format(Strings.Tray_Tooltip, link, OnOff(micEnabled), OnOff(soundEnabled));
     }
 
-    private static string OnOff(bool on) => on ? "on" : "off";
+    private static string OnOff(bool on) => on ? Strings.Tray_On : Strings.Tray_Off;
 
     /// <summary>The app icon with a status dot in its bottom-right corner.</summary>
     private static Icon WithDot(Icon icon, Color color)

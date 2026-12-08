@@ -6,10 +6,12 @@ using VoiceWithoutBorders.Extensions;
 using VoiceWithoutBorders.Features.Hotkeys;
 using VoiceWithoutBorders.Features.Main;
 using VoiceWithoutBorders.Features.Overlay;
+using VoiceWithoutBorders.Features.Settings;
 using VoiceWithoutBorders.Features.Tray;
 using VoiceWithoutBorders.Features.Updates;
 using VoiceWithoutBorders.Infrastructure.Interop;
 using VoiceWithoutBorders.Infrastructure.Updates;
+using VoiceWithoutBorders.Localization;
 
 namespace VoiceWithoutBorders;
 
@@ -39,6 +41,7 @@ public partial class App : Application
         _host = builder.Build();
 
         var services = _host.Services;
+        UiLanguage.Apply(services.GetRequiredService<ISettingsStore>().Load().Language); // before any window or string
         var window = services.GetRequiredService<MainWindow>();
         MainWindow = window;
         var startedWithWindows = e.Args.Contains(ScheduledTaskStartupRegistration.LaunchArgument)

@@ -1,5 +1,6 @@
 using VoiceWithoutBorders.Features.Hotkeys;
 using VoiceWithoutBorders.Infrastructure.Network;
+using VoiceWithoutBorders.Localization;
 
 namespace VoiceWithoutBorders.Features.Settings;
 
@@ -99,19 +100,22 @@ public sealed record AppSettings
     /// <summary>"… answers with a different shared key."</summary>
     public bool NotifyKeyMismatch { get; init; } = true;
 
+    /// <summary>UI language, a culture name such as "fr" (<see cref="UiLanguage.Supported"/>); empty follows Windows.</summary>
+    public string Language { get; init; } = "";
+
     public IReadOnlyList<string> Validate()
     {
         var errors = new List<string>();
         if (string.IsNullOrWhiteSpace(PeerHost))
-            errors.Add("Enter the other computer's name or IP address.");
+            errors.Add(Strings.Validate_PeerHost);
         if (Port is < 1 or > 65535)
-            errors.Add("Port must be between 1 and 65535.");
+            errors.Add(Strings.Validate_Port);
         if (SharedKey.Length < PacketCodec.MinSharedKeyLength)
-            errors.Add($"Shared key must be at least {PacketCodec.MinSharedKeyLength} characters.");
+            errors.Add(string.Format(Strings.Validate_SharedKey, PacketCodec.MinSharedKeyLength));
         if (MaxLatencyMs is < MinLatencyMs or > MaxLatencyLimitMs)
-            errors.Add($"Max latency must be between {MinLatencyMs} and {MaxLatencyLimitMs} ms.");
+            errors.Add(string.Format(Strings.Validate_MaxLatency, MinLatencyMs, MaxLatencyLimitMs));
         if (new[] { MicCaptureDeviceId, SystemCaptureDeviceId, MicPlaybackDeviceId, SystemPlaybackDeviceId }.All(string.IsNullOrEmpty))
-            errors.Add("Pick at least one device to send or receive.");
+            errors.Add(Strings.Validate_NoDevice);
         return errors;
     }
 }

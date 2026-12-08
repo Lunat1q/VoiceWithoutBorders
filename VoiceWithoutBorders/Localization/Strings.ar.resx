@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Tab_Stream" xml:space="preserve"><value>البث</value></data>
+  <data name="Tab_Connection" xml:space="preserve"><value>الاتصال</value></data>
+  <data name="Tab_Devices" xml:space="preserve"><value>الأجهزة</value></data>
+  <data name="Tab_Audio" xml:space="preserve"><value>الصوت</value></data>
+  <data name="Tab_Hotkeys" xml:space="preserve"><value>الاختصارات</value></data>
+  <data name="Tab_Overlay" xml:space="preserve"><value>النافذة العائمة</value></data>
+  <data name="Tab_General" xml:space="preserve"><value>عام</value></data>
+  <data name="Stream_UpdateNow" xml:space="preserve"><value>_تحديث الآن</value></data>
+  <data name="Stream_NotNow" xml:space="preserve"><value>_ليس الآن</value></data>
+  <data name="Stream_UpdateHint" xml:space="preserve"><value>يُغلق التطبيق ويُثبّت التحديث ثم يُعاد فتحه خلال ثوانٍ؛ ويُستأنف البث تلقائيًا.</value></data>
+  <data name="Stream_Downloading" xml:space="preserve"><value>جارٍ تنزيل التحديث…</value></data>
+  <data name="Stream_StatusHeader" xml:space="preserve"><value>الحالة</value></data>
+  <data name="Stream_Sending" xml:space="preserve"><value>إرسال</value></data>
+  <data name="Stream_Receiving" xml:space="preserve"><value>استقبال</value></data>
+  <data name="Stream_LatencyTooltip" xml:space="preserve"><value>تقدير: الالتقاط على الكمبيوتر الآخر + نصف زمن الذهاب والإياب عبر الشبكة + مخزن الارتعاش المؤقت + بطاقة الصوت في هذا الكمبيوتر.</value></data>
+  <data name="Stream_AudioSkipping" xml:space="preserve"><value>يتم تخطي أجزاء من الصوت لمواكبة شبكة غير مستقرة. ارفع «أقصى زمن انتقال» في علامة التبويب «الاتصال»، أو استخدم كابلًا بدلًا من Wi-Fi.</value></data>
+  <data name="Stream_Start" xml:space="preserve"><value>_بدء</value></data>
+  <data name="Stream_Stop" xml:space="preserve"><value>_إيقاف</value></data>
+  <data name="Stream_GitHubTooltip" xml:space="preserve"><value>github.com/Lunat1q/VoiceWithoutBorders: الإصدارات، الشيفرة المصدرية، المشكلات</value></data>
+  <data name="Stream_CheckForUpdates" xml:space="preserve"><value>التحقق من _وجود تحديثات</value></data>
+  <data name="Stream_LiveControlsHeader" xml:space="preserve"><value>التحكم المباشر</value></data>
+  <data name="Stream_MicOn" xml:space="preserve"><value>تشغيل ال_ميكروفون</value></data>
+  <data name="Stream_SoundOn" xml:space="preserve"><value>تشغيل ال_صوت</value></data>
+  <data name="Stream_ShowOverlay" xml:space="preserve"><value>إظهار النافذة ال_عائمة أثناء البث</value></data>
+  <data name="Stream_LiveHint" xml:space="preserve"><value>التدفق المتوقف لا يُرسل ولا يُشغَّل هنا. صغّر النافذة لإخفائها في منطقة الإعلام.</value></data>
+  <data name="Connection_StopToChange" xml:space="preserve"><value>أوقف البث لتغيير إعدادات الاتصال.</value></data>
+  <data name="Connection_OtherComputerHeader" xml:space="preserve"><value>الكمبيوتر الآخر</value></data>
+  <data name="Connection_PeerHost" xml:space="preserve"><value>اسم ال_كمبيوتر أو عنوان IP</value></data>
+  <data name="Connection_Find" xml:space="preserve"><value>_بحث</value></data>
+  <data name="Connection_FindTooltip" xml:space="preserve"><value>البحث عن التطبيق على أجهزة الكمبيوتر الأخرى في هذه الشبكة (بنفس المنفذ والمفتاح)</value></data>
+  <data name="Connection_Port" xml:space="preserve"><value>_منفذ UDP</value></data>
+  <data name="Connection_SharedKey" xml:space="preserve"><value>المفتاح المش_ترك</value></data>
+  <data name="Connection_NewKey" xml:space="preserve"><value>_جديد</value></data>
+  <data name="Connection_NewKeyTooltip" xml:space="preserve"><value>إنشاء مفتاح عشوائي جديد</value></data>
+  <data name="Connection_KeyHint" xml:space="preserve"><value>نفس المنفذ والمفتاح (16 حرفًا أو أكثر) على الجهازين: اكتب هذا المفتاح على الآخر ثم اضغط «بحث».</value></data>
+  <data name="Connection_MaxLatency" xml:space="preserve"><value>أقصى _زمن انتقال (مللي ثانية)</value></data>
+  <data name="Connection_LatencyHint" xml:space="preserve"><value>الأقل أسرع استجابة؛ ارفعها إذا سمعت طقطقة عبر Wi-Fi.</value></data>
+  <data name="Connection_StartupHeader" xml:space="preserve"><value>بدء التشغيل</value></data>
+  <data name="Connection_StartWithWindows" xml:space="preserve"><value>البدء مع _Windows (في منطقة الإعلام)</value></data>
+  <data name="Connection_AutoConnect" xml:space="preserve"><value>ثم الات_صال تلقائيًا بهذه الإعدادات</value></data>
+  <data name="Devices_StopToChange" xml:space="preserve"><value>أوقف البث لتغيير الأجهزة.</value></data>
+  <data name="Devices_NoOutputBefore" xml:space="preserve"><value>لا توجد أجهزة تشغيل صوت على هذا الكمبيوتر، لذا لا يمكنه تشغيل أي شيء يستقبله. ثبّت كابلًا افتراضيًا مثل </value></data>
+  <data name="Devices_ThenRefresh" xml:space="preserve"><value>، ثم اضغط «تحديث الأجهزة».</value></data>
+  <data name="Devices_SendHeader" xml:space="preserve"><value>إرسال إلى الكمبيوتر الآخر</value></data>
+  <data name="Devices_MyMic" xml:space="preserve"><value>_ميكروفوني</value></data>
+  <data name="Devices_SoundPlayingOn" xml:space="preserve"><value>ال_صوت المُشغَّل على</value></data>
+  <data name="Devices_PlayHeader" xml:space="preserve"><value>تشغيل ما يرسله الكمبيوتر الآخر</value></data>
+  <data name="Devices_ItsMicBecomes" xml:space="preserve"><value>ميكروفونه _يصبح</value></data>
+  <data name="Devices_ItsMicHint" xml:space="preserve"><value>تختار التطبيقات هنا (Teams وDiscord…) هذا الميكروفون لسماع ميكروفون الكمبيوتر الآخر.</value></data>
+  <data name="Devices_NoVirtualMicBefore" xml:space="preserve"><value>لا يوجد ميكروفون افتراضي على هذا الكمبيوتر. لا يسمح Windows بإنشاء الميكروفونات إلا لبرامج التشغيل: ثبّت البرنامج المجاني </value></data>
+  <data name="Devices_PlayItsSoundOn" xml:space="preserve"><value>تشغيل صوته _على</value></data>
+  <data name="Devices_Refresh" xml:space="preserve"><value>_تحديث الأجهزة</value></data>
+  <data name="Device_Off" xml:space="preserve"><value>إيقاف</value></data>
+  <data name="Audio_PeerVolumeHeader" xml:space="preserve"><value>مستوى صوت ما يرسله الكمبيوتر الآخر</value></data>
+  <data name="Audio_ItsMic" xml:space="preserve"><value>_ميكروفونه</value></data>
+  <data name="Audio_ItsSound" xml:space="preserve"><value>_صوته</value></data>
+  <data name="Audio_VolumeHint" xml:space="preserve"><value>يغيّر ما يُشغَّل على هذا الكمبيوتر فقط. القيمة فوق 100 % تُعلي الميكروفون الخافت، وقد تتشوّه الأجزاء الأعلى صوتًا.</value></data>
+  <data name="Audio_MyMicHeader" xml:space="preserve"><value>ميكروفوني</value></data>
+  <data name="Audio_NoiseGate" xml:space="preserve"><value>_بوابة الضوضاء</value></data>
+  <data name="Audio_Threshold" xml:space="preserve"><value>ال_عتبة</value></data>
+  <data name="Audio_GateHint" xml:space="preserve"><value>يرسل صمتًا ما دام مستوى ميكروفونك تحت العتبة (لوحة المفاتيح، المروحة، ضوضاء الغرفة). ارفعها حتى لا تحرّك ضوضاء الخلفية أشرطة الميكروفون في النافذة العائمة، بينما يحرّكها صوتك.</value></data>
+  <data name="Hotkeys_Mic" xml:space="preserve"><value>تشغيل/إيقاف ال_ميكروفون</value></data>
+  <data name="Hotkeys_Sound" xml:space="preserve"><value>تشغيل/إيقاف ال_صوت</value></data>
+  <data name="Hotkeys_StartStop" xml:space="preserve"><value>_بدء/إيقاف البث</value></data>
+  <data name="Hotkeys_PushToTalk" xml:space="preserve"><value>اضغط لل_تحدث</value></data>
+  <data name="Hotkeys_PttHint" xml:space="preserve"><value>عند تعيينه، لا يُرسل ميكروفونك إلا أثناء الضغط عليه، وتُظهره النافذة العائمة مكتومًا في غير ذلك. إذا تُرك فارغًا، يُرسل الميكروفون دائمًا.</value></data>
+  <data name="Hotkeys_HowTo" xml:space="preserve"><value>انقر على مربع، ثم اضغط التركيبة الجديدة (مع Ctrl أو Alt أو Win، أو مفتاح وظيفي). Esc للإلغاء، وBackspace لإزالتها.</value></data>
+  <data name="Hotkeys_NameMic" xml:space="preserve"><value>تشغيل/إيقاف الميكروفون</value></data>
+  <data name="Hotkeys_NameSound" xml:space="preserve"><value>تشغيل/إيقاف الصوت</value></data>
+  <data name="Hotkeys_NameStartStop" xml:space="preserve"><value>بدء/إيقاف البث</value></data>
+  <data name="Hotkeys_NamePushToTalk" xml:space="preserve"><value>اضغط للتحدث</value></data>
+  <data name="Hotkeys_AllWork" xml:space="preserve"><value>تعمل الاختصارات من أي تطبيق.</value></data>
+  <data name="Hotkeys_Duplicate" xml:space="preserve"><value>{0} معيّن لكل من «{1}» و«{2}»؛ ولا يعمل إلا «{1}».</value></data>
+  <data name="Hotkeys_Taken" xml:space="preserve"><value>{0} («{1}») مستخدم بالفعل من تطبيق آخر. اختر تركيبة أخرى.</value></data>
+  <data name="Hotkeys_Recording" xml:space="preserve"><value>اضغط تركيبة… (Esc للإلغاء)</value></data>
+  <data name="Hotkeys_None" xml:space="preserve"><value>لا شيء</value></data>
+  <data name="Overlay_ShowWhileStreaming" xml:space="preserve"><value>إظهار النافذة العائمة _أثناء البث</value></data>
+  <data name="Overlay_ResetPosition" xml:space="preserve"><value>إعادة تعيين ال_موضع</value></data>
+  <data name="Overlay_Unlock" xml:space="preserve"><value>_فك القفل لتحريكها</value></data>
+  <data name="Overlay_UnlockHint" xml:space="preserve"><value>أثناء فك القفل تبقى النافذة العائمة ظاهرة لتتمكن من سحبها إلى أي مكان ومعاينة الإعدادات أدناه. أقفلها مجددًا لتمرّ النقرات من خلالها؛ ويُحفظ موضعها.</value></data>
+  <data name="Overlay_LookHeader" xml:space="preserve"><value>المظهر</value></data>
+  <data name="Overlay_Vertical" xml:space="preserve"><value>تكديس المؤشرات في _عمود</value></data>
+  <data name="Overlay_Size" xml:space="preserve"><value>ال_حجم</value></data>
+  <data name="Overlay_Background" xml:space="preserve"><value>ال_خلفية</value></data>
+  <data name="Overlay_OpacityHint" xml:space="preserve"><value>عند 0 % لا يبقى سوى الأيقونات والأشرطة، فتحجب النافذة جزءًا أقل من اللعبة.</value></data>
+  <data name="Overlay_HideWhenQuiet" xml:space="preserve"><value>_إخفاء عند الهدوء</value></data>
+  <data name="Overlay_HideHint" xml:space="preserve"><value>تتلاشى بعد 5 ثوانٍ بلا صوت، وتعود عند ظهور صوت أو تغيير الكتم أو فقدان الاتصال.</value></data>
+  <data name="Overlay_NoConnection" xml:space="preserve"><value>لا يوجد اتصال</value></data>
+  <data name="Overlay_KeyMismatch" xml:space="preserve"><value>المفتاح غير مطابق</value></data>
+  <data name="Overlay_WindowTitle" xml:space="preserve"><value>النافذة العائمة لـ Voice Without Borders</value></data>
+  <data name="General_LanguageHeader" xml:space="preserve"><value>اللغة</value></data>
+  <data name="General_Language" xml:space="preserve"><value>_لغة الواجهة</value></data>
+  <data name="General_FollowWindows" xml:space="preserve"><value>مثل Windows</value></data>
+  <data name="General_LanguageHint" xml:space="preserve"><value>يُطبَّق عند تشغيل التطبيق في المرة القادمة.</value></data>
+  <data name="General_TrayHeader" xml:space="preserve"><value>إشعارات منطقة الإعلام</value></data>
+  <data name="General_ShowNotifications" xml:space="preserve"><value>إ_ظهار الإشعارات</value></data>
+  <data name="General_NotificationsHint" xml:space="preserve"><value>نوافذ منبثقة من أيقونة منطقة الإعلام عند تغيّر الاتصال بالكمبيوتر الآخر. لا تظهر أبدًا ما دامت هذه النافذة في المقدمة، لأن الحالة معروضة هنا.</value></data>
+  <data name="General_NotifyConnected" xml:space="preserve"><value>_متصل، أو أُعيد الاتصال</value></data>
+  <data name="General_NotifyLost" xml:space="preserve"><value>_فُقد الاتصال</value></data>
+  <data name="General_NotifyKeyMismatch" xml:space="preserve"><value>الكمبيوتر الآخر يستخدم مفتاحًا مشتركًا م_ختلفًا</value></data>
+  <data name="Status_Stopped" xml:space="preserve"><value>متوقف</value></data>
+  <data name="Status_SaveFailed" xml:space="preserve"><value>تعذّر حفظ الإعدادات: {0}</value></data>
+  <data name="Status_Connecting" xml:space="preserve"><value>جارٍ الاتصال بـ {0}…</value></data>
+  <data name="Status_Streaming" xml:space="preserve"><value>البث جارٍ مع {0} على منفذ UDP رقم {1}.</value></data>
+  <data name="Status_StartFailed" xml:space="preserve"><value>تعذّر البدء: {0}</value></data>
+  <data name="Status_RetryIn" xml:space="preserve"><value>إعادة المحاولة خلال {0:0} ث…</value></data>
+  <data name="Status_StartupReadFailed" xml:space="preserve"><value>تعذّرت قراءة إعداد بدء التشغيل مع Windows: {0}</value></data>
+  <data name="Status_StartupChangeFailed" xml:space="preserve"><value>تعذّر تغيير إعداد بدء التشغيل مع Windows: {0}</value></data>
+  <data name="Find_KeyFirst" xml:space="preserve"><value>أدخل المفتاح المشترك أولًا ({0} حرفًا على الأقل)، وهو نفسه الموجود على الكمبيوتر الآخر.</value></data>
+  <data name="Find_Looking" xml:space="preserve"><value>جارٍ البحث عن أجهزة كمبيوتر أخرى…</value></data>
+  <data name="Find_NoAnswer" xml:space="preserve"><value>لم يستجب أي كمبيوتر. افتح التطبيق هناك بمنفذ UDP رقم {0} وبهذا المفتاح، واسمح له عبر جدار حماية Windows.</value></data>
+  <data name="Find_FoundOne" xml:space="preserve"><value>تم العثور على {0}؛ وقد أُدخل عنوانه في الأعلى.</value></data>
+  <data name="Find_FoundSeveral" xml:space="preserve"><value>تم العثور على عدة أجهزة كمبيوتر: اختر واحدًا.</value></data>
+  <data name="Find_Failed" xml:space="preserve"><value>تعذّر البحث: {0}</value></data>
+  <data name="Link_Connected" xml:space="preserve"><value>متصل: الكمبيوتر الآخر يستجيب.</value></data>
+  <data name="Link_KeyMismatch" xml:space="preserve"><value>{0} يستجيب، لكن بمفتاح مشترك مختلف (أو إصدار مختلف من التطبيق).</value></data>
+  <data name="Link_Waiting" xml:space="preserve"><value>في انتظار استجابة {0}. شغّل التطبيق هناك بنفس المنفذ والمفتاح، واسمح له عبر جدار حماية Windows.</value></data>
+  <data name="Notice_Connected" xml:space="preserve"><value>تم الاتصال بـ {0}.</value></data>
+  <data name="Notice_ConnectedAgain" xml:space="preserve"><value>أُعيد الاتصال بـ {0}.</value></data>
+  <data name="Notice_KeyMismatch" xml:space="preserve"><value>{0} يستجيب بمفتاح مشترك مختلف.</value></data>
+  <data name="Notice_Lost" xml:space="preserve"><value>فُقد الاتصال بـ {0}. في انتظار أن يستجيب مجددًا…</value></data>
+  <data name="Latency_Measuring" xml:space="preserve"><value>جارٍ قياس زمن الانتقال…</value></data>
+  <data name="Latency_RoundTrip" xml:space="preserve"><value>زمن الذهاب والإياب عبر الشبكة {0}</value></data>
+  <data name="Latency_TheirMic" xml:space="preserve"><value>ميكروفونه ← هنا ≈ {0}</value></data>
+  <data name="Latency_TheirSound" xml:space="preserve"><value>صوته ← هنا ≈ {0}</value></data>
+  <data name="Unit_Ms" xml:space="preserve"><value>{0:0} مللي ثانية</value></data>
+  <data name="Unit_MB" xml:space="preserve"><value>{0:N0} ميغابايت</value></data>
+  <data name="Validate_PeerHost" xml:space="preserve"><value>أدخل اسم الكمبيوتر الآخر أو عنوان IP الخاص به.</value></data>
+  <data name="Validate_Port" xml:space="preserve"><value>يجب أن يكون المنفذ بين 1 و65535.</value></data>
+  <data name="Validate_SharedKey" xml:space="preserve"><value>يجب ألا يقل طول المفتاح المشترك عن {0} حرفًا.</value></data>
+  <data name="Validate_MaxLatency" xml:space="preserve"><value>يجب أن يكون أقصى زمن انتقال بين {0} و{1} مللي ثانية.</value></data>
+  <data name="Validate_NoDevice" xml:space="preserve"><value>اختر جهازًا واحدًا على الأقل للإرسال أو الاستقبال.</value></data>
+  <data name="Tray_Open" xml:space="preserve"><value>فتح Voice Without Borders</value></data>
+  <data name="Tray_Start" xml:space="preserve"><value>بدء</value></data>
+  <data name="Tray_Stop" xml:space="preserve"><value>إيقاف</value></data>
+  <data name="Tray_MicOn" xml:space="preserve"><value>تشغيل الميكروفون</value></data>
+  <data name="Tray_SoundOn" xml:space="preserve"><value>تشغيل الصوت</value></data>
+  <data name="Tray_ShowOverlay" xml:space="preserve"><value>إظهار النافذة العائمة أثناء البث</value></data>
+  <data name="Tray_UnlockOverlay" xml:space="preserve"><value>فك قفل النافذة العائمة لتحريكها</value></data>
+  <data name="Tray_Exit" xml:space="preserve"><value>خروج</value></data>
+  <data name="Tray_TooltipStopped" xml:space="preserve"><value>Voice Without Borders: متوقف</value></data>
+  <data name="Tray_Tooltip" xml:space="preserve"><value>Voice Without Borders: {0}، الميكروفون {1}، الصوت {2}</value></data>
+  <data name="Tray_LinkConnected" xml:space="preserve"><value>متصل</value></data>
+  <data name="Tray_LinkKeyMismatch" xml:space="preserve"><value>مفتاح مختلف</value></data>
+  <data name="Tray_LinkWaiting" xml:space="preserve"><value>في الانتظار</value></data>
+  <data name="Tray_On" xml:space="preserve"><value>مُشغّل</value></data>
+  <data name="Tray_Off" xml:space="preserve"><value>متوقف</value></data>
+  <data name="Update_Headline" xml:space="preserve"><value>يتوفر الإصدار {0} من Voice Without Borders ‏({1}).</value></data>
+  <data name="Update_NoNewer" xml:space="preserve"><value>لم يُعثر على إصدار أحدث من {0}.</value></data>
+  <data name="Update_DownloadFailed" xml:space="preserve"><value>تعذّر تنزيل التحديث: {0}</value></data>
+  <data name="Update_NoChecksum" xml:space="preserve"><value>لا ينشر هذا الإصدار مجموع تحقق، لذا لا يمكن التحقق من المُثبِّت. تم تخطي التحديث.</value></data>
+  <data name="Update_ChecksumMismatch" xml:space="preserve"><value>المُثبِّت الذي تم تنزيله لا يطابق مجموع التحقق المنشور وتم حذفه (المتوقع {0}، الفعلي {1}).</value></data>
+  <data name="Update_Untrusted" xml:space="preserve"><value>رُفض تنزيل تحديث من {0}.</value></data>
+  <data name="Update_EmptyChecksum" xml:space="preserve"><value>مجموع التحقق المنشور فارغ. تم تخطي التحديث.</value></data>
+  <data name="Error_DeviceUnavailable" xml:space="preserve"><value>جهاز صوت تم اختياره في علامة التبويب «الأجهزة» غير متاح (مفصول أو معطّل أو أُعيد تشغيل برنامج تشغيله). اختره مجددًا، أو اضغط «تحديث الأجهزة».</value></data>
+  <data name="Error_HostNotFound" xml:space="preserve"><value>تعذّر العثور على «{0}» في الشبكة. أدخل عنوان IP الخاص به بدلًا من ذلك (شغّل ipconfig على ذلك الكمبيوتر).</value></data>
+</root>

@@ -1,4 +1,5 @@
 using NAudio.CoreAudioApi;
+using VoiceWithoutBorders.Localization;
 
 namespace VoiceWithoutBorders.Infrastructure.Audio;
 
@@ -39,9 +40,7 @@ public sealed class WasapiEndpointFactory : IAudioEndpointFactory
                 else
                     device.Dispose();
             }
-            return match ?? throw new InvalidOperationException(
-                "An audio device chosen on the Devices tab is not available (unplugged, disabled, or its driver restarted). " +
-                "Pick it again, or Refresh devices.", ex);
+            return match ?? throw new InvalidOperationException(Strings.Error_DeviceUnavailable, ex);
         }
     }
 }

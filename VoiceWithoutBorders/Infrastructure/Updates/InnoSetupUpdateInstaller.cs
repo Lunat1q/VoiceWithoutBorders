@@ -4,6 +4,7 @@ using System.Net.Http;
 using System.Security.Cryptography;
 using System.Windows;
 using Microsoft.Extensions.Logging;
+using VoiceWithoutBorders.Localization;
 
 namespace VoiceWithoutBorders.Infrastructure.Updates;
 
@@ -33,7 +34,7 @@ public sealed class InnoSetupUpdateInstaller : IUpdateInstaller, IDisposable
     {
         EnsureTrusted(update.DownloadUrl);
         var checksumUrl = update.ChecksumUrl
-            ?? throw new InvalidOperationException("This release publishes no checksum, so the installer cannot be verified. Update skipped.");
+            ?? throw new InvalidOperationException(Strings.Update_NoChecksum);
         EnsureTrusted(checksumUrl);
 
         var directory = Directory.CreateDirectory(Path.Combine(Path.GetTempPath(), "VoiceWithoutBorders-update")).FullName;
@@ -47,7 +48,7 @@ public sealed class InnoSetupUpdateInstaller : IUpdateInstaller, IDisposable
         if (!string.Equals(expected, actual, StringComparison.OrdinalIgnoreCase))
         {
             File.Delete(path);
-            throw new InvalidOperationException($"The downloaded installer does not match its published checksum and was discarded (expected {expected}, got {actual}).");
+            throw new InvalidOperationException(string.Format(Strings.Update_ChecksumMismatch, expected, actual));
         }
 
         _logger.LogInformation("Update {Version} verified; starting the installer", update.Version);
@@ -66,13 +67,13 @@ public sealed class InnoSetupUpdateInstaller : IUpdateInstaller, IDisposable
     public static void EnsureTrusted(Uri uri)
     {
         if (uri.Scheme != Uri.UriSchemeHttps || !AllowedHosts.Contains(uri.Host, StringComparer.OrdinalIgnoreCase))
-            throw new InvalidOperationException($"Refusing to download an update from {uri}.");
+            throw new InvalidOperationException(string.Format(Strings.Update_Untrusted, uri));
     }
 
     /// <summary>A bare hash, or the "hash  filename" line sha256sum writes.</summary>
     public static string ParseChecksum(string text) =>
         text.Split((char[])[' ', '\t', '\r', '\n'], StringSplitOptions.RemoveEmptyEntries).FirstOrDefault()
-        ?? throw new InvalidOperationException("The published checksum is empty. Update skipped.");
+        ?? throw new InvalidOperationException(Strings.Update_EmptyChecksum);
 
     private async Task DownloadAsync(Uri uri, string path, IProgress<double>? progress, CancellationToken cancellationToken)
     {

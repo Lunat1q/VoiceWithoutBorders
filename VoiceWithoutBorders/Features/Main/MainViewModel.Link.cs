@@ -1,5 +1,6 @@
 using CommunityToolkit.Mvvm.ComponentModel;
 using VoiceWithoutBorders.Features.Streaming;
+using VoiceWithoutBorders.Localization;
 using VoiceWithoutBorders.Models;
 
 namespace VoiceWithoutBorders.Features.Main;
@@ -50,9 +51,9 @@ public sealed partial class MainViewModel
 
     public string ConnectionText => Connection switch
     {
-        PeerConnection.Connected => "Connected: the other computer is answering.",
-        PeerConnection.KeyMismatch => $"{PeerHost} answers, but with a different shared key (or app version).",
-        _ => $"Waiting for {PeerHost} to answer. Start the app there with the same port and key, and allow it through Windows Firewall.",
+        PeerConnection.Connected => Strings.Link_Connected,
+        PeerConnection.KeyMismatch => string.Format(Strings.Link_KeyMismatch, PeerHost),
+        _ => string.Format(Strings.Link_Waiting, PeerHost),
     };
 
     /// <summary>Called once a second by the view.</summary>
@@ -110,16 +111,16 @@ public sealed partial class MainViewModel
             if (_announcedConnected)
                 return;
             _announcedConnected = true;
-            Notify(NotifyConnected, _announcedBefore ? $"Connected to {PeerHost} again." : $"Connected to {PeerHost}.");
+            Notify(NotifyConnected, string.Format(_announcedBefore ? Strings.Notice_ConnectedAgain : Strings.Notice_Connected, PeerHost));
             _announcedBefore = true;
         }
         else if (_announcedConnected && ++_samplesWithoutPeer == LostNoticeSamples)
         {
             _announcedConnected = false;
             if (connection == PeerConnection.KeyMismatch)
-                Notify(NotifyKeyMismatch, $"{PeerHost} answers with a different shared key.");
+                Notify(NotifyKeyMismatch, string.Format(Strings.Notice_KeyMismatch, PeerHost));
             else
-                Notify(NotifyLost, $"Lost the connection to {PeerHost}. Waiting for it to answer again…");
+                Notify(NotifyLost, string.Format(Strings.Notice_Lost, PeerHost));
         }
     }
 
@@ -156,22 +157,22 @@ public sealed partial class MainViewModel
         Connection = PeerConnection.Waiting;
         Overlay.Connection = PeerConnection.Connected; // no warning until the first sample, nor on the stopped preview
         IsSending = IsReceiving = AudioSkipping = false;
-        LatencyText = "Measuring latency…";
+        LatencyText = Strings.Latency_Measuring;
         LatencyHealth = LatencyHealth.Unknown;
     }
 
     private static string DescribeLatency(TimeSpan? roundTrip, IReadOnlyList<StreamLatency> streams)
     {
         if (roundTrip is not { } rtt)
-            return "Measuring latency…";
-        var parts = new List<string> { $"Network round trip {Ms(rtt)}" };
+            return Strings.Latency_Measuring;
+        var parts = new List<string> { string.Format(Strings.Latency_RoundTrip, Ms(rtt)) };
         foreach (var stream in streams)
         {
-            var what = stream.Kind == StreamKind.Microphone ? "their mic" : "their sound";
-            parts.Add($"{what} → here ≈ {Ms(stream.EndToEnd!.Value)}");
+            var what = stream.Kind == StreamKind.Microphone ? Strings.Latency_TheirMic : Strings.Latency_TheirSound;
+            parts.Add(string.Format(what, Ms(stream.EndToEnd!.Value)));
         }
         return string.Join(" · ", parts);
     }
 
-    private static string Ms(TimeSpan time) => $"{Math.Round(time.TotalMilliseconds):0} ms";
+    private static string Ms(TimeSpan time) => string.Format(Strings.Unit_Ms, Math.Round(time.TotalMilliseconds));
 }

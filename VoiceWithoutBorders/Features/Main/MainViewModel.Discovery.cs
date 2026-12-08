@@ -2,6 +2,7 @@ using System.Collections.ObjectModel;
 using CommunityToolkit.Mvvm.ComponentModel;
 using CommunityToolkit.Mvvm.Input;
 using VoiceWithoutBorders.Infrastructure.Network;
+using VoiceWithoutBorders.Localization;
 
 namespace VoiceWithoutBorders.Features.Main;
 
@@ -26,11 +27,11 @@ public sealed partial class MainViewModel
         FoundPeers.Clear();
         if (SharedKey.Length < PacketCodec.MinSharedKeyLength)
         {
-            SearchStatus = $"Enter the shared key first (at least {PacketCodec.MinSharedKeyLength} characters), the same as on the other computer.";
+            SearchStatus = string.Format(Strings.Find_KeyFirst, PacketCodec.MinSharedKeyLength);
             return;
         }
         IsSearching = true;
-        SearchStatus = "Looking for other computers…";
+        SearchStatus = Strings.Find_Looking;
         try
         {
             var peers = await _discovery.SearchAsync();
@@ -40,14 +41,14 @@ public sealed partial class MainViewModel
                 UsePeer(peers[0]);
             SearchStatus = peers.Count switch
             {
-                0 => $"No computer answered. Open the app there with UDP port {Port} and this key, and allow it through Windows Firewall.",
-                1 => $"Found {peers[0]}; its address is filled in above.",
-                _ => "Found several computers: pick one.",
+                0 => string.Format(Strings.Find_NoAnswer, Port),
+                1 => string.Format(Strings.Find_FoundOne, peers[0]),
+                _ => Strings.Find_FoundSeveral,
             };
         }
         catch (Exception ex)
         {
-            SearchStatus = $"Could not search: {ex.Message}";
+            SearchStatus = string.Format(Strings.Find_Failed, ex.Message);
         }
         finally
         {

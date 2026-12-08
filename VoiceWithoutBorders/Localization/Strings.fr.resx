@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Tab_Stream" xml:space="preserve"><value>Diffusion</value></data>
+  <data name="Tab_Connection" xml:space="preserve"><value>Connexion</value></data>
+  <data name="Tab_Devices" xml:space="preserve"><value>Périphériques</value></data>
+  <data name="Tab_Audio" xml:space="preserve"><value>Audio</value></data>
+  <data name="Tab_Hotkeys" xml:space="preserve"><value>Raccourcis</value></data>
+  <data name="Tab_Overlay" xml:space="preserve"><value>Overlay</value></data>
+  <data name="Tab_General" xml:space="preserve"><value>Général</value></data>
+  <data name="Stream_UpdateNow" xml:space="preserve"><value>Mettre à _jour</value></data>
+  <data name="Stream_NotNow" xml:space="preserve"><value>_Plus tard</value></data>
+  <data name="Stream_UpdateHint" xml:space="preserve"><value>L'application se ferme, s'installe et se rouvre en quelques secondes ; la diffusion reprend.</value></data>
+  <data name="Stream_Downloading" xml:space="preserve"><value>Téléchargement de la mise à jour…</value></data>
+  <data name="Stream_StatusHeader" xml:space="preserve"><value>État</value></data>
+  <data name="Stream_Sending" xml:space="preserve"><value>Envoi</value></data>
+  <data name="Stream_Receiving" xml:space="preserve"><value>Réception</value></data>
+  <data name="Stream_LatencyTooltip" xml:space="preserve"><value>Estimation : capture sur l'autre ordinateur + moitié de l'aller-retour réseau + tampon de gigue + carte son de cet ordinateur.</value></data>
+  <data name="Stream_AudioSkipping" xml:space="preserve"><value>Une partie du son est sautée pour rattraper un réseau irrégulier. Augmentez la latence max. dans l'onglet Connexion, ou utilisez un câble plutôt que le Wi-Fi.</value></data>
+  <data name="Stream_Start" xml:space="preserve"><value>_Démarrer</value></data>
+  <data name="Stream_Stop" xml:space="preserve"><value>_Arrêter</value></data>
+  <data name="Stream_GitHubTooltip" xml:space="preserve"><value>github.com/Lunat1q/VoiceWithoutBorders : versions, code source, signalements</value></data>
+  <data name="Stream_CheckForUpdates" xml:space="preserve"><value>_Rechercher les mises à jour</value></data>
+  <data name="Stream_LiveControlsHeader" xml:space="preserve"><value>Contrôles en direct</value></data>
+  <data name="Stream_MicOn" xml:space="preserve"><value>_Microphone activé</value></data>
+  <data name="Stream_SoundOn" xml:space="preserve"><value>_Son activé</value></data>
+  <data name="Stream_ShowOverlay" xml:space="preserve"><value>Afficher l'_overlay pendant la diffusion</value></data>
+  <data name="Stream_LiveHint" xml:space="preserve"><value>Un flux désactivé n'est ni envoyé ni lu ici. Réduisez la fenêtre pour la masquer dans la zone de notification.</value></data>
+  <data name="Connection_StopToChange" xml:space="preserve"><value>Arrêtez la diffusion pour modifier la connexion.</value></data>
+  <data name="Connection_OtherComputerHeader" xml:space="preserve"><value>Autre ordinateur</value></data>
+  <data name="Connection_PeerHost" xml:space="preserve"><value>_Ordinateur ou IP</value></data>
+  <data name="Connection_Find" xml:space="preserve"><value>_Rechercher</value></data>
+  <data name="Connection_FindTooltip" xml:space="preserve"><value>Chercher l'application sur les autres ordinateurs de ce réseau (même port et même clé)</value></data>
+  <data name="Connection_Port" xml:space="preserve"><value>_Port UDP</value></data>
+  <data name="Connection_SharedKey" xml:space="preserve"><value>_Clé partagée</value></data>
+  <data name="Connection_NewKey" xml:space="preserve"><value>_Nouvelle</value></data>
+  <data name="Connection_NewKeyTooltip" xml:space="preserve"><value>Générer une nouvelle clé aléatoire</value></data>
+  <data name="Connection_KeyHint" xml:space="preserve"><value>Même port et même clé (16+ caractères) des deux côtés : tapez cette clé sur l'autre PC, puis Rechercher.</value></data>
+  <data name="Connection_MaxLatency" xml:space="preserve"><value>_Latence max. (ms)</value></data>
+  <data name="Connection_LatencyHint" xml:space="preserve"><value>Plus bas, plus réactif ; augmentez si le son craque en Wi-Fi.</value></data>
+  <data name="Connection_StartupHeader" xml:space="preserve"><value>Démarrage</value></data>
+  <data name="Connection_StartWithWindows" xml:space="preserve"><value>Démarrer avec _Windows (dans la zone de notification)</value></data>
+  <data name="Connection_AutoConnect" xml:space="preserve"><value>Puis se connecter _automatiquement avec ces réglages</value></data>
+  <data name="Devices_StopToChange" xml:space="preserve"><value>Arrêtez la diffusion pour changer de périphériques.</value></data>
+  <data name="Devices_NoOutputBefore" xml:space="preserve"><value>Cet ordinateur n'a aucun périphérique de lecture : il ne peut rien lire de ce qu'il reçoit. Installez un câble virtuel comme </value></data>
+  <data name="Devices_ThenRefresh" xml:space="preserve"><value>, puis appuyez sur Actualiser les périphériques.</value></data>
+  <data name="Devices_SendHeader" xml:space="preserve"><value>Envoyer à l'autre ordinateur</value></data>
+  <data name="Devices_MyMic" xml:space="preserve"><value>Mon _micro</value></data>
+  <data name="Devices_SoundPlayingOn" xml:space="preserve"><value>_Son joué sur</value></data>
+  <data name="Devices_PlayHeader" xml:space="preserve"><value>Lire ce qu'envoie l'autre ordinateur</value></data>
+  <data name="Devices_ItsMicBecomes" xml:space="preserve"><value>Son micro _devient</value></data>
+  <data name="Devices_ItsMicHint" xml:space="preserve"><value>Ici, les applications (Teams, Discord…) choisissent ce micro pour entendre celui de l'autre ordinateur.</value></data>
+  <data name="Devices_NoVirtualMicBefore" xml:space="preserve"><value>Aucun micro virtuel sur cet ordinateur. Windows ne laisse que les pilotes créer des micros : installez le logiciel gratuit </value></data>
+  <data name="Devices_PlayItsSoundOn" xml:space="preserve"><value>Lire son aud_io sur</value></data>
+  <data name="Devices_Refresh" xml:space="preserve"><value>_Actualiser les périphériques</value></data>
+  <data name="Device_Off" xml:space="preserve"><value>Désactivé</value></data>
+  <data name="Audio_PeerVolumeHeader" xml:space="preserve"><value>Volume de ce qu'envoie l'autre ordinateur</value></data>
+  <data name="Audio_ItsMic" xml:space="preserve"><value>Son _micro</value></data>
+  <data name="Audio_ItsSound" xml:space="preserve"><value>Son _audio</value></data>
+  <data name="Audio_VolumeHint" xml:space="preserve"><value>Ne change que ce qui est lu sur cet ordinateur. Au-delà de 100 %, un micro faible est amplifié ; les passages les plus forts peuvent saturer.</value></data>
+  <data name="Audio_MyMicHeader" xml:space="preserve"><value>Mon micro</value></data>
+  <data name="Audio_NoiseGate" xml:space="preserve"><value>_Porte de bruit</value></data>
+  <data name="Audio_Threshold" xml:space="preserve"><value>_Seuil</value></data>
+  <data name="Audio_GateHint" xml:space="preserve"><value>Envoie du silence tant que votre micro reste sous le seuil (clavier, ventilateur, bruit de la pièce). Montez-le jusqu'à ce que le bruit de fond ne fasse plus bouger les barres du micro dans l'overlay, alors que votre voix les fait encore bouger.</value></data>
+  <data name="Hotkeys_Mic" xml:space="preserve"><value>_Micro activé/désactivé</value></data>
+  <data name="Hotkeys_Sound" xml:space="preserve"><value>_Son activé/désactivé</value></data>
+  <data name="Hotkeys_StartStop" xml:space="preserve"><value>_Démarrer/arrêter la diffusion</value></data>
+  <data name="Hotkeys_PushToTalk" xml:space="preserve"><value>_Appuyer pour parler</value></data>
+  <data name="Hotkeys_PttHint" xml:space="preserve"><value>Défini, votre micro n'est envoyé que tant que vous maintenez le raccourci ; sinon l'overlay l'affiche coupé. Vide, il est toujours envoyé.</value></data>
+  <data name="Hotkeys_HowTo" xml:space="preserve"><value>Cliquez sur une case, puis appuyez sur la nouvelle combinaison (avec Ctrl, Alt ou Win, ou une touche de fonction). Échap annule, Retour arrière la supprime.</value></data>
+  <data name="Hotkeys_NameMic" xml:space="preserve"><value>Micro activé/désactivé</value></data>
+  <data name="Hotkeys_NameSound" xml:space="preserve"><value>Son activé/désactivé</value></data>
+  <data name="Hotkeys_NameStartStop" xml:space="preserve"><value>Démarrer/arrêter la diffusion</value></data>
+  <data name="Hotkeys_NamePushToTalk" xml:space="preserve"><value>Appuyer pour parler</value></data>
+  <data name="Hotkeys_AllWork" xml:space="preserve"><value>Les raccourcis fonctionnent depuis n'importe quelle application.</value></data>
+  <data name="Hotkeys_Duplicate" xml:space="preserve"><value>{0} est attribué à « {1} » et à « {2} » ; seul « {1} » fonctionne.</value></data>
+  <data name="Hotkeys_Taken" xml:space="preserve"><value>{0} (« {1} ») est déjà utilisé par une autre application. Choisissez une autre combinaison.</value></data>
+  <data name="Hotkeys_Recording" xml:space="preserve"><value>Appuyez sur une combinaison… (Échap pour annuler)</value></data>
+  <data name="Hotkeys_None" xml:space="preserve"><value>Aucun</value></data>
+  <data name="Overlay_ShowWhileStreaming" xml:space="preserve"><value>Afficher l'overlay _pendant la diffusion</value></data>
+  <data name="Overlay_ResetPosition" xml:space="preserve"><value>_Réinitialiser la position</value></data>
+  <data name="Overlay_Unlock" xml:space="preserve"><value>_Déverrouiller pour le déplacer</value></data>
+  <data name="Overlay_UnlockHint" xml:space="preserve"><value>Déverrouillé, l'overlay reste visible : vous pouvez le déplacer n'importe où et prévisualiser les réglages ci-dessous. Reverrouillez-le pour que les clics le traversent ; sa position est mémorisée.</value></data>
+  <data name="Overlay_LookHeader" xml:space="preserve"><value>Apparence</value></data>
+  <data name="Overlay_Vertical" xml:space="preserve"><value>Empiler les indicateurs en _colonne</value></data>
+  <data name="Overlay_Size" xml:space="preserve"><value>_Taille</value></data>
+  <data name="Overlay_Background" xml:space="preserve"><value>_Fond</value></data>
+  <data name="Overlay_OpacityHint" xml:space="preserve"><value>À 0 %, il ne reste que les icônes et les barres : la pastille masque moins le jeu.</value></data>
+  <data name="Overlay_HideWhenQuiet" xml:space="preserve"><value>_Masquer en l'absence de son</value></data>
+  <data name="Overlay_HideHint" xml:space="preserve"><value>Disparaît après 5 secondes sans son et revient au son, à un changement de sourdine ou à une perte de connexion.</value></data>
+  <data name="Overlay_NoConnection" xml:space="preserve"><value>Pas de connexion</value></data>
+  <data name="Overlay_KeyMismatch" xml:space="preserve"><value>Clé différente</value></data>
+  <data name="Overlay_WindowTitle" xml:space="preserve"><value>Overlay de Voice Without Borders</value></data>
+  <data name="General_LanguageHeader" xml:space="preserve"><value>Langue</value></data>
+  <data name="General_Language" xml:space="preserve"><value>Langue de l'_interface</value></data>
+  <data name="General_FollowWindows" xml:space="preserve"><value>Comme Windows</value></data>
+  <data name="General_LanguageHint" xml:space="preserve"><value>S'applique au prochain démarrage de l'application.</value></data>
+  <data name="General_TrayHeader" xml:space="preserve"><value>Notifications de la barre des tâches</value></data>
+  <data name="General_ShowNotifications" xml:space="preserve"><value>_Afficher les notifications</value></data>
+  <data name="General_NotificationsHint" xml:space="preserve"><value>Des bulles s'affichent depuis l'icône de la barre des tâches quand la liaison avec l'autre ordinateur change. Jamais quand cette fenêtre est au premier plan, puisque l'état s'y affiche déjà.</value></data>
+  <data name="General_NotifyConnected" xml:space="preserve"><value>_Connecté, ou reconnecté</value></data>
+  <data name="General_NotifyLost" xml:space="preserve"><value>Connexion _perdue</value></data>
+  <data name="General_NotifyKeyMismatch" xml:space="preserve"><value>L'autre ordinateur utilise une clé partagée _différente</value></data>
+  <data name="Status_Stopped" xml:space="preserve"><value>Arrêté</value></data>
+  <data name="Status_SaveFailed" xml:space="preserve"><value>Impossible d'enregistrer les réglages : {0}</value></data>
+  <data name="Status_Connecting" xml:space="preserve"><value>Connexion à {0}…</value></data>
+  <data name="Status_Streaming" xml:space="preserve"><value>Diffusion avec {0} sur le port UDP {1}.</value></data>
+  <data name="Status_StartFailed" xml:space="preserve"><value>Impossible de démarrer : {0}</value></data>
+  <data name="Status_RetryIn" xml:space="preserve"><value>Nouvelle tentative dans {0:0} s…</value></data>
+  <data name="Status_StartupReadFailed" xml:space="preserve"><value>Impossible de lire le réglage de démarrage de Windows : {0}</value></data>
+  <data name="Status_StartupChangeFailed" xml:space="preserve"><value>Impossible de modifier le réglage de démarrage de Windows : {0}</value></data>
+  <data name="Find_KeyFirst" xml:space="preserve"><value>Saisissez d'abord la clé partagée (au moins {0} caractères), la même que sur l'autre ordinateur.</value></data>
+  <data name="Find_Looking" xml:space="preserve"><value>Recherche d'autres ordinateurs…</value></data>
+  <data name="Find_NoAnswer" xml:space="preserve"><value>Aucun ordinateur n'a répondu. Ouvrez l'application là-bas avec le port UDP {0} et cette clé, et autorisez-la dans le pare-feu Windows.</value></data>
+  <data name="Find_FoundOne" xml:space="preserve"><value>{0} trouvé ; son adresse est remplie ci-dessus.</value></data>
+  <data name="Find_FoundSeveral" xml:space="preserve"><value>Plusieurs ordinateurs trouvés : choisissez-en un.</value></data>
+  <data name="Find_Failed" xml:space="preserve"><value>Recherche impossible : {0}</value></data>
+  <data name="Link_Connected" xml:space="preserve"><value>Connecté : l'autre ordinateur répond.</value></data>
+  <data name="Link_KeyMismatch" xml:space="preserve"><value>{0} répond, mais avec une autre clé partagée (ou une autre version de l'application).</value></data>
+  <data name="Link_Waiting" xml:space="preserve"><value>En attente de réponse de {0}. Lancez l'application là-bas avec le même port et la même clé, et autorisez-la dans le pare-feu Windows.</value></data>
+  <data name="Notice_Connected" xml:space="preserve"><value>Connecté à {0}.</value></data>
+  <data name="Notice_ConnectedAgain" xml:space="preserve"><value>De nouveau connecté à {0}.</value></data>
+  <data name="Notice_KeyMismatch" xml:space="preserve"><value>{0} répond avec une autre clé partagée.</value></data>
+  <data name="Notice_Lost" xml:space="preserve"><value>Connexion à {0} perdue. En attente d'une nouvelle réponse…</value></data>
+  <data name="Latency_Measuring" xml:space="preserve"><value>Mesure de la latence…</value></data>
+  <data name="Latency_RoundTrip" xml:space="preserve"><value>Aller-retour réseau {0}</value></data>
+  <data name="Latency_TheirMic" xml:space="preserve"><value>son micro → ici ≈ {0}</value></data>
+  <data name="Latency_TheirSound" xml:space="preserve"><value>son audio → ici ≈ {0}</value></data>
+  <data name="Unit_Ms" xml:space="preserve"><value>{0:0} ms</value></data>
+  <data name="Unit_MB" xml:space="preserve"><value>{0:N0} Mo</value></data>
+  <data name="Validate_PeerHost" xml:space="preserve"><value>Saisissez le nom ou l'adresse IP de l'autre ordinateur.</value></data>
+  <data name="Validate_Port" xml:space="preserve"><value>Le port doit être compris entre 1 et 65535.</value></data>
+  <data name="Validate_SharedKey" xml:space="preserve"><value>La clé partagée doit comporter au moins {0} caractères.</value></data>
+  <data name="Validate_MaxLatency" xml:space="preserve"><value>La latence max. doit être comprise entre {0} et {1} ms.</value></data>
+  <data name="Validate_NoDevice" xml:space="preserve"><value>Choisissez au moins un périphérique pour envoyer ou recevoir.</value></data>
+  <data name="Tray_Open" xml:space="preserve"><value>Ouvrir Voice Without Borders</value></data>
+  <data name="Tray_Start" xml:space="preserve"><value>Démarrer</value></data>
+  <data name="Tray_Stop" xml:space="preserve"><value>Arrêter</value></data>
+  <data name="Tray_MicOn" xml:space="preserve"><value>Microphone activé</value></data>
+  <data name="Tray_SoundOn" xml:space="preserve"><value>Son activé</value></data>
+  <data name="Tray_ShowOverlay" xml:space="preserve"><value>Afficher l'overlay pendant la diffusion</value></data>
+  <data name="Tray_UnlockOverlay" xml:space="preserve"><value>Déverrouiller l'overlay pour le déplacer</value></data>
+  <data name="Tray_Exit" xml:space="preserve"><value>Quitter</value></data>
+  <data name="Tray_TooltipStopped" xml:space="preserve"><value>Voice Without Borders : arrêté</value></data>
+  <data name="Tray_Tooltip" xml:space="preserve"><value>Voice Without Borders : {0}, micro {1}, son {2}</value></data>
+  <data name="Tray_LinkConnected" xml:space="preserve"><value>connecté</value></data>
+  <data name="Tray_LinkKeyMismatch" xml:space="preserve"><value>clé différente</value></data>
+  <data name="Tray_LinkWaiting" xml:space="preserve"><value>en attente</value></data>
+  <data name="Tray_On" xml:space="preserve"><value>activé</value></data>
+  <data name="Tray_Off" xml:space="preserve"><value>coupé</value></data>
+  <data name="Update_Headline" xml:space="preserve"><value>Voice Without Borders {0} est disponible ({1}).</value></data>
+  <data name="Update_NoNewer" xml:space="preserve"><value>Aucune version plus récente que la {0} trouvée.</value></data>
+  <data name="Update_DownloadFailed" xml:space="preserve"><value>Impossible de télécharger la mise à jour : {0}</value></data>
+  <data name="Update_NoChecksum" xml:space="preserve"><value>Cette version ne publie pas de somme de contrôle : l'installateur ne peut pas être vérifié. Mise à jour ignorée.</value></data>
+  <data name="Update_ChecksumMismatch" xml:space="preserve"><value>L'installateur téléchargé ne correspond pas à sa somme de contrôle publiée et a été supprimé (attendu {0}, obtenu {1}).</value></data>
+  <data name="Update_Untrusted" xml:space="preserve"><value>Téléchargement d'une mise à jour depuis {0} refusé.</value></data>
+  <data name="Update_EmptyChecksum" xml:space="preserve"><value>La somme de contrôle publiée est vide. Mise à jour ignorée.</value></data>
+  <data name="Error_DeviceUnavailable" xml:space="preserve"><value>Un périphérique audio choisi dans l'onglet Périphériques n'est pas disponible (débranché, désactivé, ou son pilote a redémarré). Choisissez-le à nouveau, ou actualisez les périphériques.</value></data>
+  <data name="Error_HostNotFound" xml:space="preserve"><value>Impossible de trouver « {0} » sur le réseau. Saisissez plutôt son adresse IP (lancez ipconfig sur cet ordinateur).</value></data>
+</root>

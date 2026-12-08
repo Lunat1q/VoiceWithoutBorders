@@ -33,7 +33,15 @@
     </Style>
     <Style TargetType="ComboBox" BasedOn="{StaticResource {x:Type ComboBox}}">
         <Setter Property="Margin" Value="0,4" />
-        <Setter Property="DisplayMemberPath" Value="Name" />
+        <!-- Name plus an invisible left-to-right mark: in the Arabic (right-to-left) UI, a Latin device name such as
+             "Headset (USB Audio)" would otherwise show its closing parenthesis at the wrong end. No effect elsewhere. -->
+        <Setter Property="ItemTemplate">
+            <Setter.Value>
+                <DataTemplate>
+                    <TextBlock Text="{Binding Name, StringFormat={}{0}&#x200E;}" />
+                </DataTemplate>
+            </Setter.Value>
+        </Setter>
     </Style>
     <Style TargetType="CheckBox" BasedOn="{StaticResource {x:Type CheckBox}}">
         <Setter Property="Margin" Value="0,4" />

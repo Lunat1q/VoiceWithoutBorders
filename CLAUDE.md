@@ -72,6 +72,12 @@ To re-enable with Azure Artifact Signing (formerly Trusted Signing): signing acc
 - No tab may need scrolling at the default window size (640 high, fits 768p screens). A tab that grows gets split, not a taller window.
 - Shared styles live in `Window.Resources` / `App.xaml`; one-off tweaks inline.
 
+### Localization
+- UI languages: en (neutral), ar (RTL), zh-Hans, fr, ru, es. No user-facing literal in XAML or C#: add a key to `Localization/Strings.resx` **and** all five translations, then `{loc:Text Key}` in XAML or `Strings.Key` in C# (`string.Format` for placeholders). The build regenerates the committed `Strings.Designer.cs`; commit it.
+- Access keys (`_X`) stay unique per tab in every language; Chinese puts them as a `(_X)` suffix.
+- Every tab must still fit (no scrolling) in the longest language (usually ru/fr); label columns are `Auto` with `MinWidth`.
+- New README sections go into `README.<lang>.md` too; Store text lives in `docs/store-listing.md` and `packaging/Strings/`.
+
 ### Audio and threading
 - Wire format is fixed: 48 kHz, 16-bit, stereo PCM, 5 ms (960-byte) chunks (`WireFormat`).
 - Capture events and network receive run on background threads. Anything they read must be safe to read concurrently (`StreamingService` swaps an immutable player map rather than mutating it).

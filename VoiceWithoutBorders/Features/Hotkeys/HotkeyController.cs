@@ -2,6 +2,7 @@ using System.ComponentModel;
 using System.Windows;
 using VoiceWithoutBorders.Features.Main;
 using VoiceWithoutBorders.Infrastructure.Interop;
+using VoiceWithoutBorders.Localization;
 
 namespace VoiceWithoutBorders.Features.Hotkeys;
 
@@ -35,11 +36,11 @@ public sealed class HotkeyController(IGlobalHotkeys hotkeys, MainViewModel vm) :
 
         var problems = new List<string>();
         var taken = new Dictionary<HotkeyBinding, string>();
-        Register(vm.ToggleMicHotkey, "Microphone on/off", () => vm.MicEnabled = !vm.MicEnabled);
-        Register(vm.ToggleSoundHotkey, "Sound on/off", () => vm.SoundEnabled = !vm.SoundEnabled);
-        Register(vm.StartStopHotkey, "Start/stop streaming", () => vm.ToggleStreamingCommand.Execute(null));
-        Register(vm.PushToTalkHotkey, "Push to talk", null);
-        vm.HotkeyStatus = problems.Count == 0 ? "Shortcuts work from any app." : string.Join(Environment.NewLine, problems);
+        Register(vm.ToggleMicHotkey, Strings.Hotkeys_NameMic, () => vm.MicEnabled = !vm.MicEnabled);
+        Register(vm.ToggleSoundHotkey, Strings.Hotkeys_NameSound, () => vm.SoundEnabled = !vm.SoundEnabled);
+        Register(vm.StartStopHotkey, Strings.Hotkeys_NameStartStop, () => vm.ToggleStreamingCommand.Execute(null));
+        Register(vm.PushToTalkHotkey, Strings.Hotkeys_NamePushToTalk, null);
+        vm.HotkeyStatus = problems.Count == 0 ? Strings.Hotkeys_AllWork : string.Join(Environment.NewLine, problems);
 
         // A null action means push to talk: held, not pressed.
         void Register(HotkeyBinding? binding, string name, Action? action)
@@ -47,11 +48,11 @@ public sealed class HotkeyController(IGlobalHotkeys hotkeys, MainViewModel vm) :
             if (binding is null)
                 return;
             if (taken.TryGetValue(binding, out var other))
-                problems.Add($"{binding} is set for both \"{other}\" and \"{name}\"; only \"{other}\" works.");
+                problems.Add(string.Format(Strings.Hotkeys_Duplicate, binding, other, name));
             else if (!(action is null
                          ? hotkeys.RegisterHold(binding.Modifiers, binding.Key, () => vm.IsTalking = true, () => vm.IsTalking = false)
                          : hotkeys.Register(binding.Modifiers, binding.Key, action)))
-                problems.Add($"{binding} (\"{name}\") is already used by another app. Pick another combination.");
+                problems.Add(string.Format(Strings.Hotkeys_Taken, binding, name));
             else
                 taken[binding] = name;
         }

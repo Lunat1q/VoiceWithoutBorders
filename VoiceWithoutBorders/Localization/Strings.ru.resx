@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Tab_Stream" xml:space="preserve"><value>Трансляция</value></data>
+  <data name="Tab_Connection" xml:space="preserve"><value>Подключение</value></data>
+  <data name="Tab_Devices" xml:space="preserve"><value>Устройства</value></data>
+  <data name="Tab_Audio" xml:space="preserve"><value>Звук</value></data>
+  <data name="Tab_Hotkeys" xml:space="preserve"><value>Горячие клавиши</value></data>
+  <data name="Tab_Overlay" xml:space="preserve"><value>Оверлей</value></data>
+  <data name="Tab_General" xml:space="preserve"><value>Общие</value></data>
+  <data name="Stream_UpdateNow" xml:space="preserve"><value>_Обновить</value></data>
+  <data name="Stream_NotNow" xml:space="preserve"><value>_Не сейчас</value></data>
+  <data name="Stream_UpdateHint" xml:space="preserve"><value>Приложение закроется, установит обновление и откроется через несколько секунд; трансляция возобновится.</value></data>
+  <data name="Stream_Downloading" xml:space="preserve"><value>Загрузка обновления…</value></data>
+  <data name="Stream_StatusHeader" xml:space="preserve"><value>Состояние</value></data>
+  <data name="Stream_Sending" xml:space="preserve"><value>Отправка</value></data>
+  <data name="Stream_Receiving" xml:space="preserve"><value>Приём</value></data>
+  <data name="Stream_LatencyTooltip" xml:space="preserve"><value>Оценка: захват на другом компьютере + половина сетевого пути туда и обратно + буфер джиттера + звуковая карта этого компьютера.</value></data>
+  <data name="Stream_AudioSkipping" xml:space="preserve"><value>Часть звука пропускается, чтобы догнать неровную сеть. Увеличьте «Макс. задержку» на вкладке «Подключение» или используйте кабель вместо Wi-Fi.</value></data>
+  <data name="Stream_Start" xml:space="preserve"><value>Н_ачать</value></data>
+  <data name="Stream_Stop" xml:space="preserve"><value>О_становить</value></data>
+  <data name="Stream_GitHubTooltip" xml:space="preserve"><value>github.com/Lunat1q/VoiceWithoutBorders: релизы, исходный код, сообщения об ошибках</value></data>
+  <data name="Stream_CheckForUpdates" xml:space="preserve"><value>_Проверить обновления</value></data>
+  <data name="Stream_LiveControlsHeader" xml:space="preserve"><value>Управление на лету</value></data>
+  <data name="Stream_MicOn" xml:space="preserve"><value>_Микрофон включён</value></data>
+  <data name="Stream_SoundOn" xml:space="preserve"><value>_Звук включён</value></data>
+  <data name="Stream_ShowOverlay" xml:space="preserve"><value>Показывать о_верлей во время трансляции</value></data>
+  <data name="Stream_LiveHint" xml:space="preserve"><value>Выключенный поток не отправляется и не воспроизводится здесь. Сверните окно, чтобы спрятать его в область уведомлений.</value></data>
+  <data name="Connection_StopToChange" xml:space="preserve"><value>Остановите трансляцию, чтобы изменить подключение.</value></data>
+  <data name="Connection_OtherComputerHeader" xml:space="preserve"><value>Другой компьютер</value></data>
+  <data name="Connection_PeerHost" xml:space="preserve"><value>_Имя ПК или IP</value></data>
+  <data name="Connection_Find" xml:space="preserve"><value>_Найти</value></data>
+  <data name="Connection_FindTooltip" xml:space="preserve"><value>Найти приложение на других компьютерах этой сети (с тем же портом и ключом)</value></data>
+  <data name="Connection_Port" xml:space="preserve"><value>_Порт UDP</value></data>
+  <data name="Connection_SharedKey" xml:space="preserve"><value>Общий _ключ</value></data>
+  <data name="Connection_NewKey" xml:space="preserve"><value>Н_овый</value></data>
+  <data name="Connection_NewKeyTooltip" xml:space="preserve"><value>Создать новый случайный ключ</value></data>
+  <data name="Connection_KeyHint" xml:space="preserve"><value>Одинаковые порт и ключ (16+ символов) на обоих ПК: введите этот ключ на другом и нажмите «Найти».</value></data>
+  <data name="Connection_MaxLatency" xml:space="preserve"><value>Макс. _задержка (мс)</value></data>
+  <data name="Connection_LatencyHint" xml:space="preserve"><value>Меньше — отзывчивее; увеличьте, если по Wi-Fi щелчки.</value></data>
+  <data name="Connection_StartupHeader" xml:space="preserve"><value>Запуск</value></data>
+  <data name="Connection_StartWithWindows" xml:space="preserve"><value>Запускать вместе с _Windows (в области уведомлений)</value></data>
+  <data name="Connection_AutoConnect" xml:space="preserve"><value>Затем подключаться _автоматически с этими настройками</value></data>
+  <data name="Devices_StopToChange" xml:space="preserve"><value>Остановите трансляцию, чтобы сменить устройства.</value></data>
+  <data name="Devices_NoOutputBefore" xml:space="preserve"><value>На этом компьютере нет устройств воспроизведения, поэтому он не может воспроизвести полученный звук. Установите виртуальный кабель, например </value></data>
+  <data name="Devices_ThenRefresh" xml:space="preserve"><value>, затем нажмите «Обновить устройства».</value></data>
+  <data name="Devices_SendHeader" xml:space="preserve"><value>Отправлять на другой компьютер</value></data>
+  <data name="Devices_MyMic" xml:space="preserve"><value>Мой _микрофон</value></data>
+  <data name="Devices_SoundPlayingOn" xml:space="preserve"><value>_Звук, играющий на</value></data>
+  <data name="Devices_PlayHeader" xml:space="preserve"><value>Воспроизводить то, что присылает другой компьютер</value></data>
+  <data name="Devices_ItsMicBecomes" xml:space="preserve"><value>Его микрофон зде_сь</value></data>
+  <data name="Devices_ItsMicHint" xml:space="preserve"><value>Приложения (Teams, Discord…) слышат через него микрофон другого компьютера.</value></data>
+  <data name="Devices_NoVirtualMicBefore" xml:space="preserve"><value>Здесь нет виртуального микрофона, а создавать микрофоны в Windows могут только драйверы: установите бесплатный </value></data>
+  <data name="Devices_PlayItsSoundOn" xml:space="preserve"><value>Его звук _играет на</value></data>
+  <data name="Devices_Refresh" xml:space="preserve"><value>_Обновить устройства</value></data>
+  <data name="Device_Off" xml:space="preserve"><value>Выкл.</value></data>
+  <data name="Audio_PeerVolumeHeader" xml:space="preserve"><value>Громкость того, что присылает другой компьютер</value></data>
+  <data name="Audio_ItsMic" xml:space="preserve"><value>Его _микрофон</value></data>
+  <data name="Audio_ItsSound" xml:space="preserve"><value>Его _звук</value></data>
+  <data name="Audio_VolumeHint" xml:space="preserve"><value>Меняет только то, что звучит на этом компьютере. Выше 100 % усиливает тихий микрофон; самые громкие места могут искажаться.</value></data>
+  <data name="Audio_MyMicHeader" xml:space="preserve"><value>Мой микрофон</value></data>
+  <data name="Audio_NoiseGate" xml:space="preserve"><value>_Шумовой гейт</value></data>
+  <data name="Audio_Threshold" xml:space="preserve"><value>_Порог</value></data>
+  <data name="Audio_GateHint" xml:space="preserve"><value>Отправляет тишину, пока микрофон тише порога (клавиатура, вентилятор, шум комнаты). Повышайте порог, пока фоновый шум не перестанет двигать полоски микрофона в оверлее, а голос — по-прежнему двигает.</value></data>
+  <data name="Hotkeys_Mic" xml:space="preserve"><value>_Микрофон вкл./выкл.</value></data>
+  <data name="Hotkeys_Sound" xml:space="preserve"><value>_Звук вкл./выкл.</value></data>
+  <data name="Hotkeys_StartStop" xml:space="preserve"><value>_Начать/остановить трансляцию</value></data>
+  <data name="Hotkeys_PushToTalk" xml:space="preserve"><value>Режим _рации</value></data>
+  <data name="Hotkeys_PttHint" xml:space="preserve"><value>Если задано, микрофон передаётся, только пока вы удерживаете сочетание, иначе оверлей показывает его выключенным. Если пусто — передаётся всегда.</value></data>
+  <data name="Hotkeys_HowTo" xml:space="preserve"><value>Щёлкните поле, затем нажмите новое сочетание (с Ctrl, Alt или Win либо функциональную клавишу). Esc — отмена, Backspace — удалить.</value></data>
+  <data name="Hotkeys_NameMic" xml:space="preserve"><value>Микрофон вкл./выкл.</value></data>
+  <data name="Hotkeys_NameSound" xml:space="preserve"><value>Звук вкл./выкл.</value></data>
+  <data name="Hotkeys_NameStartStop" xml:space="preserve"><value>Начать/остановить трансляцию</value></data>
+  <data name="Hotkeys_NamePushToTalk" xml:space="preserve"><value>Режим рации</value></data>
+  <data name="Hotkeys_AllWork" xml:space="preserve"><value>Сочетания работают в любом приложении.</value></data>
+  <data name="Hotkeys_Duplicate" xml:space="preserve"><value>{0} назначено и для «{1}», и для «{2}»; работает только «{1}».</value></data>
+  <data name="Hotkeys_Taken" xml:space="preserve"><value>{0} («{1}») уже занято другим приложением. Выберите другое сочетание.</value></data>
+  <data name="Hotkeys_Recording" xml:space="preserve"><value>Нажмите сочетание… (Esc — отмена)</value></data>
+  <data name="Hotkeys_None" xml:space="preserve"><value>Нет</value></data>
+  <data name="Overlay_ShowWhileStreaming" xml:space="preserve"><value>Показывать оверлей во _время трансляции</value></data>
+  <data name="Overlay_ResetPosition" xml:space="preserve"><value>_Сбросить положение</value></data>
+  <data name="Overlay_Unlock" xml:space="preserve"><value>_Разблокировать для перемещения</value></data>
+  <data name="Overlay_UnlockHint" xml:space="preserve"><value>Пока оверлей разблокирован, он остаётся на экране: его можно перетащить куда угодно и посмотреть настройки ниже. Заблокируйте снова, чтобы щелчки проходили сквозь него; место запоминается.</value></data>
+  <data name="Overlay_LookHeader" xml:space="preserve"><value>Внешний вид</value></data>
+  <data name="Overlay_Vertical" xml:space="preserve"><value>Расположить индикаторы _колонкой</value></data>
+  <data name="Overlay_Size" xml:space="preserve"><value>Ра_змер</value></data>
+  <data name="Overlay_Background" xml:space="preserve"><value>_Фон</value></data>
+  <data name="Overlay_OpacityHint" xml:space="preserve"><value>При 0 % остаются только значки и полоски — оверлей меньше закрывает игру.</value></data>
+  <data name="Overlay_HideWhenQuiet" xml:space="preserve"><value>Скрывать в _тишине</value></data>
+  <data name="Overlay_HideHint" xml:space="preserve"><value>Исчезает через 5 секунд без звука и появляется снова при звуке, переключении звука или потере связи.</value></data>
+  <data name="Overlay_NoConnection" xml:space="preserve"><value>Нет связи</value></data>
+  <data name="Overlay_KeyMismatch" xml:space="preserve"><value>Ключ не совпадает</value></data>
+  <data name="Overlay_WindowTitle" xml:space="preserve"><value>Оверлей Voice Without Borders</value></data>
+  <data name="General_LanguageHeader" xml:space="preserve"><value>Язык</value></data>
+  <data name="General_Language" xml:space="preserve"><value>Язык _интерфейса</value></data>
+  <data name="General_FollowWindows" xml:space="preserve"><value>Как в Windows</value></data>
+  <data name="General_LanguageHint" xml:space="preserve"><value>Применится при следующем запуске приложения.</value></data>
+  <data name="General_TrayHeader" xml:space="preserve"><value>Всплывающие уведомления</value></data>
+  <data name="General_ShowNotifications" xml:space="preserve"><value>_Показывать уведомления</value></data>
+  <data name="General_NotificationsHint" xml:space="preserve"><value>Всплывающие сообщения от значка в области уведомлений, когда меняется связь с другим компьютером. Пока это окно на переднем плане, они не появляются: состояние и так видно здесь.</value></data>
+  <data name="General_NotifyConnected" xml:space="preserve"><value>Связь _установлена или восстановлена</value></data>
+  <data name="General_NotifyLost" xml:space="preserve"><value>Связь по_теряна</value></data>
+  <data name="General_NotifyKeyMismatch" xml:space="preserve"><value>Другой компьютер использует другой общий _ключ</value></data>
+  <data name="Status_Stopped" xml:space="preserve"><value>Остановлено</value></data>
+  <data name="Status_SaveFailed" xml:space="preserve"><value>Не удалось сохранить настройки: {0}</value></data>
+  <data name="Status_Connecting" xml:space="preserve"><value>Подключение к {0}…</value></data>
+  <data name="Status_Streaming" xml:space="preserve"><value>Трансляция с {0} через UDP-порт {1}.</value></data>
+  <data name="Status_StartFailed" xml:space="preserve"><value>Не удалось начать: {0}</value></data>
+  <data name="Status_RetryIn" xml:space="preserve"><value>Повтор через {0:0} с…</value></data>
+  <data name="Status_StartupReadFailed" xml:space="preserve"><value>Не удалось прочитать настройку автозапуска Windows: {0}</value></data>
+  <data name="Status_StartupChangeFailed" xml:space="preserve"><value>Не удалось изменить настройку автозапуска Windows: {0}</value></data>
+  <data name="Find_KeyFirst" xml:space="preserve"><value>Сначала введите общий ключ (не менее {0} символов) — тот же, что на другом компьютере.</value></data>
+  <data name="Find_Looking" xml:space="preserve"><value>Поиск других компьютеров…</value></data>
+  <data name="Find_NoAnswer" xml:space="preserve"><value>Ни один компьютер не ответил. Откройте там приложение с UDP-портом {0} и этим ключом и разрешите его в брандмауэре Windows.</value></data>
+  <data name="Find_FoundOne" xml:space="preserve"><value>Найден {0}; его адрес подставлен выше.</value></data>
+  <data name="Find_FoundSeveral" xml:space="preserve"><value>Найдено несколько компьютеров: выберите один.</value></data>
+  <data name="Find_Failed" xml:space="preserve"><value>Не удалось выполнить поиск: {0}</value></data>
+  <data name="Link_Connected" xml:space="preserve"><value>Подключено: другой компьютер отвечает.</value></data>
+  <data name="Link_KeyMismatch" xml:space="preserve"><value>{0} отвечает, но с другим общим ключом (или другой версией приложения).</value></data>
+  <data name="Link_Waiting" xml:space="preserve"><value>Ожидание ответа от {0}. Запустите там приложение с тем же портом и ключом и разрешите его в брандмауэре Windows.</value></data>
+  <data name="Notice_Connected" xml:space="preserve"><value>Подключено к {0}.</value></data>
+  <data name="Notice_ConnectedAgain" xml:space="preserve"><value>Снова подключено к {0}.</value></data>
+  <data name="Notice_KeyMismatch" xml:space="preserve"><value>{0} отвечает с другим общим ключом.</value></data>
+  <data name="Notice_Lost" xml:space="preserve"><value>Связь с {0} потеряна. Ожидание ответа…</value></data>
+  <data name="Latency_Measuring" xml:space="preserve"><value>Измерение задержки…</value></data>
+  <data name="Latency_RoundTrip" xml:space="preserve"><value>Сеть туда и обратно {0}</value></data>
+  <data name="Latency_TheirMic" xml:space="preserve"><value>его микрофон → сюда ≈ {0}</value></data>
+  <data name="Latency_TheirSound" xml:space="preserve"><value>его звук → сюда ≈ {0}</value></data>
+  <data name="Unit_Ms" xml:space="preserve"><value>{0:0} мс</value></data>
+  <data name="Unit_MB" xml:space="preserve"><value>{0:N0} МБ</value></data>
+  <data name="Validate_PeerHost" xml:space="preserve"><value>Введите имя или IP-адрес другого компьютера.</value></data>
+  <data name="Validate_Port" xml:space="preserve"><value>Порт должен быть от 1 до 65535.</value></data>
+  <data name="Validate_SharedKey" xml:space="preserve"><value>Общий ключ должен содержать не менее {0} символов.</value></data>
+  <data name="Validate_MaxLatency" xml:space="preserve"><value>Макс. задержка должна быть от {0} до {1} мс.</value></data>
+  <data name="Validate_NoDevice" xml:space="preserve"><value>Выберите хотя бы одно устройство для отправки или приёма.</value></data>
+  <data name="Tray_Open" xml:space="preserve"><value>Открыть Voice Without Borders</value></data>
+  <data name="Tray_Start" xml:space="preserve"><value>Начать</value></data>
+  <data name="Tray_Stop" xml:space="preserve"><value>Остановить</value></data>
+  <data name="Tray_MicOn" xml:space="preserve"><value>Микрофон включён</value></data>
+  <data name="Tray_SoundOn" xml:space="preserve"><value>Звук включён</value></data>
+  <data name="Tray_ShowOverlay" xml:space="preserve"><value>Показывать оверлей во время трансляции</value></data>
+  <data name="Tray_UnlockOverlay" xml:space="preserve"><value>Разблокировать оверлей для перемещения</value></data>
+  <data name="Tray_Exit" xml:space="preserve"><value>Выход</value></data>
+  <data name="Tray_TooltipStopped" xml:space="preserve"><value>Voice Without Borders: остановлено</value></data>
+  <data name="Tray_Tooltip" xml:space="preserve"><value>Voice Without Borders: {0}, микр. {1}, звук {2}</value></data>
+  <data name="Tray_LinkConnected" xml:space="preserve"><value>связь есть</value></data>
+  <data name="Tray_LinkKeyMismatch" xml:space="preserve"><value>другой ключ</value></data>
+  <data name="Tray_LinkWaiting" xml:space="preserve"><value>ожидание</value></data>
+  <data name="Tray_On" xml:space="preserve"><value>вкл.</value></data>
+  <data name="Tray_Off" xml:space="preserve"><value>выкл.</value></data>
+  <data name="Update_Headline" xml:space="preserve"><value>Доступна версия Voice Without Borders {0} ({1}).</value></data>
+  <data name="Update_NoNewer" xml:space="preserve"><value>Версий новее {0} не найдено.</value></data>
+  <data name="Update_DownloadFailed" xml:space="preserve"><value>Не удалось загрузить обновление: {0}</value></data>
+  <data name="Update_NoChecksum" xml:space="preserve"><value>Для этого выпуска не опубликована контрольная сумма, поэтому установщик нельзя проверить. Обновление пропущено.</value></data>
+  <data name="Update_ChecksumMismatch" xml:space="preserve"><value>Загруженный установщик не совпадает с опубликованной контрольной суммой и удалён (ожидалось {0}, получено {1}).</value></data>
+  <data name="Update_Untrusted" xml:space="preserve"><value>Отказ загружать обновление с {0}.</value></data>
+  <data name="Update_EmptyChecksum" xml:space="preserve"><value>Опубликованная контрольная сумма пуста. Обновление пропущено.</value></data>
+  <data name="Error_DeviceUnavailable" xml:space="preserve"><value>Аудиоустройство, выбранное на вкладке «Устройства», недоступно (отсоединено, отключено или его драйвер перезапустился). Выберите его снова или обновите устройства.</value></data>
+  <data name="Error_HostNotFound" xml:space="preserve"><value>Не удаётся найти «{0}» в сети. Введите вместо этого его IP-адрес (выполните ipconfig на том компьютере).</value></data>
+</root>

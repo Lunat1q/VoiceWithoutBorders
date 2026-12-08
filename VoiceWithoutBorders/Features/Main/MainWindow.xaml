@@ -5,6 +5,7 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:main="clr-namespace:VoiceWithoutBorders.Features.Main"
         xmlns:tabs="clr-namespace:VoiceWithoutBorders.Features.Main.Tabs"
+        xmlns:loc="clr-namespace:VoiceWithoutBorders.Localization"
         mc:Ignorable="d"
         d:DataContext="{d:DesignInstance Type=main:MainViewModel}"
         Title="Voice Without Borders"
@@ -14,33 +15,33 @@
         WindowStartupLocation="CenterScreen">
     <TabControl Margin="12">
         <!-- Everyday use: status, start/stop, live toggles. -->
-        <TabItem Header="Stream">
+        <TabItem Header="{loc:Text Tab_Stream}">
             <tabs:StreamTab />
         </TabItem>
 
         <!-- One-time setup, split so no tab needs scrolling; locked while streaming. -->
-        <TabItem Header="Connection">
+        <TabItem Header="{loc:Text Tab_Connection}">
             <tabs:ConnectionTab />
         </TabItem>
 
-        <TabItem Header="Devices">
+        <TabItem Header="{loc:Text Tab_Devices}">
             <tabs:DevicesTab />
         </TabItem>
 
-        <TabItem Header="Audio">
+        <TabItem Header="{loc:Text Tab_Audio}">
             <tabs:AudioTab />
         </TabItem>
 
-        <TabItem Header="Hotkeys">
+        <TabItem Header="{loc:Text Tab_Hotkeys}">
             <tabs:HotkeysTab />
         </TabItem>
 
-        <TabItem Header="Overlay">
+        <TabItem Header="{loc:Text Tab_Overlay}">
             <tabs:OverlayTab />
         </TabItem>
 
-        <TabItem Header="Notifications">
-            <tabs:NotificationsTab />
+        <TabItem Header="{loc:Text Tab_General}">
+            <tabs:GeneralTab />
         </TabItem>
     </TabControl>
 </Window>

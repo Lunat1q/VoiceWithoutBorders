@@ -2,6 +2,7 @@ using System.Collections.ObjectModel;
 using CommunityToolkit.Mvvm.ComponentModel;
 using VoiceWithoutBorders.Features.Settings;
 using VoiceWithoutBorders.Features.Streaming;
+using VoiceWithoutBorders.Localization;
 using VoiceWithoutBorders.Models;
 
 namespace VoiceWithoutBorders.Features.Overlay;
@@ -47,8 +48,8 @@ public sealed partial class OverlayViewModel : ObservableObject
 
     public string? LinkProblem => Connection switch
     {
-        PeerConnection.Waiting => "No connection",
-        PeerConnection.KeyMismatch => "Key mismatch",
+        PeerConnection.Waiting => Strings.Overlay_NoConnection,
+        PeerConnection.KeyMismatch => Strings.Overlay_KeyMismatch,
         _ => null,
     };
 

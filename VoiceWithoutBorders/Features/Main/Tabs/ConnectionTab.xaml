@@ -1,6 +1,7 @@
 <UserControl x:Class="VoiceWithoutBorders.Features.Main.Tabs.ConnectionTab"
              xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:loc="clr-namespace:VoiceWithoutBorders.Localization"
              xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
              xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
              xmlns:main="clr-namespace:VoiceWithoutBorders.Features.Main"
@@ -15,14 +16,14 @@
     <ScrollViewer Style="{StaticResource TabPage}">
         <StackPanel>
             <Border Style="{StaticResource Warning}" Visibility="{Binding IsRunning, Converter={StaticResource VisibleWhenTrue}}">
-                <TextBlock TextWrapping="Wrap" Text="Stop streaming to change the connection." />
+                <TextBlock TextWrapping="Wrap" Text="{loc:Text Connection_StopToChange}" />
             </Border>
 
             <StackPanel IsEnabled="{Binding IsIdle}">
-                <GroupBox Header="Other computer">
+                <GroupBox Header="{loc:Text Connection_OtherComputerHeader}">
                     <Grid>
                         <Grid.ColumnDefinitions>
-                            <ColumnDefinition Width="170" />
+                            <ColumnDefinition Width="Auto" MinWidth="170" />
                             <ColumnDefinition />
                         </Grid.ColumnDefinitions>
                         <Grid.RowDefinitions>
@@ -35,10 +36,10 @@
                             <RowDefinition Height="Auto" />
                         </Grid.RowDefinitions>
 
-                        <Label Content="_Computer name or IP" Target="{Binding ElementName=PeerHostBox}" />
+                        <Label Content="{loc:Text Connection_PeerHost}" Target="{Binding ElementName=PeerHostBox}" />
                         <DockPanel Grid.Column="1">
-                            <Button DockPanel.Dock="Right" Content="_Find" MinWidth="0" Margin="8,4,0,4" Padding="12,0"
-                                    ToolTip="Look for the app on the other computers of this network (same port and key)"
+                            <Button DockPanel.Dock="Right" Content="{loc:Text Connection_Find}" MinWidth="0" Margin="8,4,0,4" Padding="12,0"
+                                    ToolTip="{loc:Text Connection_FindTooltip}"
                                     Command="{Binding FindPeersCommand}" />
                             <TextBox x:Name="PeerHostBox" Text="{Binding PeerHost, UpdateSourceTrigger=PropertyChanged}" />
                         </DockPanel>
@@ -73,19 +74,19 @@
                             </ItemsControl>
                         </StackPanel>
 
-                        <Label Grid.Row="2" Content="_UDP port" Target="{Binding ElementName=PortBox}" />
+                        <Label Grid.Row="2" Content="{loc:Text Connection_Port}" Target="{Binding ElementName=PortBox}" />
                         <TextBox x:Name="PortBox" Grid.Row="2" Grid.Column="1" Width="100" HorizontalAlignment="Left" Text="{Binding Port}" />
 
-                        <Label Grid.Row="3" Content="Shared _key" Target="{Binding ElementName=SharedKeyBox}" />
+                        <Label Grid.Row="3" Content="{loc:Text Connection_SharedKey}" Target="{Binding ElementName=SharedKeyBox}" />
                         <DockPanel Grid.Row="3" Grid.Column="1">
-                            <Button DockPanel.Dock="Right" Content="_New" MinWidth="0" Margin="8,4,0,4" Padding="12,0"
-                                    ToolTip="Generate a new random key" Command="{Binding NewSharedKeyCommand}" />
+                            <Button DockPanel.Dock="Right" Content="{loc:Text Connection_NewKey}" MinWidth="0" Margin="8,4,0,4" Padding="12,0"
+                                    ToolTip="{loc:Text Connection_NewKeyTooltip}" Command="{Binding NewSharedKeyCommand}" />
                             <TextBox x:Name="SharedKeyBox" FontFamily="Consolas" Text="{Binding SharedKey, UpdateSourceTrigger=PropertyChanged}" />
                         </DockPanel>
 
                         <!-- Gives way to Find's outcome, so its answers fit without scrolling. -->
                         <TextBlock Grid.Row="4" Grid.Column="1"
-                                   Text="Use the same port and key (16+ characters) on both computers: type this key on the other one, then press Find on either.">
+                                   Text="{loc:Text Connection_KeyHint}">
                             <TextBlock.Style>
                                 <Style TargetType="TextBlock" BasedOn="{StaticResource Hint}">
                                     <Setter Property="Visibility" Value="Collapsed" />
@@ -98,18 +99,18 @@
                             </TextBlock.Style>
                         </TextBlock>
 
-                        <Label Grid.Row="5" Content="Max _latency (ms)" Target="{Binding ElementName=LatencyBox}" />
+                        <Label Grid.Row="5" Content="{loc:Text Connection_MaxLatency}" Target="{Binding ElementName=LatencyBox}" />
                         <TextBox x:Name="LatencyBox" Grid.Row="5" Grid.Column="1" Width="100" HorizontalAlignment="Left" Text="{Binding MaxLatencyMs}" />
                         <TextBlock Grid.Row="6" Grid.Column="1" Style="{StaticResource Hint}"
-                                   Text="Lower feels snappier; raise it if you hear crackles on Wi-Fi." />
+                                   Text="{loc:Text Connection_LatencyHint}" />
                     </Grid>
                 </GroupBox>
             </StackPanel>
 
-            <GroupBox Header="Startup">
+            <GroupBox Header="{loc:Text Connection_StartupHeader}">
                 <StackPanel>
-                    <CheckBox Content="Start with _Windows (in the tray)" IsChecked="{Binding StartWithWindows}" />
-                    <CheckBox Margin="0,8,0,0" Content="Then c_onnect by itself with these settings" IsChecked="{Binding AutoConnect}"
+                    <CheckBox Content="{loc:Text Connection_StartWithWindows}" IsChecked="{Binding StartWithWindows}" />
+                    <CheckBox Margin="0,8,0,0" Content="{loc:Text Connection_AutoConnect}" IsChecked="{Binding AutoConnect}"
                               IsEnabled="{Binding StartWithWindows}" />
                 </StackPanel>
             </GroupBox>

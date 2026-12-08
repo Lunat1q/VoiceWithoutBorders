@@ -1,8 +1,12 @@
 # <img src="VoiceWithoutBorders/Assets/app.png" width="48" align="top" alt=""> Voice Without Borders
 
+**English** · [العربية](README.ar.md) · [中文](README.zh-Hans.md) · [Français](README.fr.md) · [Русский](README.ru.md) · [Español](README.es.md)
+
 Share a microphone and system sound between two Windows PCs on the same network. Think *Mouse Without Borders*, but for audio: plug one headset into one computer and use it for both.
 
 Each computer can **send** its microphone and/or whatever it is playing, and **play** what the other one sends on any output device.
+
+The app speaks the six UN languages: English, Arabic, Chinese (Simplified), French, Russian and Spanish. It follows the Windows display language; pick another on the *General* tab (applies at the next start).
 
 **If you like my apps, I would appreciate a coffee: [Buy me a coffee](https://ko-fi.com/lunatiq)**
 
@@ -65,7 +69,7 @@ If the address is wrong (a computer name resolving to a VPN or virtual adapter),
 
 ## While streaming
 
-The window has six tabs: **Stream** (status, Start/Stop, live toggles), **Connection** (other computer, shared key, latency), **Devices** (what to send, where to play), **Audio** (volume, noise gate), **Hotkeys** and **Overlay**.
+The window has seven tabs: **Stream** (status, Start/Stop, live toggles), **Connection** (other computer, shared key, latency), **Devices** (what to send, where to play), **Audio** (volume, noise gate), **Hotkeys**, **Overlay** and **General** (language, tray notifications).
 
 - **Volume** (Audio tab, works while streaming): how loud the other computer's microphone and sound play here, 0–200 %. Above 100 % boosts a quiet microphone.
 - **Noise gate** (Audio tab): sends silence while your microphone stays below the threshold, so keyboard, fan and room noise do not reach the other computer. Raise the threshold until background noise no longer moves the overlay's mic bars.
@@ -107,9 +111,8 @@ dotnet run --project VoiceWithoutBorders
 
 ## Limitations and ideas
 
-- Two computers only; no automatic discovery (enter the name or IP).
+- Two computers only.
 - Uncompressed audio. Opus would cut bandwidth by about 20x.
-- Unplugging a device while streaming needs a Stop/Start (unless the link also drops).
 
 ## Tech stack
 

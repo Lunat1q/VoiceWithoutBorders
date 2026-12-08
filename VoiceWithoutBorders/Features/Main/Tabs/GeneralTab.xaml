@@ -1,0 +1,49 @@
+<UserControl x:Class="VoiceWithoutBorders.Features.Main.Tabs.GeneralTab"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:loc="clr-namespace:VoiceWithoutBorders.Localization"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:main="clr-namespace:VoiceWithoutBorders.Features.Main"
+             mc:Ignorable="d"
+             d:DataContext="{d:DesignInstance Type=main:MainViewModel}">
+    <UserControl.Resources>
+        <ResourceDictionary Source="/VoiceWithoutBorders;component/Features/Main/MainStyles.xaml" />
+    </UserControl.Resources>
+
+    <ScrollViewer Style="{StaticResource TabPage}">
+        <StackPanel>
+            <GroupBox Header="{loc:Text General_LanguageHeader}">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto" MinWidth="170" />
+                        <ColumnDefinition />
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="Auto" />
+                    </Grid.RowDefinitions>
+
+                    <Label Content="{loc:Text General_Language}" Target="{Binding ElementName=LanguageBox}" />
+                    <!-- Each language in its own script, so a wrong pick can be undone without reading it. -->
+                    <ComboBox x:Name="LanguageBox" Grid.Column="1" Width="220" HorizontalAlignment="Left"
+                              ItemsSource="{Binding Languages}" SelectedValuePath="Code" SelectedValue="{Binding Language}" />
+                    <TextBlock Grid.Row="1" Grid.Column="1" Style="{StaticResource Hint}" Text="{loc:Text General_LanguageHint}" />
+                </Grid>
+            </GroupBox>
+
+            <GroupBox Header="{loc:Text General_TrayHeader}">
+                <StackPanel>
+                    <CheckBox Content="{loc:Text General_ShowNotifications}" IsChecked="{Binding NotificationsEnabled}" />
+                    <TextBlock Style="{StaticResource Hint}" Text="{loc:Text General_NotificationsHint}" />
+
+                    <StackPanel Margin="24,0,0,0" IsEnabled="{Binding NotificationsEnabled}">
+                        <CheckBox Content="{loc:Text General_NotifyConnected}" IsChecked="{Binding NotifyConnected}" />
+                        <CheckBox Content="{loc:Text General_NotifyLost}" IsChecked="{Binding NotifyLost}" />
+                        <CheckBox Content="{loc:Text General_NotifyKeyMismatch}" IsChecked="{Binding NotifyKeyMismatch}" />
+                    </StackPanel>
+                </StackPanel>
+            </GroupBox>
+        </StackPanel>
+    </ScrollViewer>
+</UserControl>

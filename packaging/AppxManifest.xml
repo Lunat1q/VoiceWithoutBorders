@@ -23,14 +23,20 @@
     <TargetDeviceFamily Name="Windows.Desktop" MinVersion="10.0.19041.0" MaxVersionTested="10.0.26100.0" />
   </Dependencies>
 
+  <!-- The app's languages (Localization/ in the app; Strings/ here for the description). English first: the default. -->
   <Resources>
     <Resource Language="en-us" />
+    <Resource Language="ar" />
+    <Resource Language="zh-hans" />
+    <Resource Language="fr" />
+    <Resource Language="ru" />
+    <Resource Language="es" />
   </Resources>
 
   <Applications>
     <Application Id="App" Executable="VoiceWithoutBorders.exe" EntryPoint="Windows.FullTrustApplication">
       <uap:VisualElements DisplayName="Voice Without Borders"
-                          Description="Share your microphone and system sound with another PC on your network."
+                          Description="ms-resource:Description"
                           BackgroundColor="transparent"
                           Square150x150Logo="Images\Square150x150Logo.png" Square44x44Logo="Images\Square44x44Logo.png">
         <uap:DefaultTile Wide310x150Logo="Images\Wide310x150Logo.png" />

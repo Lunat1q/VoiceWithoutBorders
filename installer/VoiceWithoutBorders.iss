@@ -12,6 +12,13 @@
 #endif
 #define MyAppVersion Copy(ExeVersion, 1, RPos(".", ExeVersion) - 1)
 #define MyAppURL "https://github.com/Lunat1q/VoiceWithoutBorders"
+; The six UN languages, as in the app. Chinese Simplified ships with Inno Setup only from 7.0: older compilers (the
+; build runner has 6.7) use the copy in Languages\, the unofficial translation from Inno Setup 6.7.1's sources.
+#if FileExists(CompilerPath + "Languages\ChineseSimplified.isl")
+  #define ChineseSimplifiedIsl "compiler:Languages\ChineseSimplified.isl"
+#else
+  #define ChineseSimplifiedIsl "Languages\ChineseSimplified.isl"
+#endif
 
 [Setup]
 ; Never change: it is how upgrades find the installed copy.
@@ -39,12 +46,19 @@ SetupIconFile=..\VoiceWithoutBorders\Assets\app.ico
 UninstallDisplayIcon={app}\{#MyAppExeName}
 ; A running copy (often in the tray) is closed for the update; the app also closes itself before an in-app update.
 CloseApplications=force
+; Windows' display language picks the wizard's; asks only when it is none of the six.
+ShowLanguageDialog=auto
 
 [Languages]
 Name: "english"; MessagesFile: "compiler:Default.isl"
+Name: "arabic"; MessagesFile: "compiler:Languages\Arabic.isl"
+Name: "chinesesimplified"; MessagesFile: "{#ChineseSimplifiedIsl}"
+Name: "french"; MessagesFile: "compiler:Languages\French.isl"
+Name: "russian"; MessagesFile: "compiler:Languages\Russian.isl"
+Name: "spanish"; MessagesFile: "compiler:Languages\Spanish.isl"
 
 [Tasks]
-Name: "desktopicon"; Description: "Create a desktop shortcut"; GroupDescription: "Additional icons:"; Flags: unchecked
+Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; GroupDescription: "{cm:AdditionalIcons}"; Flags: unchecked
 
 [Files]
 Source: "..\publish\win-x64\{#MyAppExeName}"; DestDir: "{app}"; Flags: ignoreversion
@@ -66,4 +80,4 @@ Filename: "{sys}\schtasks.exe"; Parameters: "/Delete /TN ""VoiceWithoutBorders""
 [Run]
 ; No skipifsilent: after a silent in-app update the app reopens by itself. launchargs carries --resume when it was
 ; streaming (InnoSetupUpdateInstaller), so it streams again.
-Filename: "{app}\{#MyAppExeName}"; Parameters: "{param:launchargs}"; Description: "Launch {#MyAppName}"; Flags: nowait postinstall
+Filename: "{app}\{#MyAppExeName}"; Parameters: "{param:launchargs}"; Description: "{cm:LaunchProgram,{#MyAppName}}"; Flags: nowait postinstall
