@@ -1,14 +1,14 @@
 # Builds, tests, signs (once enabled) and publishes a release: installer + its .sha256 (the in-app updater's feed) and
-# the portable zip.
-#   Release: push a tag vX.Y.Z matching <Version> in the csproj, with a "## X.Y.Z — date" section in CHANGELOG.md.
+# the portable zip. Releases normally go out from tools/release.ps1 (local, faster); this is the fallback and the
+# signing path. It no longer runs on tag pushes.
+#   Release: push a tag vX.Y.Z matching <Version> in the csproj (with a "## X.Y.Z — date" section in CHANGELOG.md),
+#   then `gh workflow run release.yml --ref vX.Y.Z`.
 #   Dry run: run this workflow by hand on main; it does everything except publish, and uploads the installer and zip as an artifact.
 # Signing (Azure Artifact Signing through a federated login, no secrets) is currently OFF: releases ship unsigned.
 # It turns on when the release environment variable SIGNING_ENABLED is "true"; see "Code signing" in CLAUDE.md.
 name: Release
 
 on:
-  push:
-    tags: ['v*']
   workflow_dispatch:
 
 permissions:
