@@ -6,7 +6,7 @@ Each computer can **send** its microphone and/or whatever it is playing, and **p
 
 **If you like my apps, I would appreciate a coffee: [Buy me a coffee](https://ko-fi.com/lunatiq)**
 
-**[Install guide](docs/install.md)** · **[FAQ and troubleshooting](docs/faq.md)**
+**[Install guide](docs/install.md)** · **[FAQ and troubleshooting](docs/faq.md)** · **[Privacy](docs/privacy.md)**
 
 <img src="docs/screenshots/stream-tab.png" width="420" alt="Stream tab: connected, sending, 6 ms round trip"> <img src="docs/screenshots/overlay.png" alt="Overlay pill showing the microphone and sound streams">
 

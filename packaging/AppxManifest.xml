@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
   Microsoft Store (MSIX) package. Built by packaging/build-msix.ps1, which fills in Version from the csproj.
-  Identity Name, Publisher and PublisherDisplayName must match Partner Center: your app > Product identity.
+  Identity Name, Publisher and PublisherDisplayName are from Partner Center: Voice Without Borders (Store ID 9N2SNBSMG43V) > Product identity.
 -->
 <Package
   xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10"
@@ -10,7 +10,7 @@
   xmlns:rescap="http://schemas.microsoft.com/appx/manifest/foundation/windows10/restrictedcapabilities"
   IgnorableNamespaces="uap desktop rescap">
 
-  <Identity Name="REPLACE.VoiceWithoutBorders" Publisher="CN=00000000-0000-0000-0000-000000000000"
+  <Identity Name="Lunatiq.VoiceWithoutBorders" Publisher="CN=F5F17D71-AF8D-4B7D-A7DE-D3AD6E59A0B1"
             Version="0.0.0.0" ProcessorArchitecture="x64" />
 
   <Properties>
